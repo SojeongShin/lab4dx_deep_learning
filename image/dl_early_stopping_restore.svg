@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="699" viewBox="0 0 1000 699" role="img" aria-labelledby="title desc">
+<title id="title">학습·검증 손실 곡선으로 이해하는 Early Stopping</title>
+<desc id="desc">학습과 검증 손실이 같이 감소하다가 epoch6 이후 검증 손실이 정체한다. 학습 손실은 계속 감소하지만 개선 없는 세 번을 기다려 epoch9에서 중단하고 최저 검증 손실의 epoch6 가중치를 복원한다. 이후의 점선은 계속 학습했다면 나타날 수 있는 설명용 가상 추세다.</desc>
+<defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#637289" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect width="1000" height="699" fill="#fff"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<text x="48" y="52" text-anchor="start" font-size="30" font-weight="700" fill="#172b45">학습 손실만 줄어들 때, 언제 멈출까?</text>
+<text x="48" y="90" text-anchor="start" font-size="21" font-weight="400" fill="#637289">학습을 더 하는 효과가 검증 성능의 개선으로 이어지는지 확인합니다.</text>
+<line x1="49" y1="123" x2="79" y2="123" stroke="#3973db" stroke-width="3" stroke-linecap="round"/>
+<text x="91" y="130" text-anchor="start" font-size="20" font-weight="500" fill="#3973db">학습 손실</text>
+<line x1="245" y1="123" x2="275" y2="123" stroke="#d97732" stroke-width="3" stroke-linecap="round"/>
+<text x="287" y="130" text-anchor="start" font-size="20" font-weight="500" fill="#d97732">검증 손실</text>
+<line x1="730" y1="123" x2="766" y2="123" stroke="#637289" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="778" y="130" text-anchor="start" font-size="19" font-weight="400" fill="#637289">계속했을 때의 예</text>
+<rect x="476.8181818181818" y="190" width="229.09090909090907" height="265" rx="0" fill="#fff5df" stroke="none" stroke-width="1.3"/>
+<line x1="95" y1="455" x2="935" y2="455" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="462" text-anchor="end" font-size="18" font-weight="400" fill="#637289">0.0</text>
+<line x1="95" y1="405" x2="935" y2="405" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="412" text-anchor="end" font-size="18" font-weight="400" fill="#637289">0.2</text>
+<line x1="95" y1="355" x2="935" y2="355" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="362" text-anchor="end" font-size="18" font-weight="400" fill="#637289">0.4</text>
+<line x1="95" y1="305" x2="935" y2="305" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="312" text-anchor="end" font-size="18" font-weight="400" fill="#637289">0.6</text>
+<line x1="95" y1="255" x2="935" y2="255" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="262" text-anchor="end" font-size="18" font-weight="400" fill="#637289">0.8</text>
+<line x1="95" y1="205" x2="935" y2="205" stroke="#e1e7f0" stroke-width="1" stroke-linecap="round"/>
+<text x="78" y="212" text-anchor="end" font-size="18" font-weight="400" fill="#637289">1.0</text>
+<text x="48" y="181" text-anchor="start" font-size="18" font-weight="400" fill="#637289">손실</text>
+<text x="274" y="170" text-anchor="middle" font-size="20" font-weight="600" fill="#168879">함께 개선</text>
+<text x="591.3636363636364" y="170" text-anchor="middle" font-size="20" font-weight="600" fill="#d97732">검증 개선 없음</text>
+<text x="836" y="170" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">계속 학습하면…</text>
+<path d="M95 225 L171.36363636363637 275 L247.72727272727272 315 L324.0909090909091 345 L400.45454545454544 365 L476.8181818181818 382.5 L553.1818181818182 395 L629.5454545454545 405 L705.9090909090909 415" fill="none" stroke="#3973db" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M705.9090909090909 415 L782.2727272727273 422.5 L858.6363636363636 428.75 L935 432.5" fill="none" stroke="#3973db" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M95 210 L171.36363636363637 257.5 L247.72727272727272 295 L324.0909090909091 322.5 L400.45454545454544 335 L476.8181818181818 340 L553.1818181818182 339.75 L629.5454545454545 339.875 L705.9090909090909 339.25" fill="none" stroke="#d97732" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M705.9090909090909 339.25 L782.2727272727273 332.5 L858.6363636363636 320 L935 305" fill="none" stroke="#d97732" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<line x1="476.8181818181818" y1="190" x2="476.8181818181818" y2="455" stroke="#168879" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<line x1="705.9090909090909" y1="190" x2="705.9090909090909" y2="455" stroke="#637289" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 6"/>
+<circle cx="476.8181818181818" cy="340" r="6" fill="#168879" stroke="#fff" stroke-width="2"/>
+<circle cx="705.9090909090909" cy="339.25" r="5" fill="#637289" stroke="#fff" stroke-width="2"/>
+<text x="95" y="483" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">1</text>
+<text x="247.72727272727272" y="483" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">3</text>
+<text x="476.8181818181818" y="483" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">6</text>
+<text x="705.9090909090909" y="483" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">9</text>
+<text x="935" y="483" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">12</text>
+<text x="935" y="517" text-anchor="end" font-size="18" font-weight="400" fill="#637289">epoch</text>
+<text x="476.8181818181818" y="517" text-anchor="middle" font-size="21" font-weight="700" fill="#168879">복원: 6 epoch</text>
+<text x="705.9090909090909" y="517" text-anchor="middle" font-size="21" font-weight="700" fill="#172b45">중단: 9 epoch</text>
+<line x1="48" y1="548" x2="952" y2="548" stroke="#e1e7f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="500" y="588" text-anchor="middle" font-size="22" font-weight="600" fill="#172b45">7·8·9번째에 검증 손실이 더 낮아지지 않음 → patience=3이면 중단</text>
+<text x="500" y="629" text-anchor="middle" font-size="22" font-weight="600" fill="#168879">가장 낮은 검증 손실을 기록한 6번째 가중치로 되돌아갑니다.</text>
+<text x="500" y="669" text-anchor="middle" font-size="19" font-weight="400" fill="#637289">설명용 곡선입니다. 점선은 실제 중단 뒤에 관측한 값이 아닌 가상의 경향입니다.</text>
+</g>
+</svg>

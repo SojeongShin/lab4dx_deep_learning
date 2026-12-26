@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="1100" height="500" rx="18" fill="#f8fafc"/>
+<text x="30" y="36" font-family="Noto Sans CJK KR,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0f172a">같은 문장이라도, 과제가 바뀌면 정답의 개수가 바뀝니다</text>
+<text x="32" y="64" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="start" fill="#475569">입력 → 과제 → 정답 순서로 읽으세요. 오른쪽 배지가 입출력 구조 이름입니다.</text>
+<text x="48" y="96" font-family="Noto Sans CJK KR,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#94a3b8">입력</text>
+<text x="380" y="96" font-family="Noto Sans CJK KR,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#94a3b8">과제</text>
+<text x="690" y="96" font-family="Noto Sans CJK KR,sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#94a3b8">정답</text>
+<rect x="24" y="106" width="1052" height="120" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="48" y="135" width="84" height="42" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="90" y="162" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">배송이</text>
+<rect x="140" y="135" width="84" height="42" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="182" y="162" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">빨라서</text>
+<rect x="232" y="135" width="84" height="42" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="274" y="162" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">좋았다</text>
+<path d="M326 156H372" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="210" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">단어 3개를 차례로 읽음 → many</text>
+<rect x="380" y="133" width="270" height="46" rx="23" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="515" y="162" font-family="Noto Sans CJK KR,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#1d4ed8">감정 분류: 긍정/부정 하나</text>
+<path d="M654 156H682" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="690" y="135" width="72" height="42" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="726" y="162" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1e3a8a">긍정</text>
+<text x="690" y="210" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">문장 전체에 정답 1개 → one</text>
+<rect x="935" y="129" width="125" height="54" rx="10" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1"/>
+<text x="997" y="152" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">many-to-one</text>
+<text x="997" y="173" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#fff">정답 1개</text>
+<rect x="24" y="234" width="1052" height="120" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="48" y="263" width="84" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="90" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">배송이</text>
+<rect x="140" y="263" width="84" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="182" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">빨라서</text>
+<rect x="232" y="263" width="84" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="274" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">좋았다</text>
+<path d="M326 284H372" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="338" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">단어 3개를 차례로 읽음 → many</text>
+<rect x="380" y="261" width="270" height="46" rx="23" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="515" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#15803d">품사 태깅: 단어마다 품사</text>
+<path d="M654 284H682" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="690" y="263" width="72" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="726" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#166534">명사</text>
+<rect x="768" y="263" width="72" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="804" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#166534">형용사</text>
+<rect x="846" y="263" width="72" height="42" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="882" y="290" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#166534">형용사</text>
+<text x="690" y="338" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">단어마다 정답 1개씩 → many</text>
+<rect x="935" y="257" width="125" height="54" rx="10" fill="#15803d" stroke="#15803d" stroke-width="1"/>
+<text x="997" y="280" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">many-to-many</text>
+<text x="997" y="301" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#fff">정답 3개</text>
+<rect x="24" y="362" width="1052" height="120" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="48" y="380" width="120" height="64" rx="8" fill="#fef3c7" stroke="#fbbf24" stroke-width="1.2"/>
+<rect x="66" y="420" width="84" height="16" rx="5" fill="#94a3b8"/>
+<path d="M94 404 L96 390 L104 399 Z" fill="#f59e0b"/>
+<path d="M122 404 L120 390 L112 399 Z" fill="#f59e0b"/>
+<ellipse cx="108" cy="410" rx="16" ry="13" fill="#f59e0b"/>
+<ellipse cx="130" cy="418" rx="20" ry="9" fill="#f59e0b"/>
+<path d="M100 409 q3 3 6 0 M110 409 q3 3 6 0" stroke="#78350f" stroke-width="1.5" fill="none"/>
+<path d="M176 412H372" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="48" y="466" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">사진 1장 → one</text>
+<rect x="380" y="389" width="270" height="46" rx="23" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="515" y="418" font-family="Noto Sans CJK KR,sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#c2410c">사진 설명: 문장 만들기</text>
+<path d="M654 412H682" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="690" y="391" width="72" height="42" rx="8" fill="#ffedd5" stroke="#fb923c" stroke-width="1"/>
+<text x="726" y="418" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#9a3412">고양이가</text>
+<rect x="768" y="391" width="72" height="42" rx="8" fill="#ffedd5" stroke="#fb923c" stroke-width="1"/>
+<text x="804" y="418" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#9a3412">소파에서</text>
+<rect x="846" y="391" width="72" height="42" rx="8" fill="#ffedd5" stroke="#fb923c" stroke-width="1"/>
+<text x="882" y="418" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#9a3412">잔다</text>
+<text x="690" y="466" font-family="Noto Sans CJK KR,sans-serif" font-size="13" text-anchor="start" fill="#64748b">단어를 차례로 여러 개 → many</text>
+<rect x="935" y="385" width="125" height="54" rx="10" fill="#c2410c" stroke="#c2410c" stroke-width="1"/>
+<text x="997" y="408" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">one-to-many</text>
+<text x="997" y="429" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#fff">정답 3개</text>
+</svg>

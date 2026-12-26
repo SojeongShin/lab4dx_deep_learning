@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title desc">
+  <title id="title">겹친 폭 계산</title>
+  <desc id="desc">겹친 폭은 두 오른쪽 중 작은 값에서 두 왼쪽 중 큰 값을 뺀 것이고, 떨어진 박스는 음수가 되어 max(0, ...)로 0이 되는 그림</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 24px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .label { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+      .code { font: 700 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #0f766e; }
+      .bad { font: 700 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #b91c1c; }
+      .boxA { fill: #3b82f6; fill-opacity: 0.18; stroke: #2563eb; stroke-width: 3; }
+      .boxB { fill: #f97316; fill-opacity: 0.18; stroke: #ea580c; stroke-width: 3; }
+      .inter { fill: #10b981; fill-opacity: 0.45; }
+      .guide { stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 5; }
+      .dim { stroke: #0f766e; stroke-width: 3; }
+      .dimbad { stroke: #b91c1c; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="470"/>
+  <text class="title" x="450" y="44" text-anchor="middle">겹친 폭 = 작은 오른쪽 − 큰 왼쪽</text>
+
+  <!-- 왼쪽: 겹치는 경우 -->
+  <rect class="panel" x="30" y="72" width="410" height="370" rx="12"/>
+  <text class="label" x="235" y="102" text-anchor="middle">① 겹치는 두 박스</text>
+  <rect class="boxA" x="70" y="140" width="200" height="130"/>
+  <rect class="boxB" x="170" y="180" width="200" height="130"/>
+  <rect class="inter" x="170" y="180" width="100" height="90"/>
+  <text class="label" x="80" y="162" fill="#2563eb">A</text>
+  <text class="label" x="352" y="300" fill="#ea580c">B</text>
+  <line class="guide" x1="170" y1="120" x2="170" y2="345"/>
+  <line class="guide" x1="270" y1="120" x2="270" y2="345"/>
+  <text class="small" x="170" y="362" text-anchor="middle">큰 왼쪽</text>
+  <text class="small" x="170" y="380" text-anchor="middle">max(ax1, bx1)</text>
+  <text class="small" x="270" y="362" text-anchor="middle">작은 오른쪽</text>
+  <text class="small" x="270" y="380" text-anchor="middle">min(ax2, bx2)</text>
+  <line class="dim" x1="170" y1="330" x2="270" y2="330"/>
+  <text class="code" x="235" y="418" text-anchor="middle">폭 = 작은 오른쪽 − 큰 왼쪽 &gt; 0</text>
+
+  <!-- 오른쪽: 떨어진 경우 -->
+  <rect class="panel" x="460" y="72" width="410" height="370" rx="12"/>
+  <text class="label" x="665" y="102" text-anchor="middle">② 떨어진 두 박스</text>
+  <rect class="boxA" x="490" y="150" width="130" height="130"/>
+  <rect class="boxB" x="730" y="180" width="115" height="130"/>
+  <text class="label" x="500" y="172" fill="#2563eb">A</text>
+  <text class="label" x="822" y="300" fill="#ea580c">B</text>
+  <line class="guide" x1="620" y1="120" x2="620" y2="345"/>
+  <line class="guide" x1="730" y1="120" x2="730" y2="345"/>
+  <text class="small" x="600" y="362" text-anchor="middle">작은 오른쪽</text>
+  <text class="small" x="600" y="380" text-anchor="middle">min(ax2, bx2)</text>
+  <text class="small" x="750" y="362" text-anchor="middle">큰 왼쪽</text>
+  <text class="small" x="750" y="380" text-anchor="middle">max(ax1, bx1)</text>
+  <line class="dimbad" x1="620" y1="330" x2="730" y2="330"/>
+  <text class="bad" x="665" y="410" text-anchor="middle">작은 오른쪽 − 큰 왼쪽 &lt; 0 (음수)</text>
+  <text class="code" x="665" y="432" text-anchor="middle">max(0, 음수) = 0 → 겹침 없음</text>
+</svg>

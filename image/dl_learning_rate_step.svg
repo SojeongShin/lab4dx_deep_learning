@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="658" viewBox="0 0 1000 658" role="img" aria-labelledby="title desc">
+<title id="title">학습률: 손실을 낮추는 방향으로 얼마나 움직일까?</title>
+<desc id="desc">동일한 설명용 이차 손실과 w4 시작점에서 학습률0.05,0.3,1.1의 한 번의 SGD 이동을 비교한다. 큰 학습률은 최저점을 지나 더 높은 손실로 이동한다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9 Z" fill="#526077"/></marker></defs>
+<rect width="1000" height="658" fill="#f7f9fc"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<text x="500" y="43" font-size="28" fill="#17233b" font-weight="700" text-anchor="middle">학습률: 손실을 낮추는 방향으로 얼마나 움직일까?</text>
+<text x="500" y="80" font-size="21" fill="#526077" font-weight="400" text-anchor="middle">같은 시작점과 기울기라도 학습률에 따라 한 번의 이동 거리가 달라집니다.</text>
+<rect x="20" y="110" width="300" height="383" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="170" y="152" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle">작은 학습률</text>
+<line x1="57" y1="402" x2="296" y2="402" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="287" y="434" font-size="20" fill="#526077" font-weight="400" text-anchor="middle">w</text>
+<path d="M77 216.75 L81.3 229 L85.6 240.75000000000003 L89.9 252 L94.2 262.75 L98.5 273 L102.80000000000001 282.75 L107.1 292 L111.4 300.75 L115.7 309 L120 316.75 L124.30000000000001 324 L128.60000000000002 330.75 L132.9 337 L137.2 342.75 L141.5 348 L145.8 352.75 L150.10000000000002 357 L154.4 360.75 L158.7 364 L163 366.75 L167.3 369 L171.60000000000002 370.75 L175.9 372 L180.20000000000002 372.75 L184.5 373 L188.8 372.75 L193.10000000000002 372 L197.4 370.75 L201.70000000000002 369 L206 366.75 L210.3 364 L214.6 360.75 L218.9 357 L223.20000000000002 352.75 L227.5 348 L231.8 342.75 L236.1 337 L240.4 330.75 L244.70000000000002 324 L249 316.75 L253.3 308.99999999999994 L257.6 300.75 L261.9 292 L266.20000000000005 282.75 L270.5 273 L274.8 262.74999999999994 L279.1 252 L283.40000000000003 240.74999999999991 L287.70000000000005 228.99999999999997 L292 216.75" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="270.5" cy="273" r="7" fill="#eaf2ff" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="261.9" cy="292" r="7" fill="#2563eb" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="266.5" y1="261" x2="264.9" y2="280" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="170" y="201" font-size="23" fill="#2563eb" font-weight="700" text-anchor="middle">lr = 0.05</text>
+<text x="170" y="470" font-size="19" fill="#526077" font-weight="400" text-anchor="middle">최저점 쪽으로 조금 이동</text>
+<rect x="350" y="110" width="300" height="383" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="500" y="152" font-size="24" fill="#087f68" font-weight="700" text-anchor="middle">중간 학습률</text>
+<line x1="387" y1="402" x2="626" y2="402" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="617" y="434" font-size="20" fill="#526077" font-weight="400" text-anchor="middle">w</text>
+<path d="M407 216.75 L411.3 229 L415.6 240.75000000000003 L419.9 252 L424.2 262.75 L428.5 273 L432.8 282.75 L437.1 292 L441.4 300.75 L445.7 309 L450 316.75 L454.3 324 L458.6 330.75 L462.9 337 L467.2 342.75 L471.5 348 L475.8 352.75 L480.1 357 L484.4 360.75 L488.7 364 L493 366.75 L497.3 369 L501.6 370.75 L505.9 372 L510.20000000000005 372.75 L514.5 373 L518.8 372.75 L523.1 372 L527.4 370.75 L531.7 369 L536 366.75 L540.3 364 L544.6 360.75 L548.9 357 L553.2 352.75 L557.5 348 L561.8 342.75 L566.1 337 L570.4 330.75 L574.7 324 L579 316.75 L583.3 308.99999999999994 L587.6 300.75 L591.9 292 L596.2 282.75 L600.5 273 L604.8 262.74999999999994 L609.1 252 L613.4000000000001 240.74999999999991 L617.7 228.99999999999997 L622 216.75" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="600.5" cy="273" r="7" fill="#eaf2ff" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="548.9" cy="357" r="7" fill="#087f68" stroke="#087f68" stroke-width="2.5"/>
+<line x1="596.5" y1="261" x2="551.9" y2="345" stroke="#087f68" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="500" y="201" font-size="23" fill="#087f68" font-weight="700" text-anchor="middle">lr = 0.3</text>
+<text x="500" y="470" font-size="19" fill="#526077" font-weight="400" text-anchor="middle">최저점 쪽으로 더 이동</text>
+<rect x="680" y="110" width="300" height="383" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="830" y="152" font-size="24" fill="#c23f49" font-weight="700" text-anchor="middle">지나치게 큰 학습률</text>
+<line x1="717" y1="402" x2="956" y2="402" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="947" y="434" font-size="20" fill="#526077" font-weight="400" text-anchor="middle">w</text>
+<path d="M737 216.75 L741.3 229 L745.6 240.75000000000003 L749.9 252 L754.2 262.75 L758.5 273 L762.8 282.75 L767.1 292 L771.4 300.75 L775.7 309 L780 316.75 L784.3 324 L788.6 330.75 L792.9 337 L797.2 342.75 L801.5 348 L805.8 352.75 L810.1 357 L814.4 360.75 L818.7 364 L823 366.75 L827.3 369 L831.6 370.75 L835.9 372 L840.2 372.75 L844.5 373 L848.8 372.75 L853.1 372 L857.4 370.75 L861.7 369 L866 366.75 L870.3 364 L874.6 360.75 L878.9 357 L883.2 352.75 L887.5 348 L891.8 342.75 L896.1 337 L900.4 330.75 L904.7 324 L909 316.75 L913.3 308.99999999999994 L917.6 300.75 L921.9 292 L926.2 282.75 L930.5 273 L934.8 262.74999999999994 L939.1 252 L943.4000000000001 240.74999999999991 L947.7 228.99999999999997 L952 216.75" fill="none" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="930.5" cy="273" r="7" fill="#eaf2ff" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="741.3" cy="228.99999999999997" r="7" fill="#c23f49" stroke="#c23f49" stroke-width="2.5"/>
+<line x1="926.5" y1="261" x2="744.3" y2="216.99999999999997" stroke="#c23f49" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="830" y="201" font-size="23" fill="#c23f49" font-weight="700" text-anchor="middle">lr = 1.1</text>
+<text x="830" y="470" font-size="19" fill="#526077" font-weight="400" text-anchor="middle">최저점을 지나 손실이 커짐</text>
+<text x="500" y="585" font-size="20" fill="#526077" font-weight="400" text-anchor="middle">설명용 손실 곡선에서 한 번 이동한 예입니다. 아래 실험의 데이터·학습률과는 다릅니다.</text>
+<text x="500" y="625" font-size="20" fill="#17233b" font-weight="500" text-anchor="middle">작다고 항상 좋거나, 크다고 항상 나쁜 것은 아닙니다. 실제 학습·검증 곡선으로 판단합니다.</text>
+<line x1="57" y1="401" x2="57" y2="218" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="68" y="211" font-size="18" fill="#526077" font-weight="400" text-anchor="start">손실</text>
+<line x1="387" y1="401" x2="387" y2="218" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="398" y="211" font-size="18" fill="#526077" font-weight="400" text-anchor="start">손실</text>
+<line x1="717" y1="401" x2="717" y2="218" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="728" y="211" font-size="18" fill="#526077" font-weight="400" text-anchor="start">손실</text>
+<circle cx="345" cy="531" r="7" fill="#eaf2ff" stroke="#2563eb" stroke-width="2.5"/>
+<text x="366" y="538" font-size="20" fill="#526077" font-weight="400" text-anchor="start">시작</text>
+<circle cx="548" cy="531" r="7" fill="#087f68" stroke="#087f68" stroke-width="2.5"/>
+<text x="569" y="538" font-size="20" fill="#526077" font-weight="400" text-anchor="start">이동 후</text>
+</g>
+</svg>

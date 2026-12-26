@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="565" viewBox="0 0 1060 565">
+<title>Autoencoder 구조</title>
+<desc>30×6 윈도우를 180개로 펼친 입력이 Linear 층을 지나 64개, 8개로 압축되고, 다시 64개, 180개로 복원되는 Autoencoder 구조와 복원 오차 손실을 보여 주는 그림입니다.</desc>
+<style>
+  text { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+  .title { font-size: 23px; font-weight: 700; fill: #1f2937; }
+  .size { font-size: 22px; font-weight: 700; fill: #0f172a; }
+  .name { font-size: 15px; font-weight: 700; fill: #334155; }
+  .desc { font-size: 13px; fill: #64748b; }
+  .layer { font-size: 13.5px; font-weight: 700; fill: #334155; }
+  .act { font-size: 12.5px; fill: #64748b; }
+  .enc { font-size: 16px; font-weight: 700; fill: #15803d; }
+  .dec { font-size: 16px; font-weight: 700; fill: #c2410c; }
+  .loss { font-size: 15px; font-weight: 700; fill: #b91c1c; }
+  .note { font-size: 13.5px; fill: #475569; }
+</style>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="1060" height="565" fill="white"/>
+<text x="530.0" y="36" text-anchor="middle" class="title">Autoencoder: 180개를 8개로 압축했다가 다시 180개로 복원</text>
+<path d="M245.0,84 L245.0,74 L591.0,74 L591.0,84" fill="none" stroke="#16a34a" stroke-width="2"/>
+<text x="418.0" y="66" text-anchor="middle" class="enc">Encoder: 압축</text>
+<path d="M599.0,84 L599.0,74 L945.0,74 L945.0,84" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text x="772.0" y="66" text-anchor="middle" class="dec">Decoder: 복원</text>
+<path d="M275,135.0 L390,210.0 L390,360.0 L275,435.0 Z" fill="#dcfce7" opacity="0.55"/>
+<text x="332.5" y="281" text-anchor="middle" class="layer">Linear</text>
+<text x="332.5" y="299" text-anchor="middle" class="layer">180 → 64</text>
+<text x="332.5" y="317" text-anchor="middle" class="act">+ ReLU</text>
+<path d="M450,210.0 L565,253.0 L565,317.0 L450,360.0 Z" fill="#dcfce7" opacity="0.55"/>
+<text x="507.5" y="281" text-anchor="middle" class="layer">Linear</text>
+<text x="507.5" y="299" text-anchor="middle" class="layer">64 → 8</text>
+<text x="507.5" y="317" text-anchor="middle" class="act">+ ReLU</text>
+<path d="M625,253.0 L740,210.0 L740,360.0 L625,317.0 Z" fill="#ffedd5" opacity="0.55"/>
+<text x="682.5" y="281" text-anchor="middle" class="layer">Linear</text>
+<text x="682.5" y="299" text-anchor="middle" class="layer">8 → 64</text>
+<text x="682.5" y="317" text-anchor="middle" class="act">+ ReLU</text>
+<path d="M800,210.0 L915,135.0 L915,435.0 L800,360.0 Z" fill="#ffedd5" opacity="0.55"/>
+<text x="857.5" y="281" text-anchor="middle" class="layer">Linear</text>
+<text x="857.5" y="299" text-anchor="middle" class="layer">64 → 180</text>
+<rect x="215" y="135.0" width="60" height="300" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="219" y1="151.7" x2="271" y2="151.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="168.3" x2="271" y2="168.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="185.0" x2="271" y2="185.0" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="201.7" x2="271" y2="201.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="218.3" x2="271" y2="218.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="235.0" x2="271" y2="235.0" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="251.7" x2="271" y2="251.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="268.3" x2="271" y2="268.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="285.0" x2="271" y2="285.0" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="301.7" x2="271" y2="301.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="318.3" x2="271" y2="318.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="335.0" x2="271" y2="335.0" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="351.7" x2="271" y2="351.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="368.3" x2="271" y2="368.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="385.0" x2="271" y2="385.0" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="401.7" x2="271" y2="401.7" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<line x1="219" y1="418.3" x2="271" y2="418.3" stroke="#2563eb" stroke-width="0.6" opacity="0.45"/>
+<text x="245.0" y="123.0" text-anchor="middle" class="size">180</text>
+<text x="245.0" y="459.0" text-anchor="middle" class="name">입력 x</text>
+<text x="245.0" y="477.0" text-anchor="middle" class="desc">펼친 윈도우</text>
+<rect x="390" y="210.0" width="60" height="150" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<line x1="394" y1="219.4" x2="446" y2="219.4" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="228.8" x2="446" y2="228.8" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="238.1" x2="446" y2="238.1" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="247.5" x2="446" y2="247.5" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="256.9" x2="446" y2="256.9" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="266.2" x2="446" y2="266.2" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="275.6" x2="446" y2="275.6" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="285.0" x2="446" y2="285.0" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="294.4" x2="446" y2="294.4" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="303.8" x2="446" y2="303.8" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="313.1" x2="446" y2="313.1" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="322.5" x2="446" y2="322.5" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="331.9" x2="446" y2="331.9" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="341.2" x2="446" y2="341.2" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<line x1="394" y1="350.6" x2="446" y2="350.6" stroke="#16a34a" stroke-width="0.6" opacity="0.45"/>
+<text x="420.0" y="198.0" text-anchor="middle" class="size">64</text>
+<text x="420.0" y="384.0" text-anchor="middle" class="name">은닉</text>
+<rect x="565" y="253.0" width="60" height="64" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<line x1="569" y1="261.0" x2="621" y2="261.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="269.0" x2="621" y2="269.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="277.0" x2="621" y2="277.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="285.0" x2="621" y2="285.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="293.0" x2="621" y2="293.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="301.0" x2="621" y2="301.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<line x1="569" y1="309.0" x2="621" y2="309.0" stroke="#d97706" stroke-width="1.4" opacity="0.9"/>
+<text x="595.0" y="241.0" text-anchor="middle" class="size">8</text>
+<text x="595.0" y="341.0" text-anchor="middle" class="name">잠재 벡터 z</text>
+<text x="595.0" y="359.0" text-anchor="middle" class="desc">가장 좁은 통로</text>
+<rect x="740" y="210.0" width="60" height="150" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="744" y1="219.4" x2="796" y2="219.4" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="228.8" x2="796" y2="228.8" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="238.1" x2="796" y2="238.1" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="247.5" x2="796" y2="247.5" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="256.9" x2="796" y2="256.9" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="266.2" x2="796" y2="266.2" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="275.6" x2="796" y2="275.6" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="285.0" x2="796" y2="285.0" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="294.4" x2="796" y2="294.4" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="303.8" x2="796" y2="303.8" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="313.1" x2="796" y2="313.1" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="322.5" x2="796" y2="322.5" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="331.9" x2="796" y2="331.9" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="341.2" x2="796" y2="341.2" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<line x1="744" y1="350.6" x2="796" y2="350.6" stroke="#ea580c" stroke-width="0.6" opacity="0.45"/>
+<text x="770.0" y="198.0" text-anchor="middle" class="size">64</text>
+<text x="770.0" y="384.0" text-anchor="middle" class="name">은닉</text>
+<rect x="915" y="135.0" width="60" height="300" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+<line x1="919" y1="151.7" x2="971" y2="151.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="168.3" x2="971" y2="168.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="185.0" x2="971" y2="185.0" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="201.7" x2="971" y2="201.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="218.3" x2="971" y2="218.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="235.0" x2="971" y2="235.0" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="251.7" x2="971" y2="251.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="268.3" x2="971" y2="268.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="285.0" x2="971" y2="285.0" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="301.7" x2="971" y2="301.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="318.3" x2="971" y2="318.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="335.0" x2="971" y2="335.0" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="351.7" x2="971" y2="351.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="368.3" x2="971" y2="368.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="385.0" x2="971" y2="385.0" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="401.7" x2="971" y2="401.7" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<line x1="919" y1="418.3" x2="971" y2="418.3" stroke="#0284c7" stroke-width="0.6" opacity="0.45"/>
+<text x="945.0" y="123.0" text-anchor="middle" class="size">180</text>
+<text x="945.0" y="459.0" text-anchor="middle" class="name">복원값</text>
+<text x="945.0" y="477.0" text-anchor="middle" class="desc">입력과 같은 크기</text>
+<rect x="40" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="210" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="222" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="234" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="246" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="258" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="270" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="282" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="294" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="306" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="40" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="52" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="64" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="76" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="88" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<rect x="100" y="318" width="12" height="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.8"/>
+<circle cx="76" cy="337" r="1.6" fill="#64748b"/>
+<circle cx="76" cy="343" r="1.6" fill="#64748b"/>
+<circle cx="76" cy="349" r="1.6" fill="#64748b"/>
+<text x="76" y="200" text-anchor="middle" class="name">(30, 6)</text>
+<text x="76" y="370" text-anchor="middle" class="desc">30사이클 × 센서 6개</text>
+<line x1="120" y1="285" x2="207" y2="285" stroke="#64748b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="163.5" y="275" text-anchor="middle" class="act">펼치기</text>
+<path d="M245.0,485 L245.0,499 L945.0,499 L945.0,485" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="295.0" y="482" width="470" height="34" rx="8" fill="#fef2f2" stroke="#dc2626"/>
+<text x="530.0" y="504" text-anchor="middle" class="loss">손실 = 복원 오차: 입력과 복원값의 평균 제곱 차이 (MSE)</text>
+<text x="530.0" y="543" text-anchor="middle" class="note">정답은 입력 자신입니다. 정상 기록으로만 학습하면, 평소와 다른 입력은 8개 통로로 잘 되살리지 못해 오차가 커집니다.</text>
+</svg>

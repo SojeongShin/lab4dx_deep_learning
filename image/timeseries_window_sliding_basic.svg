@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="556" viewBox="0 0 1000 556">
+  <title>윈도우 슬라이싱 기본: 하루씩 밀면서 한 건을 만듭니다</title>
+  <desc>1월 1일부터 10일까지의 일별 기록을 최근 4일 입력과 다음 1일 정답으로 자르고, 그 창을 하루씩 오른쪽으로 밀며 여섯 건을 만드는 과정을 보여 주는 그림입니다.</desc>
+  <style>
+    .title { font: 700 23px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1f2937; }
+    .caption { font: 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .panel-title { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .row-label { font: 700 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .cell-in { font: 700 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1d4ed8; }
+    .cell-out { font: 700 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #5b21b6; }
+    .cell-dim { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #94a3b8; }
+    .pair { font: 700 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .tiny { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .dim { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.5; }
+    .inp { fill: #eff6ff; stroke: #3b82f6; stroke-width: 2; }
+    .pred { fill: #ede9fe; stroke: #7c3aed; stroke-width: 2; stroke-dasharray: 5 4; }
+  </style>
+  <defs>
+    <marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#64748b" stroke-width="1.8"/></marker>
+    <marker id="arrow-purple" markerWidth="9" markerHeight="9" refX="7.5" refY="4.5" orient="auto"><path d="M1 1 L7.5 4.5 L1 8" fill="none" stroke="#7c3aed" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="1000" height="556" fill="#fbfbf8"/>
+  <text class="title" x="500.0" y="38" text-anchor="middle">최근 4일을 보고 다음 하루를 맞힙니다</text>
+  <text class="caption" x="500.0" y="63" text-anchor="middle">입력 길이 4일, 예측 구간 1일, 스트라이드 1일. 창을 하루씩 오른쪽으로 밀며 한 건씩 만듭니다.</text>
+  <text class="panel-title" x="138" y="96">전체 기록 (1월 1일 ~ 1월 10일, 하루에 한 줄)</text>
+  <rect class="dim" x="138" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="168.0" y="129" text-anchor="middle">1/1</text>
+  <rect class="dim" x="203" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="233.0" y="129" text-anchor="middle">1/2</text>
+  <rect class="dim" x="268" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="298.0" y="129" text-anchor="middle">1/3</text>
+  <rect class="dim" x="333" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="363.0" y="129" text-anchor="middle">1/4</text>
+  <rect class="dim" x="398" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="428.0" y="129" text-anchor="middle">1/5</text>
+  <rect class="dim" x="463" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="493.0" y="129" text-anchor="middle">1/6</text>
+  <rect class="dim" x="528" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="558.0" y="129" text-anchor="middle">1/7</text>
+  <rect class="dim" x="593" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="623.0" y="129" text-anchor="middle">1/8</text>
+  <rect class="dim" x="658" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="688.0" y="129" text-anchor="middle">1/9</text>
+  <rect class="dim" x="723" y="108" width="60" height="32" rx="4"/>
+  <text class="cell-dim" x="753.0" y="129" text-anchor="middle">1/10</text>
+  <line x1="138" y1="156" x2="783" y2="156" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#arrow-gray)"/>
+  <text class="tiny" x="795" y="161">시간</text>
+  <text class="panel-title" x="138" y="182">잘라 만든 학습 데이터 — 파란 4칸이 입력, 보라 1칸이 정답</text>
+  <text class="row-label" x="124" y="217" text-anchor="end">1번째 건</text>
+  <rect class="inp" x="138" y="196" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="168.0" y="217" text-anchor="middle">1/1</text>
+  <rect class="inp" x="203" y="196" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="233.0" y="217" text-anchor="middle">1/2</text>
+  <rect class="inp" x="268" y="196" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="298.0" y="217" text-anchor="middle">1/3</text>
+  <rect class="inp" x="333" y="196" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="363.0" y="217" text-anchor="middle">1/4</text>
+  <rect class="pred" x="398" y="196" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="428.0" y="217" text-anchor="middle">1/5</text>
+  <rect x="463" y="196" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="493.0" y="217" text-anchor="middle" fill="#cbd5e1">1/6</text>
+  <rect x="528" y="196" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="558.0" y="217" text-anchor="middle" fill="#cbd5e1">1/7</text>
+  <rect x="593" y="196" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="623.0" y="217" text-anchor="middle" fill="#cbd5e1">1/8</text>
+  <rect x="658" y="196" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="688.0" y="217" text-anchor="middle" fill="#cbd5e1">1/9</text>
+  <rect x="723" y="196" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="753.0" y="217" text-anchor="middle" fill="#cbd5e1">1/10</text>
+  <text class="pair" x="799" y="217">1/1~1/4</text>
+  <line x1="891" y1="212" x2="913" y2="212" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="217" fill="#5b21b6">1/5</text>
+  <line x1="138" y1="228" x2="203" y2="240" stroke="#93b4f7" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text class="row-label" x="124" y="261" text-anchor="end">2번째 건</text>
+  <rect x="138" y="240" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="168.0" y="261" text-anchor="middle" fill="#cbd5e1">1/1</text>
+  <rect class="inp" x="203" y="240" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="233.0" y="261" text-anchor="middle">1/2</text>
+  <rect class="inp" x="268" y="240" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="298.0" y="261" text-anchor="middle">1/3</text>
+  <rect class="inp" x="333" y="240" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="363.0" y="261" text-anchor="middle">1/4</text>
+  <rect class="inp" x="398" y="240" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="428.0" y="261" text-anchor="middle">1/5</text>
+  <rect class="pred" x="463" y="240" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="493.0" y="261" text-anchor="middle">1/6</text>
+  <rect x="528" y="240" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="558.0" y="261" text-anchor="middle" fill="#cbd5e1">1/7</text>
+  <rect x="593" y="240" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="623.0" y="261" text-anchor="middle" fill="#cbd5e1">1/8</text>
+  <rect x="658" y="240" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="688.0" y="261" text-anchor="middle" fill="#cbd5e1">1/9</text>
+  <rect x="723" y="240" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="753.0" y="261" text-anchor="middle" fill="#cbd5e1">1/10</text>
+  <text class="pair" x="799" y="261">1/2~1/5</text>
+  <line x1="891" y1="256" x2="913" y2="256" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="261" fill="#5b21b6">1/6</text>
+  <line x1="203" y1="272" x2="268" y2="284" stroke="#93b4f7" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text class="row-label" x="124" y="305" text-anchor="end">3번째 건</text>
+  <rect x="138" y="284" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="168.0" y="305" text-anchor="middle" fill="#cbd5e1">1/1</text>
+  <rect x="203" y="284" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="233.0" y="305" text-anchor="middle" fill="#cbd5e1">1/2</text>
+  <rect class="inp" x="268" y="284" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="298.0" y="305" text-anchor="middle">1/3</text>
+  <rect class="inp" x="333" y="284" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="363.0" y="305" text-anchor="middle">1/4</text>
+  <rect class="inp" x="398" y="284" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="428.0" y="305" text-anchor="middle">1/5</text>
+  <rect class="inp" x="463" y="284" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="493.0" y="305" text-anchor="middle">1/6</text>
+  <rect class="pred" x="528" y="284" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="558.0" y="305" text-anchor="middle">1/7</text>
+  <rect x="593" y="284" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="623.0" y="305" text-anchor="middle" fill="#cbd5e1">1/8</text>
+  <rect x="658" y="284" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="688.0" y="305" text-anchor="middle" fill="#cbd5e1">1/9</text>
+  <rect x="723" y="284" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="753.0" y="305" text-anchor="middle" fill="#cbd5e1">1/10</text>
+  <text class="pair" x="799" y="305">1/3~1/6</text>
+  <line x1="891" y1="300" x2="913" y2="300" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="305" fill="#5b21b6">1/7</text>
+  <line x1="268" y1="316" x2="333" y2="328" stroke="#93b4f7" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text class="row-label" x="124" y="349" text-anchor="end">4번째 건</text>
+  <rect x="138" y="328" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="168.0" y="349" text-anchor="middle" fill="#cbd5e1">1/1</text>
+  <rect x="203" y="328" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="233.0" y="349" text-anchor="middle" fill="#cbd5e1">1/2</text>
+  <rect x="268" y="328" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="298.0" y="349" text-anchor="middle" fill="#cbd5e1">1/3</text>
+  <rect class="inp" x="333" y="328" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="363.0" y="349" text-anchor="middle">1/4</text>
+  <rect class="inp" x="398" y="328" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="428.0" y="349" text-anchor="middle">1/5</text>
+  <rect class="inp" x="463" y="328" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="493.0" y="349" text-anchor="middle">1/6</text>
+  <rect class="inp" x="528" y="328" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="558.0" y="349" text-anchor="middle">1/7</text>
+  <rect class="pred" x="593" y="328" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="623.0" y="349" text-anchor="middle">1/8</text>
+  <rect x="658" y="328" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="688.0" y="349" text-anchor="middle" fill="#cbd5e1">1/9</text>
+  <rect x="723" y="328" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="753.0" y="349" text-anchor="middle" fill="#cbd5e1">1/10</text>
+  <text class="pair" x="799" y="349">1/4~1/7</text>
+  <line x1="891" y1="344" x2="913" y2="344" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="349" fill="#5b21b6">1/8</text>
+  <line x1="333" y1="360" x2="398" y2="372" stroke="#93b4f7" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text class="row-label" x="124" y="393" text-anchor="end">5번째 건</text>
+  <rect x="138" y="372" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="168.0" y="393" text-anchor="middle" fill="#cbd5e1">1/1</text>
+  <rect x="203" y="372" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="233.0" y="393" text-anchor="middle" fill="#cbd5e1">1/2</text>
+  <rect x="268" y="372" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="298.0" y="393" text-anchor="middle" fill="#cbd5e1">1/3</text>
+  <rect x="333" y="372" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="363.0" y="393" text-anchor="middle" fill="#cbd5e1">1/4</text>
+  <rect class="inp" x="398" y="372" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="428.0" y="393" text-anchor="middle">1/5</text>
+  <rect class="inp" x="463" y="372" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="493.0" y="393" text-anchor="middle">1/6</text>
+  <rect class="inp" x="528" y="372" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="558.0" y="393" text-anchor="middle">1/7</text>
+  <rect class="inp" x="593" y="372" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="623.0" y="393" text-anchor="middle">1/8</text>
+  <rect class="pred" x="658" y="372" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="688.0" y="393" text-anchor="middle">1/9</text>
+  <rect x="723" y="372" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="753.0" y="393" text-anchor="middle" fill="#cbd5e1">1/10</text>
+  <text class="pair" x="799" y="393">1/5~1/8</text>
+  <line x1="891" y1="388" x2="913" y2="388" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="393" fill="#5b21b6">1/9</text>
+  <line x1="398" y1="404" x2="463" y2="416" stroke="#93b4f7" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text class="row-label" x="124" y="437" text-anchor="end">6번째 건</text>
+  <rect x="138" y="416" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="168.0" y="437" text-anchor="middle" fill="#cbd5e1">1/1</text>
+  <rect x="203" y="416" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="233.0" y="437" text-anchor="middle" fill="#cbd5e1">1/2</text>
+  <rect x="268" y="416" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="298.0" y="437" text-anchor="middle" fill="#cbd5e1">1/3</text>
+  <rect x="333" y="416" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="363.0" y="437" text-anchor="middle" fill="#cbd5e1">1/4</text>
+  <rect x="398" y="416" width="60" height="32" rx="4" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text class="cell-dim" x="428.0" y="437" text-anchor="middle" fill="#cbd5e1">1/5</text>
+  <rect class="inp" x="463" y="416" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="493.0" y="437" text-anchor="middle">1/6</text>
+  <rect class="inp" x="528" y="416" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="558.0" y="437" text-anchor="middle">1/7</text>
+  <rect class="inp" x="593" y="416" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="623.0" y="437" text-anchor="middle">1/8</text>
+  <rect class="inp" x="658" y="416" width="60" height="32" rx="4"/>
+  <text class="cell-in" x="688.0" y="437" text-anchor="middle">1/9</text>
+  <rect class="pred" x="723" y="416" width="60" height="32" rx="4"/>
+  <text class="cell-out" x="753.0" y="437" text-anchor="middle">1/10</text>
+  <text class="pair" x="799" y="437">1/6~1/9</text>
+  <line x1="891" y1="432" x2="913" y2="432" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arrow-purple)"/>
+  <text class="pair" x="919" y="437" fill="#5b21b6">1/10</text>
+  <text class="tiny" x="138" y="478">입력 4칸과 정답 1칸이 함께 하루씩 움직입니다. 그래서 이웃한 두 건은 사흘치 기록을 공유합니다. (1번째 건과 2번째 건은 1/2~1/4가 같습니다.)</text>
+  <text class="tiny" x="138" y="500">스트라이드를 2로 두면 1/1~1/4 → 1/3~1/6처럼 두 칸씩 건너뛰어, 만들어지는 건수가 절반으로 줄어듭니다.</text>
+  <text class="caption" x="500.0" y="540" text-anchor="middle">시간별 기록도 같은 방식입니다. 날짜 대신 시각, 4일 대신 24시간일 뿐입니다.</text>
+</svg>

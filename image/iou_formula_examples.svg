@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">IoU 계산 직관</title>
+  <desc id="desc">두 박스의 교집합 면적을 합집합 면적으로 나누어 IoU를 계산하는 그림</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 12; }
+      .title { font: 700 24px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .label { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+      .formula { font: 700 22px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #0f766e; }
+      .arrow { stroke: #334155; stroke-width: 3; marker-end: url(#arrow); fill: none; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="900" height="520"/>
+  <text class="title" x="450" y="44" text-anchor="middle">IoU는 두 박스가 얼마나 겹치는지 보는 비율이다</text>
+
+  <rect class="panel" x="80" y="108" width="330" height="300"/>
+  <text class="label" x="245" y="144" text-anchor="middle">예측 박스와 정답 박스</text>
+  <rect x="148" y="200" width="150" height="110" fill="#bfdbfe" stroke="#2563eb" stroke-width="3" opacity="0.75"/>
+  <rect x="202" y="166" width="150" height="110" fill="#fecaca" stroke="#ef4444" stroke-width="3" opacity="0.75"/>
+  <rect x="202" y="200" width="96" height="76" fill="#c4b5fd" opacity="0.85"/>
+  <text class="small" x="223" y="330" text-anchor="middle" fill="#2563eb">예측</text>
+  <text class="small" x="286" y="180" text-anchor="middle" fill="#ef4444">정답</text>
+  <text class="small" x="250" y="242" text-anchor="middle">겹친 영역</text>
+
+  <path class="arrow" d="M430 258H494"/>
+
+  <rect class="panel" x="512" y="108" width="308" height="300"/>
+  <text class="label" x="666" y="144" text-anchor="middle">계산 방식</text>
+  <text class="formula" x="666" y="210" text-anchor="middle">IoU = 교집합 / 합집합</text>
+  <rect x="570" y="252" width="192" height="42" fill="#ecfdf5" stroke="#10b981" stroke-width="2" rx="10"/>
+  <text class="small" x="666" y="278" text-anchor="middle">1에 가까울수록 잘 맞음</text>
+  <rect x="570" y="314" width="192" height="42" fill="#fff7ed" stroke="#f97316" stroke-width="2" rx="10"/>
+  <text class="small" x="666" y="340" text-anchor="middle">0에 가까울수록 어긋남</text>
+</svg>

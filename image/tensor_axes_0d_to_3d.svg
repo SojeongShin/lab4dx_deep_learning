@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+  <title>스칼라에서 3D 텐서까지 축이 늘어나는 과정</title>
+  <desc>센서값 하나는 0D, 값 세 개를 묶으면 1D, 기록 두 건을 쌓으면 2D, 기록마다 시점 두 개를 담으면 3D가 되는 과정을 네 칸으로 보여 줍니다.</desc>
+  <style>
+    .title { font: 700 22px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1f2937; }
+    .caption { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .panel-title { font: 700 17px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+    .tiny { font: 12px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .shape { font: 700 16px 'Consolas','D2Coding',monospace; fill: #1d4ed8; }
+    .value { font: 700 16px 'Consolas','D2Coding',monospace; fill: #1d4ed8; }
+    .mini { font: 700 13px 'Consolas','D2Coding',monospace; fill: #5b21b6; }
+    .blue { fill: #eff6ff; stroke: #3b82f6; stroke-width: 1.8; }
+    .purple { fill: #ede9fe; stroke: #7c3aed; stroke-width: 1.8; }
+  </style>
+  <rect width="1000" height="340" fill="#fbfbf8"/>
+  <text class="title" x="500" y="35" text-anchor="middle">같은 종류의 값을 쌓을 때마다 축이 하나씩 늘어납니다</text>
+  <text class="caption" x="500" y="59" text-anchor="middle">센서값 하나 → 한 건의 값 묶음 → 기록 여러 건 → 시점이 있는 기록 여러 건</text>
+
+  <rect x="20" y="82" width="220" height="222" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="panel-title" x="130" y="111" text-anchor="middle">0D · 값 하나</text>
+  <rect class="blue" x="86" y="146" width="88" height="66" rx="6"/>
+  <text class="value" x="130" y="185" text-anchor="middle">1.0</text>
+  <text class="shape" x="130" y="255" text-anchor="middle">()</text>
+  <text class="small" x="130" y="281" text-anchor="middle">축이 없습니다</text>
+
+  <rect x="265" y="82" width="220" height="222" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="panel-title" x="375" y="111" text-anchor="middle">1D · 한 건</text>
+  <rect class="blue" x="296" y="155" width="50" height="48" rx="4"/>
+  <rect class="blue" x="350" y="155" width="50" height="48" rx="4"/>
+  <rect class="blue" x="404" y="155" width="50" height="48" rx="4"/>
+  <text class="value" x="321" y="185" text-anchor="middle">1</text>
+  <text class="value" x="375" y="185" text-anchor="middle">2</text>
+  <text class="value" x="429" y="185" text-anchor="middle">3</text>
+  <text class="shape" x="375" y="255" text-anchor="middle">(3,)</text>
+  <text class="small" x="375" y="281" text-anchor="middle">센서값 3개</text>
+
+  <rect x="510" y="82" width="220" height="222" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="panel-title" x="620" y="111" text-anchor="middle">2D · 기록 여러 건</text>
+  <g class="blue">
+    <rect x="542" y="143" width="48" height="37" rx="3"/><rect x="594" y="143" width="48" height="37" rx="3"/><rect x="646" y="143" width="48" height="37" rx="3"/>
+    <rect x="542" y="184" width="48" height="37" rx="3"/><rect x="594" y="184" width="48" height="37" rx="3"/><rect x="646" y="184" width="48" height="37" rx="3"/>
+  </g>
+  <g class="value" text-anchor="middle">
+    <text x="566" y="168">1</text><text x="618" y="168">2</text><text x="670" y="168">3</text>
+    <text x="566" y="209">4</text><text x="618" y="209">5</text><text x="670" y="209">6</text>
+  </g>
+  <text class="shape" x="620" y="255" text-anchor="middle">(2, 3)</text>
+  <text class="small" x="620" y="281" text-anchor="middle">기록 2건 × 센서값 3개</text>
+
+  <rect x="755" y="82" width="225" height="222" rx="10" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="panel-title" x="867.5" y="111" text-anchor="middle">3D · 시간까지 묶기</text>
+  <text class="tiny" x="810" y="139" text-anchor="middle">기록 1</text>
+  <text class="tiny" x="919" y="139" text-anchor="middle">기록 2</text>
+  <g class="purple">
+    <rect x="768" y="149" width="27" height="31" rx="2"/><rect x="797" y="149" width="27" height="31" rx="2"/><rect x="826" y="149" width="27" height="31" rx="2"/>
+    <rect x="768" y="183" width="27" height="31" rx="2"/><rect x="797" y="183" width="27" height="31" rx="2"/><rect x="826" y="183" width="27" height="31" rx="2"/>
+    <rect x="877" y="149" width="27" height="31" rx="2"/><rect x="906" y="149" width="27" height="31" rx="2"/><rect x="935" y="149" width="27" height="31" rx="2"/>
+    <rect x="877" y="183" width="27" height="31" rx="2"/><rect x="906" y="183" width="27" height="31" rx="2"/><rect x="935" y="183" width="27" height="31" rx="2"/>
+  </g>
+  <g class="mini" text-anchor="middle">
+    <text x="781.5" y="169">1</text><text x="810.5" y="169">2</text><text x="839.5" y="169">3</text>
+    <text x="781.5" y="203">2</text><text x="810.5" y="203">3</text><text x="839.5" y="203">4</text>
+    <text x="890.5" y="169">4</text><text x="919.5" y="169">5</text><text x="948.5" y="169">6</text>
+    <text x="890.5" y="203">5</text><text x="919.5" y="203">6</text><text x="948.5" y="203">7</text>
+  </g>
+  <text class="shape" x="867.5" y="255" text-anchor="middle" fill="#5b21b6">(2, 2, 3)</text>
+  <text class="small" x="867.5" y="281" text-anchor="middle">기록 2건 × 시점 2개 × 값 3개</text>
+
+  <text class="caption" x="500" y="329" text-anchor="middle">shape의 숫자를 왼쪽부터 읽으면 몇 건인지, 건마다 무엇이 몇 개 들어 있는지 알 수 있습니다.</text>
+</svg>

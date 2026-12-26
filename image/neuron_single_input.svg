@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="title desc">
+<title id="title">입력 하나로 퀴즈 점수 예측</title><desc id="desc">공부 시간 2시간에 가중치 5점/시간을 곱하고 편향 20점을 더해 예상 퀴즈 점수 30점을 만드는 뉴런 하나의 도식</desc>
+<defs><style>
+text { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+svg { fill:#334155; }
+.title { font-size:26px; font-weight:700; fill:#17233b; }
+.subtitle { font-size:16px; fill:#526077; }
+.box-title { font-size:20px; font-weight:700; }
+.value { font-size:24px; font-weight:700; }
+.small { font-size:15px; fill:#526077; }
+.tag { font-size:15px; font-weight:700; }
+.mono { font-size:19px; font-weight:700; }
+.caption { font-size:17px; fill:#475569; }
+</style>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#64748b" stroke-width="2"/></marker>
+<marker id="arrow-purple" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#7c3aed" stroke-width="2"/></marker>
+<marker id="arrow-amber" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#d97706" stroke-width="2"/></marker>
+</defs>
+<rect width="960" height="400" fill="#f8fafc"/>
+
+<text class="title" x="480" y="43" text-anchor="middle">공부 시간으로 퀴즈 점수를 예측해 봅시다</text>
+<text class="subtitle" x="480" y="72" text-anchor="middle">입력 하나, 뉴런 하나, 예측값 하나</text>
+
+<!-- 입력 -->
+<text class="small" x="155" y="190" text-anchor="middle">입력값 x</text>
+<rect x="55" y="200" width="200" height="72" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text class="box-title" x="155" y="229" text-anchor="middle" fill="#1d4ed8">공부 시간</text><text class="value" x="155" y="257" text-anchor="middle" fill="#1d4ed8">2시간</text>
+
+<!-- 가중치 -->
+<path d="M256 236 H418" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow-gray)"/>
+<text class="mono" x="337" y="222" text-anchor="middle" fill="#1d4ed8">× w = 5점/시간</text>
+<text class="tag" x="337" y="262" text-anchor="middle" fill="#1d4ed8">가중치(weight)</text>
+<text class="small" x="337" y="283" text-anchor="middle">1시간마다 +5점</text>
+
+<!-- 편향 -->
+<rect x="436" y="94" width="128" height="42" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+<text class="mono" x="500" y="122" text-anchor="middle" fill="#b45309">b = 20점</text>
+<text class="tag" x="578" y="112" fill="#b45309">편향(bias)</text>
+<text class="small" x="578" y="131">입력과 관계없이 더하는 값</text>
+<path d="M500 137 V160" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#arrow-amber)"/>
+
+<!-- 뉴런 -->
+<circle cx="500" cy="236" r="72" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text class="box-title" x="500" y="222" text-anchor="middle" fill="#5b21b6">뉴런</text>
+<text class="mono" x="500" y="252" text-anchor="middle" fill="#5b21b6">2×5 + 20</text>
+<text class="tag" x="500" y="330" text-anchor="middle" fill="#5b21b6">뉴런(neuron): 곱하고 더하는 계산 단위</text>
+
+<!-- 출력 -->
+<path d="M574 236 H698" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arrow-purple)"/>
+<text class="small" x="805" y="172" text-anchor="middle">예측값</text>
+<rect x="705" y="182" width="200" height="108" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text class="box-title" x="805" y="224" text-anchor="middle" fill="#5b21b6">예상 퀴즈 점수</text><text class="value" x="805" y="262" text-anchor="middle" fill="#5b21b6">30점</text>
+
+<rect x="215" y="348" width="530" height="40" rx="10" fill="#fff" stroke="#cbd5e1"/>
+<text class="caption" x="480" y="374" text-anchor="middle">예측 점수 = 2시간 × 5점/시간 + 20점 = 30점</text>
+
+</svg>

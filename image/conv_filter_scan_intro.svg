@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">같은 필터가 이미지 위를 한 칸씩 이동하는 모습</title>
+  <desc id="desc">같은 균열 모양의 6×6 픽셀 이미지 두 장에서 3×3 필터가 오른쪽으로 한 칸 이동해 다른 영역을 덮는다.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 24px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #111827; }
+      .label { font: 700 18px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #334155; }
+      .note { font: 16px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #475569; }
+      .arrow { stroke: #334155; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="900" height="360"/>
+  <text class="title" x="450" y="42" text-anchor="middle">작은 필터가 이미지 위를 훑습니다</text>
+  <text class="label" x="201" y="86" text-anchor="middle">첫 위치</text>
+  <rect x="105" y="102" width="192" height="192" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="105" y="102" width="32" height="32" fill="#334155"/>
+  <rect x="137" y="134" width="32" height="32" fill="#334155"/>
+  <rect x="169" y="166" width="32" height="32" fill="#334155"/>
+  <rect x="201" y="166" width="32" height="32" fill="#334155"/>
+  <rect x="201" y="198" width="32" height="32" fill="#334155"/>
+  <rect x="233" y="230" width="32" height="32" fill="#334155"/>
+  <rect x="233" y="262" width="32" height="32" fill="#334155"/>
+  <rect x="265" y="262" width="32" height="32" fill="#334155"/>
+  <path d="M137 102V294 M105 134H297" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M169 102V294 M105 166H297" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M201 102V294 M105 198H297" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M233 102V294 M105 230H297" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M265 102V294 M105 262H297" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="137" y="134" width="96" height="96" fill="#fbbf24" fill-opacity="0.22" stroke="#d97706" stroke-width="4"/>
+  <text class="label" x="699" y="86" text-anchor="middle">한 칸 옆</text>
+  <rect x="603" y="102" width="192" height="192" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="603" y="102" width="32" height="32" fill="#334155"/>
+  <rect x="635" y="134" width="32" height="32" fill="#334155"/>
+  <rect x="667" y="166" width="32" height="32" fill="#334155"/>
+  <rect x="699" y="166" width="32" height="32" fill="#334155"/>
+  <rect x="699" y="198" width="32" height="32" fill="#334155"/>
+  <rect x="731" y="230" width="32" height="32" fill="#334155"/>
+  <rect x="731" y="262" width="32" height="32" fill="#334155"/>
+  <rect x="763" y="262" width="32" height="32" fill="#334155"/>
+  <path d="M635 102V294 M603 134H795" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M667 102V294 M603 166H795" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M699 102V294 M603 198H795" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M731 102V294 M603 230H795" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M763 102V294 M603 262H795" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="667" y="134" width="96" height="96" fill="#fbbf24" fill-opacity="0.22" stroke="#d97706" stroke-width="4"/>
+  <path class="arrow" d="M335 198H563"/>
+  <text class="label" x="450" y="181" text-anchor="middle">같은 필터를 이동</text>
+  <text class="note" x="450" y="332" text-anchor="middle">주황색 테두리 안의 3 × 3 영역을 보고, 한 칸 옮겨 다음 영역을 봅니다.</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">뇌의 신경세포와 인공 뉴런</title><desc id="desc">왼쪽은 가지돌기로 신호를 받아 세포체에서 모으고 축삭으로 내보내는 뇌의 신경세포, 오른쪽은 입력 x에 가중치 w를 곱해 더하고(Σ) 활성화 함수 f를 거쳐 출력을 내는 인공 뉴런. 같은 색이 같은 역할을 나타낸다.</desc>
+<defs><style>
+text { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+svg { fill:#334155; }
+.title { font-size:26px; font-weight:700; fill:#17233b; }
+.subtitle { font-size:16px; fill:#526077; }
+.panel { font-size:20px; font-weight:700; fill:#17233b; }
+.tag { font-size:17px; font-weight:700; }
+.small { font-size:14px; fill:#526077; }
+.sym { font-size:22px; font-weight:700; }
+.chip-title { font-size:15px; font-weight:700; }
+.chip { font-size:14px; fill:#475569; }
+</style>
+<marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#94a3b8" stroke-width="2"/></marker>
+<marker id="arrow-green" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#059669" stroke-width="2"/></marker>
+</defs>
+<rect width="960" height="460" fill="#f8fafc"/>
+
+<text class="title" x="480" y="43" text-anchor="middle">뇌의 신경세포와 인공 뉴런</text>
+<text class="subtitle" x="480" y="70" text-anchor="middle">같은 색은 같은 역할입니다. 둘 다 신호를 받아 모은 뒤 하나를 내보냅니다.</text>
+<line x1="480" y1="92" x2="480" y2="362" stroke="#cbd5e1" stroke-width="2"/>
+
+<!-- ===== 왼쪽: 뇌의 신경세포 ===== -->
+<text class="panel" x="240" y="104" text-anchor="middle">뇌의 신경세포</text>
+
+<!-- 가지돌기 -->
+<g fill="none" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M116 228 L82 196 L58 168 M82 196 L56 202"/>
+<path d="M112 240 L62 240 L36 226 M62 240 L38 256"/>
+<path d="M116 252 L82 286 L60 312 M82 286 L56 282"/>
+<path d="M140 204 L132 164 L112 146 M132 164 L148 140"/>
+<path d="M146 276 L142 314 L122 334 M142 314 L162 332"/>
+</g>
+<g fill="#f59e0b">
+<circle cx="58" cy="168" r="5"/><circle cx="56" cy="202" r="5"/><circle cx="36" cy="226" r="5"/><circle cx="38" cy="256" r="5"/>
+<circle cx="60" cy="312" r="5"/><circle cx="56" cy="282" r="5"/><circle cx="112" cy="146" r="5"/><circle cx="148" cy="140" r="5"/>
+<circle cx="122" cy="334" r="5"/><circle cx="162" cy="332" r="5"/>
+</g>
+
+<!-- 축삭 -->
+<g fill="none" stroke="#059669" stroke-linecap="round">
+<path d="M186 240 H380" stroke-width="7"/>
+<path d="M380 240 L420 206 M380 240 L432 240 M380 240 L420 274" stroke-width="4"/>
+</g>
+<g fill="#059669"><circle cx="420" cy="206" r="6"/><circle cx="432" cy="240" r="6"/><circle cx="420" cy="274" r="6"/></g>
+
+<!-- 세포체 -->
+<circle cx="150" cy="240" r="38" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="150" cy="240" r="11" fill="#a78bfa"/>
+
+<text class="tag" x="22" y="122" fill="#1d4ed8">가지돌기</text>
+<text class="small" x="22" y="140">신호를 받음</text>
+<text class="tag" x="285" y="204" text-anchor="middle" fill="#047857">축삭</text>
+<text class="small" x="285" y="224" text-anchor="middle">신호를 멀리 전달</text>
+<text class="tag" x="412" y="308" text-anchor="middle" fill="#047857">축삭 말단</text>
+<text class="small" x="412" y="327" text-anchor="middle">다음 세포로</text>
+<path d="M200 300 L176 270" stroke="#7c3aed" stroke-width="1.5" fill="none"/>
+<text class="tag" x="204" y="310" fill="#6d28d9">세포체</text>
+<text class="small" x="204" y="329">신호를 모아 판단</text>
+<circle cx="28" cy="351" r="5" fill="#f59e0b"/>
+<text x="40" y="356" style="font-size:14px; fill:#b45309">연결 지점마다 전달 세기가 다름</text>
+
+<!-- ===== 오른쪽: 인공 뉴런 ===== -->
+<text class="panel" x="720" y="104" text-anchor="middle">인공 뉴런</text>
+
+<g stroke="#94a3b8" stroke-width="2.5" fill="none">
+<path d="M584 160 L700 232"/><path d="M584 240 H700"/><path d="M584 320 L700 248"/>
+</g>
+<g fill="#eff6ff" stroke="#3b82f6" stroke-width="2.5">
+<circle cx="560" cy="160" r="24"/><circle cx="560" cy="240" r="24"/><circle cx="560" cy="320" r="24"/>
+</g>
+<text class="sym" x="556" y="168" text-anchor="middle" fill="#1d4ed8">x<tspan dy="5" font-size="14">1</tspan></text>
+<text class="sym" x="556" y="248" text-anchor="middle" fill="#1d4ed8">x<tspan dy="5" font-size="14">2</tspan></text>
+<text class="sym" x="556" y="328" text-anchor="middle" fill="#1d4ed8">x<tspan dy="5" font-size="14">3</tspan></text>
+<text class="tag" x="528" y="128" text-anchor="end" fill="#1d4ed8">입력</text>
+
+<text class="sym" x="650" y="186" text-anchor="middle" fill="#b45309">w<tspan dy="5" font-size="14">1</tspan></text>
+<text class="sym" x="640" y="230" text-anchor="middle" fill="#b45309">w<tspan dy="5" font-size="14">2</tspan></text>
+<text class="sym" x="650" y="310" text-anchor="middle" fill="#b45309">w<tspan dy="5" font-size="14">3</tspan></text>
+<text class="tag" x="642" y="352" text-anchor="middle" fill="#b45309">가중치</text>
+
+<rect x="700" y="206" width="64" height="68" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<rect x="764" y="206" width="64" height="68" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text class="sym" x="732" y="248" text-anchor="middle" fill="#5b21b6">Σ</text>
+<text class="sym" x="796" y="248" text-anchor="middle" fill="#5b21b6" font-style="italic">f</text>
+<text class="small" x="732" y="196" text-anchor="middle">더하기</text>
+<text class="small" x="796" y="196" text-anchor="middle">활성화 함수</text>
+<text class="tag" x="764" y="302" text-anchor="middle" fill="#6d28d9">모아서 판단</text>
+
+<path d="M829 240 H912" fill="none" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green)"/>
+<text class="tag" x="872" y="226" text-anchor="middle" fill="#047857">출력</text>
+
+<!-- ===== 아래: 대응 관계 ===== -->
+<rect x="20" y="384" width="220" height="56" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text class="chip-title" x="130" y="406" text-anchor="middle" fill="#1d4ed8">① 신호 받기</text>
+<text class="chip" x="130" y="427" text-anchor="middle">가지돌기 ↔ 입력 x</text>
+<rect x="253" y="384" width="220" height="56" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+<text class="chip-title" x="363" y="406" text-anchor="middle" fill="#b45309">② 세기 조절</text>
+<text class="chip" x="363" y="427" text-anchor="middle">연결 세기 ↔ 가중치 w</text>
+<rect x="487" y="384" width="220" height="56" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text class="chip-title" x="597" y="406" text-anchor="middle" fill="#6d28d9">③ 모아서 판단</text>
+<text class="chip" x="597" y="427" text-anchor="middle">세포체 ↔ 합 Σ, 활성화 f</text>
+<rect x="720" y="384" width="220" height="56" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text class="chip-title" x="830" y="406" text-anchor="middle" fill="#047857">④ 내보내기</text>
+<text class="chip" x="830" y="427" text-anchor="middle">축삭 ↔ 출력</text>
+
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640">
+<title>윈도우와 고장 임박 정답</title>
+<desc>엔진 1번에서 30사이클 윈도우가 과거 기록만 읽고, 윈도우 마지막 사이클 이후 20사이클 안에 고장이 나면 정답 1을 붙이는 방식을 보여 주는 그림입니다.</desc>
+<style>
+  text { font-family: 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+  .title { font-size: 23px; font-weight: 700; fill: #1f2937; }
+  .caption { font-size: 15px; fill: #64748b; }
+  .panel { font-size: 17px; font-weight: 700; fill: #334155; }
+  .lbl { font-size: 14px; fill: #334155; }
+  .lblb { font-size: 14px; font-weight: 700; fill: #334155; }
+  .tiny { font-size: 12.5px; fill: #64748b; }
+  .in { font-size: 14px; font-weight: 700; fill: #1d4ed8; }
+  .fut { font-size: 14px; font-weight: 700; fill: #b45309; }
+  .red { font-size: 14px; font-weight: 700; fill: #b91c1c; }
+  .green { font-size: 14px; font-weight: 700; fill: #15803d; }
+</style>
+<defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="1080" height="640" fill="white"/>
+<text x="540.0" y="36" text-anchor="middle" class="title">윈도우 하나에 정답 하나: 앞으로 20사이클 안에 고장 나는가</text>
+<text x="540.0" y="62" text-anchor="middle" class="caption">엔진 1번: 1~192사이클을 기록했고, 192사이클이 끝나면 고장 납니다. RUL = 192 − 현재 사이클</text>
+<text x="40" y="104" class="panel">① 175사이클까지 읽은 윈도우</text>
+<rect x="70" y="158" width="72" height="36" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="106.0" y="181" text-anchor="middle" class="tiny">1 ~ 99</text>
+<text x="146" y="182" text-anchor="middle" class="tiny">≈</text>
+<rect x="150" y="158" width="322" height="36" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="311.0" y="181" text-anchor="middle" class="tiny">더 이전 기록 (이 윈도우에는 안 씀)</text>
+<rect x="472" y="158" width="210" height="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="577.0" y="181" text-anchor="middle" class="in">입력: 146~175 (30사이클)</text>
+<rect x="682" y="158" width="119" height="36" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="741.5" y="181" text-anchor="middle" class="fut">미래</text>
+<circle cx="823" cy="176.0" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<path d="M817,170.0 L829,182.0 M829,170.0 L817,182.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<text x="847" y="181.0" class="red">고장</text>
+<line x1="682" y1="132" x2="682" y2="202" stroke="#1d4ed8" stroke-width="2"/>
+<text x="682" y="126" text-anchor="middle" class="in">지금 (175사이클)</text>
+<text x="577.0" y="150" text-anchor="middle" class="tiny">모델이 보는 것</text>
+<text x="741.5" y="150" text-anchor="middle" class="tiny">모델이 못 보는 것</text>
+<text x="40" y="218" class="lblb">사이클</text>
+<text x="40" y="242" class="lblb">RUL</text>
+<text x="482" y="218" text-anchor="middle" class="lbl">146</text>
+<text x="482" y="242" text-anchor="middle" class="lbl">46</text>
+<text x="670" y="218" text-anchor="middle" class="lbl">175</text>
+<text x="670" y="242" text-anchor="middle" class="lbl">17</text>
+<text x="789" y="218" text-anchor="middle" class="lbl">192</text>
+<text x="789" y="242" text-anchor="middle" class="lbl">0</text>
+<path d="M682,256 L682,264 L801,264 L801,256" fill="none" stroke="#b91c1c" stroke-width="2"/>
+<text x="741.5" y="286" text-anchor="middle" class="red">고장까지 17사이클 = 175사이클의 RUL 17</text>
+<rect x="300" y="304" width="480" height="40" rx="8" fill="#fef2f2" stroke="#dc2626"/>
+<text x="540.0" y="330" text-anchor="middle" class="red">17 ≤ 20  →  이 윈도우의 정답은 1 (고장 임박)</text>
+<text x="40" y="394" class="panel">② 윈도우를 한 칸씩 옮기면: 윈도우 끝이 빨간 구간에 들어오는 순간부터 정답 1</text>
+<rect x="654" y="426" width="147" height="144" fill="#fee2e2" opacity="0.7"/>
+<text x="727.5" y="420" text-anchor="middle" class="red">RUL ≤ 20 (172~192)</text>
+<line x1="150" y1="453.0" x2="801" y2="453.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="297" y="440" width="210" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="402.0" y="458" text-anchor="middle" class="in">121~150</text>
+<text x="138" y="458" text-anchor="end" class="lbl">윈도우 끝 RUL 42</text>
+<text x="819" y="458" class="green">정답 0</text>
+<text x="877" y="458" class="tiny">고장까지 42사이클 남음</text>
+<line x1="150" y1="501.0" x2="801" y2="501.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="451" y="488" width="210" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="556.0" y="506" text-anchor="middle" class="in">143~172</text>
+<text x="138" y="506" text-anchor="end" class="lbl">윈도우 끝 RUL 20</text>
+<text x="819" y="506" class="red">정답 1</text>
+<text x="877" y="506" class="tiny">가장 이른 경보 (20사이클 전)</text>
+<line x1="150" y1="549.0" x2="801" y2="549.0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="591" y="536" width="210" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="696.0" y="554" text-anchor="middle" class="in">163~192</text>
+<text x="138" y="554" text-anchor="end" class="lbl">윈도우 끝 RUL 0</text>
+<text x="819" y="554" class="red">정답 1</text>
+<text x="877" y="554" class="tiny">고장 직전 마지막 윈도우</text>
+<text x="540.0" y="606" text-anchor="middle" class="lblb">윈도우 안에는 고장 난 뒤의 기록이 없습니다. 지난 30사이클을 보고 앞으로 20사이클 안의 고장을 미리 알리는 것이 과제입니다.</text>
+</svg>

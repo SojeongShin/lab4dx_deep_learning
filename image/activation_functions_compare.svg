@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="380" viewBox="0 0 940 380">
+  <rect width="940" height="380" fill="#fbfbf8"/>
+  <text x="470" y="34" text-anchor="middle" font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" font-size="24" font-weight="700" fill="#1f2937">대표 활성화 함수 비교</text>
+  <g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" font-size="14" fill="#111827">
+    <g transform="translate(35 78)">
+      <rect width="205" height="250" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+      <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="700">Sigmoid</text>
+      <line x1="42" y1="178" x2="168" y2="178" stroke="#cbd5e1"/>
+      <line x1="42" y1="122" x2="168" y2="122" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+      <line x1="42" y1="66" x2="168" y2="66" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+      <line x1="105" y1="58" x2="105" y2="188" stroke="#9ca3af"/>
+      <polyline points="45.0,177.3 50.0,176.9 55.0,176.3 60.0,175.4 65.0,174.1 70.0,172.3 75.0,169.5 80.0,165.6 85.0,160.2 90.0,153.1 95.0,144.1 100.0,133.5 105.0,122.0 110.0,110.5 115.0,99.9 120.0,90.9 125.0,83.8 130.0,78.4 135.0,74.5 140.0,71.7 145.0,69.9 150.0,68.6 155.0,67.7 160.0,67.1 165.0,66.7" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="28" y="183" font-size="11" fill="#64748b">0</text>
+      <text x="22" y="126" font-size="11" fill="#64748b">0.5</text>
+      <text x="28" y="70" font-size="11" fill="#64748b">1</text>
+      <text x="102" y="222" text-anchor="middle">출력 범위: 0~1</text>
+    </g>
+    <g transform="translate(260 78)">
+      <rect width="205" height="250" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+      <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="700">Tanh</text>
+      <line x1="42" y1="180" x2="168" y2="180" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+      <line x1="42" y1="122" x2="168" y2="122" stroke="#cbd5e1"/>
+      <line x1="42" y1="64" x2="168" y2="64" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+      <line x1="105" y1="56" x2="105" y2="188" stroke="#9ca3af"/>
+      <polyline points="45.0,179.7 50.0,179.5 55.0,179.2 60.0,178.7 65.0,177.9 70.0,176.6 75.0,174.5 80.0,171.2 85.0,166.2 90.0,158.8 95.0,148.8 100.0,136.2 105.0,122.0 110.0,107.8 115.0,95.2 120.0,85.2 125.0,77.8 130.0,72.8 135.0,69.5 140.0,67.4 145.0,66.1 150.0,65.3 155.0,64.8 160.0,64.5 165.0,64.3" fill="none" stroke="#16a34a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="22" y="184" font-size="11" fill="#64748b">-1</text>
+      <text x="28" y="126" font-size="11" fill="#64748b">0</text>
+      <text x="28" y="68" font-size="11" fill="#64748b">1</text>
+      <text x="102" y="222" text-anchor="middle">출력 중심: 0</text>
+    </g>
+    <g transform="translate(485 78)">
+      <rect width="205" height="250" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+      <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="700">ReLU</text>
+      <line x1="42" y1="156" x2="168" y2="156" stroke="#cbd5e1"/>
+      <line x1="105" y1="58" x2="105" y2="188" stroke="#9ca3af"/>
+      <path d="M45 156 L105 156 L165 70" fill="none" stroke="#dc2626" stroke-width="4"/>
+      <text x="102" y="222" text-anchor="middle">음수는 0, 양수는 통과</text>
+    </g>
+    <g transform="translate(710 78)">
+      <rect width="205" height="250" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+      <text x="102" y="30" text-anchor="middle" font-size="18" font-weight="700">Leaky ReLU</text>
+      <line x1="42" y1="156" x2="168" y2="156" stroke="#cbd5e1"/>
+      <line x1="105" y1="58" x2="105" y2="188" stroke="#9ca3af"/>
+      <path d="M45 172 L105 156 L165 70" fill="none" stroke="#d97706" stroke-width="4"/>
+      <text x="102" y="222" text-anchor="middle">음수도 조금 통과</text>
+    </g>
+  </g>
+</svg>

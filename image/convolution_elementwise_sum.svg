@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <rect width="900" height="360" fill="#fbfbf8"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="450" y="34" text-anchor="middle" font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, Noto Sans CJK KR, NanumGothic, sans-serif" font-size="24" font-weight="700" fill="#1f2937">Convolution 한 칸 계산</text>
+  <g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, Noto Sans CJK KR, NanumGothic, sans-serif" text-anchor="middle" fill="#111827">
+    <text x="145" y="78" font-size="18" font-weight="700">입력 패치</text>
+    <g transform="translate(70 95)" font-size="20">
+      <rect width="150" height="150" fill="#ffffff" stroke="#d1d5db"/>
+      <g stroke="#d1d5db"><line x1="50" y1="0" x2="50" y2="150"/><line x1="100" y1="0" x2="100" y2="150"/><line x1="0" y1="50" x2="150" y2="50"/><line x1="0" y1="100" x2="150" y2="100"/></g>
+      <text x="25" y="32">1</text><text x="75" y="32">2</text><text x="125" y="32">0</text>
+      <text x="25" y="82">0</text><text x="75" y="82">1</text><text x="125" y="82">3</text>
+      <text x="25" y="132">2</text><text x="75" y="132">1</text><text x="125" y="132">0</text>
+    </g>
+    <text x="280" y="175" font-size="28" font-weight="700">x</text>
+    <text x="405" y="78" font-size="18" font-weight="700">필터</text>
+    <g transform="translate(330 95)" font-size="20">
+      <rect width="150" height="150" fill="#ffffff" stroke="#d1d5db"/>
+      <g stroke="#d1d5db"><line x1="50" y1="0" x2="50" y2="150"/><line x1="100" y1="0" x2="100" y2="150"/><line x1="0" y1="50" x2="150" y2="50"/><line x1="0" y1="100" x2="150" y2="100"/></g>
+      <text x="25" y="32">1</text><text x="75" y="32">0</text><text x="125" y="32">-1</text>
+      <text x="25" y="82">1</text><text x="75" y="82">0</text><text x="125" y="82">-1</text>
+      <text x="25" y="132">1</text><text x="75" y="132">0</text><text x="125" y="132">-1</text>
+    </g>
+    <line x1="505" y1="170" x2="620" y2="170" stroke="#374151" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="640" y="105" width="190" height="130" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="735" y="148" font-size="19" font-weight="700">원소곱 후 합산</text>
+    <text x="735" y="184" font-size="24" font-weight="700">결과 = 0</text>
+    <text x="735" y="214" font-size="15" fill="#374151">특징맵의 한 칸 값</text>
+  </g>
+</svg>

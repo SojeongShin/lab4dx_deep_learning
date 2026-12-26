@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="495" viewBox="0 0 1000 495" role="img" aria-labelledby="title desc">
+<title id="title">2×2 맥스 풀링으로 4×4 특징 맵이 2×2로 줄어드는 과정</title>
+<desc id="desc">입력 4×4 숫자를 색이 다른 2×2 묶음 네 개로 나눈다. 각 묶음에서 가장 큰 값 7, 9, 6, 8을 하나씩 골라 출력 2×2의 각 칸에 넣는다.</desc>
+<defs><style>
+.title{font:700 26px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#111827}.head{font:700 20px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#1f2937}.note{font:17px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#475569}.number{font:700 28px "DejaVu Sans",sans-serif;text-anchor:middle;dominant-baseline:middle}
+</style><marker id="arrow" markerWidth="11" markerHeight="11" refX="10" refY="5" orient="auto"><path d="M0 0L11 5L0 10Z" fill="#475569"/></marker></defs>
+<rect width="1000" height="495" fill="#f8fafc"/>
+<text class="title" x="500" y="42" text-anchor="middle">2 × 2 묶음마다 최댓값 하나를 남깁니다</text>
+<text class="head" x="262" y="96" text-anchor="middle">입력 특징 맵 · 4 × 4</text>
+<text class="head" x="770" y="96" text-anchor="middle">출력 특징 맵 · 2 × 2</text>
+
+<rect x="126" y="120" width="68" height="68" fill="#fff1dd" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="160.0" y="155.0" fill="#334155">1</text>
+<rect x="194" y="120" width="68" height="68" fill="#fff1dd" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="228.0" cy="154.0" r="24" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+<text class="number" x="228.0" y="155.0" fill="#d97706">7</text>
+<rect x="262" y="120" width="68" height="68" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="296.0" y="155.0" fill="#334155">2</text>
+<rect x="330" y="120" width="68" height="68" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="364.0" y="155.0" fill="#334155">4</text>
+<rect x="126" y="188" width="68" height="68" fill="#fff1dd" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="160.0" y="223.0" fill="#334155">3</text>
+<rect x="194" y="188" width="68" height="68" fill="#fff1dd" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="228.0" y="223.0" fill="#334155">4</text>
+<rect x="262" y="188" width="68" height="68" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="296.0" cy="222.0" r="24" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>
+<text class="number" x="296.0" y="223.0" fill="#0284c7">9</text>
+<rect x="330" y="188" width="68" height="68" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="364.0" y="223.0" fill="#334155">1</text>
+<rect x="126" y="256" width="68" height="68" fill="#dcfce7" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="160.0" cy="290.0" r="24" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+<text class="number" x="160.0" y="291.0" fill="#16a34a">6</text>
+<rect x="194" y="256" width="68" height="68" fill="#dcfce7" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="228.0" y="291.0" fill="#334155">2</text>
+<rect x="262" y="256" width="68" height="68" fill="#f3e8ff" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="296.0" y="291.0" fill="#334155">5</text>
+<rect x="330" y="256" width="68" height="68" fill="#f3e8ff" stroke="#94a3b8" stroke-width="1.5"/>
+<circle cx="364.0" cy="290.0" r="24" fill="#ffffff" stroke="#9333ea" stroke-width="3"/>
+<text class="number" x="364.0" y="291.0" fill="#9333ea">8</text>
+<rect x="126" y="324" width="68" height="68" fill="#dcfce7" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="160.0" y="359.0" fill="#334155">0</text>
+<rect x="194" y="324" width="68" height="68" fill="#dcfce7" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="228.0" y="359.0" fill="#334155">5</text>
+<rect x="262" y="324" width="68" height="68" fill="#f3e8ff" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="296.0" y="359.0" fill="#334155">3</text>
+<rect x="330" y="324" width="68" height="68" fill="#f3e8ff" stroke="#94a3b8" stroke-width="1.5"/>
+<text class="number" x="364.0" y="359.0" fill="#334155">2</text>
+<path d="M262 120V392 M126 256H398" stroke="#475569" stroke-width="3"/>
+<path d="M449 255H645" fill="none" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+<text class="note" x="546" y="231" text-anchor="middle">네 칸 중 가장 큰 값 하나씩</text>
+
+<rect x="702" y="188" width="68" height="68" fill="#fff1dd" stroke="#d97706" stroke-width="2.5"/>
+<text class="number" x="736" y="223" fill="#d97706">7</text>
+<rect x="770" y="188" width="68" height="68" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+<text class="number" x="804" y="223" fill="#0284c7">9</text>
+<rect x="702" y="256" width="68" height="68" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<text class="number" x="736" y="291" fill="#16a34a">6</text>
+<rect x="770" y="256" width="68" height="68" fill="#f3e8ff" stroke="#9333ea" stroke-width="2.5"/>
+<text class="number" x="804" y="291" fill="#9333ea">8</text>
+<rect x="87" y="424" width="826" height="48" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text class="note" x="500" y="455" text-anchor="middle">주황색 묶음: 1 · 7 · 3 · 4 → 7 하나만 남음     |     전체: 16칸 → 4칸</text>
+</svg>

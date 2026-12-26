@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">NMS 중복 박스 제거</title>
+  <desc id="desc">같은 객체를 가리키는 여러 후보 박스 중 점수가 높은 하나를 남기는 NMS 흐름</desc>
+  <defs>
+    <style>
+      .bg { fill: #fbfbf7; }
+      .panel { fill: #ffffff; stroke: #d1d5db; stroke-width: 2; rx: 12; }
+      .title { font: 700 24px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .label { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #4b5563; }
+      .arrow { stroke: #374151; stroke-width: 3; marker-end: url(#arrow); fill: none; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="900" height="520"/>
+  <text class="title" x="450" y="44" text-anchor="middle">NMS는 같은 객체의 중복 박스를 줄인다</text>
+
+  <rect class="panel" x="70" y="120" width="250" height="280"/>
+  <text class="label" x="195" y="156" text-anchor="middle">후보 박스</text>
+  <rect x="120" y="206" width="130" height="110" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="145" y="222" width="82" height="64" fill="#facc15" stroke="#ca8a04"/>
+  <rect x="132" y="198" width="108" height="98" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <rect x="144" y="210" width="108" height="98" fill="none" stroke="#22c55e" stroke-width="3"/>
+  <rect x="154" y="220" width="108" height="98" fill="none" stroke="#3b82f6" stroke-width="3"/>
+  <text class="small" x="195" y="350" text-anchor="middle">점수: 0.93, 0.87, 0.72</text>
+
+  <path class="arrow" d="M340 260H424"/>
+  <rect class="panel" x="442" y="120" width="170" height="280"/>
+  <text class="label" x="527" y="156" text-anchor="middle">NMS</text>
+  <text class="small" x="527" y="214" text-anchor="middle">점수 높은 박스 선택</text>
+  <text class="small" x="527" y="246" text-anchor="middle">IoU가 큰 박스 제거</text>
+  <text class="small" x="527" y="278" text-anchor="middle">다음 박스 반복</text>
+
+  <path class="arrow" d="M632 260H696"/>
+  <rect class="panel" x="714" y="120" width="130" height="280"/>
+  <text class="label" x="779" y="156" text-anchor="middle">최종 결과</text>
+  <rect x="738" y="206" width="82" height="82" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="752" y="222" width="54" height="48" fill="#facc15" stroke="#ca8a04"/>
+  <rect x="746" y="214" width="68" height="64" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <text class="small" x="779" y="350" text-anchor="middle">한 객체당 박스 하나</text>
+</svg>
