@@ -35,6 +35,7 @@ SETUP = {
     "실습/강판결함탐지-9/미니실습_강판결함_탐지.ipynb": 'koreanize-matplotlib gdown ultralytics==8.4.211 pi-heif',
     "실습/부품사진OKNG-7/미니실습_부품사진_OKNG.ipynb": 'koreanize-matplotlib gdown',
     "실습/자전거대여LSTM-5/미니실습_자전거대여_LSTM.ipynb": '',
+    "추가학습/삼성전자 주식가격 예측 프로젝트.ipynb": 'finance-datareader "pandas<3"',
 }
 
 
