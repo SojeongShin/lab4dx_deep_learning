@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="805" viewBox="0 0 1280 805" role="img" aria-labelledby="title desc">
+<title id="title">ResNet18 구조에서 전이학습과 처음부터 학습의 가중치 차이</title>
+<desc id="desc">같은 ResNet18 구조를 두 줄로 그렸다. 입력은 3×224×224 용접 사진이고 conv1, maxpool, layer1부터 layer4, avgpool, 새 fc를 지나 불량 점수 하나가 나온다. 위쪽 처음부터 학습은 conv1부터 layer4와 fc의 가중치를 무작위 값에서 학습한다. 아래쪽 전이학습은 ImageNet에서 배운 conv1과 layer1부터 layer3의 가중치를 고정하고 layer4는 미세조정하며 새 fc를 학습한다. avgpool은 학습할 가중치가 없다.</desc>
+<defs>
+<style>
+text { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill:#334155; }
+.title { font-size:30px; font-weight:700; fill:#0f172a; }
+.subtitle { font-size:19px; fill:#475569; }
+.panel-title { font-size:23px; font-weight:700; fill:#0f172a; }
+.side-note { font-size:17px; fill:#64748b; }
+.stage-label { font-size:18px; font-weight:700; fill:#334155; }
+.shape { font-size:17px; fill:#64748b; }
+.foot-note { font-size:16px; fill:#64748b; }
+.band-text { font-size:17px; font-weight:700; }
+.blue-text { fill:#1d4ed8; } .purple-text { fill:#5b21b6; }
+.badge-text { font-size:19px; font-weight:700; fill:#ffffff; }
+.score { font-size:23px; font-weight:700; fill:#5b21b6; }
+.legend { font-size:17px; }
+.footer { font-size:19px; font-weight:600; fill:#334155; }
+.panel { fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; }
+.photo { fill:#e2e8f0; stroke:#64748b; stroke-width:2; }
+.badge { fill:#334155; }
+.blue-band { fill:#eff6ff; stroke:#bfdbfe; stroke-width:1; }
+.purple-band { fill:#ede9fe; stroke:#ddd6fe; stroke-width:1; }
+.arrow { fill:none; stroke:#64748b; stroke-width:2.3; marker-end:url(#arrow-gray); }
+</style>
+<marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker>
+</defs>
+<rect width="1280" height="805" rx="20" fill="#f8fafc"/>
+<text class="title" x="30" y="46" text-anchor="start" >ResNet18에서 실제로 어느 층을 바꾸나</text>
+<text class="subtitle" x="30" y="79" text-anchor="start" >두 모델은 같은 구조와 용접 사진을 사용합니다. 색이 다른 부분이 학습의 차이입니다.</text>
+<rect class="blue-band" x="522" y="98" width="18" height="18" rx="4"/>
+<text class="legend" x="549" y="113" text-anchor="start" >가져온 가중치 고정</text>
+<rect class="purple-band" x="755" y="98" width="18" height="18" rx="4"/>
+<text class="legend" x="782" y="113" text-anchor="start" >용접 사진으로 가중치 학습</text>
+<text class="legend" x="1228" y="113" text-anchor="end" >회색 avgpool: 학습할 가중치 없음</text>
+<rect class="panel" x="24" y="139" width="1232" height="285" rx="18"/>
+<rect class="badge" x="48" y="157" width="30" height="30" rx="15"/>
+<text class="badge-text" x="63" y="180" text-anchor="middle" >A</text>
+<text class="panel-title" x="92" y="181" text-anchor="start" >처음부터 학습 (from scratch)</text>
+<text class="side-note" x="1230" y="180" text-anchor="end" >conv1~layer4와 fc를 모두 새로 학습</text>
+<rect class="purple-band" x="203" y="197" width="774" height="28" rx="14"/>
+<text class="band-text purple-text" x="590" y="217" text-anchor="middle" >특징 추출부 전체: 무작위 가중치에서 학습</text>
+<rect class="photo" x="54" y="245" width="112" height="80" rx="9"/>
+<path d="M63 263 H157 M63 307 H157" stroke="#94a3b8" stroke-width="2"/>
+<path d="M64 284 L78 281 L88 287 L101 283 L112 289 L126 283 L139 288 L156 284" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 296 H157" stroke="#cbd5e1" stroke-width="1.5"/>
+<path class="arrow" d="M172 285 H201"/>
+<rect x="226" y="240.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="221" y="243.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="216" y="246.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M240.4 253.0 V317.0 M223.0 271.7 H283.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M264.8 253.0 V317.0 M223.0 297.5 H283.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M311 285 H372"/>
+<rect x="398" y="240.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="393" y="243.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="388" y="246.0" width="74" height="78" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M412.4 253.0 V317.0 M395.0 271.7 H455.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M436.8 253.0 V317.0 M395.0 297.5 H455.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M483 285 H542"/>
+<rect x="573" y="243.0" width="64" height="66" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="568" y="246.0" width="64" height="66" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="563" y="249.0" width="64" height="66" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="558" y="252.0" width="64" height="66" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M579.1 259.0 V311.0 M565.0 273.8 H615.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M600.2 259.0 V311.0 M565.0 295.6 H615.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M648 285 H712"/>
+<rect x="748" y="246.0" width="54" height="54" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="743" y="249.0" width="54" height="54" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="738" y="252.0" width="54" height="54" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="733" y="255.0" width="54" height="54" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="728" y="258.0" width="54" height="54" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M745.8 265.0 V305.0 M735.0 275.8 H775.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M763.6 265.0 V305.0 M735.0 293.6 H775.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M813 285 H877"/>
+<rect x="918" y="248.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="913" y="251.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="908" y="254.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="903" y="257.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="898" y="260.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="893" y="263.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M907.5 270.0 V300.0 M900.0 277.5 H930.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M922.0 270.0 V300.0 M900.0 292.0 H930.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M981 285 H1024"/>
+<rect x="1060" y="248" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1056" y="250" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1052" y="252" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1048" y="254" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1044" y="256" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<path class="arrow" d="M1093 285 H1161"/>
+<circle cx="1202" cy="285" r="28" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text class="score" x="1202" y="292" text-anchor="middle" >1</text>
+<text class="stage-label" x="110" y="356" text-anchor="middle" >용접 사진</text>
+<text class="shape" x="110" y="380" text-anchor="middle" >3 × 224 × 224</text>
+<text class="stage-label" x="253" y="356" text-anchor="middle" >conv1 → maxpool</text>
+<text class="shape" x="253" y="380" text-anchor="middle" >64 × 56 × 56</text>
+<text class="stage-label" x="426" y="356" text-anchor="middle" >layer1 ×2</text>
+<text class="shape" x="426" y="380" text-anchor="middle" >64 × 56 × 56</text>
+<text class="stage-label" x="596" y="356" text-anchor="middle" >layer2 ×2</text>
+<text class="shape" x="596" y="380" text-anchor="middle" >128 × 28 × 28</text>
+<text class="stage-label" x="766" y="356" text-anchor="middle" >layer3 ×2</text>
+<text class="shape" x="766" y="380" text-anchor="middle" >256 × 14 × 14</text>
+<text class="stage-label" x="931" y="356" text-anchor="middle" >layer4 ×2</text>
+<text class="shape" x="931" y="380" text-anchor="middle" >512 × 7 × 7</text>
+<text class="stage-label" x="1063" y="356" text-anchor="middle" >avgpool</text>
+<text class="shape" x="1063" y="380" text-anchor="middle" >512 × 1 × 1</text>
+<text class="stage-label" x="1202" y="356" text-anchor="middle" >새 fc</text>
+<text class="shape" x="1202" y="380" text-anchor="middle" >점수 1개</text>
+<text class="foot-note" x="640" y="410" text-anchor="middle" >layer1~4는 각각 잔차 블록 2개로 이루어집니다.</text>
+<rect class="panel" x="24" y="456" width="1232" height="285" rx="18"/>
+<rect class="badge" x="48" y="474" width="30" height="30" rx="15"/>
+<text class="badge-text" x="63" y="497" text-anchor="middle" >B</text>
+<text class="panel-title" x="92" y="498" text-anchor="start" >전이학습 (transfer learning)</text>
+<text class="side-note" x="1230" y="497" text-anchor="end" >conv1~layer3 고정 · layer4와 fc 학습</text>
+<rect class="blue-band" x="203" y="514" width="627" height="28" rx="14"/>
+<text class="band-text blue-text" x="516" y="534" text-anchor="middle" >ImageNet에서 배운 가중치 고정</text>
+<rect class="purple-band" x="876" y="514" width="101" height="28" rx="14"/>
+<text class="band-text purple-text" x="926" y="534" text-anchor="middle" >미세조정</text>
+<rect class="photo" x="54" y="562" width="112" height="80" rx="9"/>
+<path d="M63 580 H157 M63 624 H157" stroke="#94a3b8" stroke-width="2"/>
+<path d="M64 601 L78 598 L88 604 L101 600 L112 606 L126 600 L139 605 L156 601" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64 613 H157" stroke="#cbd5e1" stroke-width="1.5"/>
+<path class="arrow" d="M172 602 H201"/>
+<rect x="226" y="557.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="221" y="560.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="216" y="563.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<path d="M240.4 570.0 V634.0 M223.0 588.7 H283.0" stroke="#bfdbfe" stroke-width="1"/>
+<path d="M264.8 570.0 V634.0 M223.0 614.5 H283.0" stroke="#bfdbfe" stroke-width="1"/>
+<path class="arrow" d="M311 602 H372"/>
+<rect x="398" y="557.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="393" y="560.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="388" y="563.0" width="74" height="78" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<path d="M412.4 570.0 V634.0 M395.0 588.7 H455.0" stroke="#bfdbfe" stroke-width="1"/>
+<path d="M436.8 570.0 V634.0 M395.0 614.5 H455.0" stroke="#bfdbfe" stroke-width="1"/>
+<path class="arrow" d="M483 602 H542"/>
+<rect x="573" y="560.0" width="64" height="66" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="568" y="563.0" width="64" height="66" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="563" y="566.0" width="64" height="66" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="558" y="569.0" width="64" height="66" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<path d="M579.1 576.0 V628.0 M565.0 590.8 H615.0" stroke="#bfdbfe" stroke-width="1"/>
+<path d="M600.2 576.0 V628.0 M565.0 612.6 H615.0" stroke="#bfdbfe" stroke-width="1"/>
+<path class="arrow" d="M648 602 H712"/>
+<rect x="748" y="563.0" width="54" height="54" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="743" y="566.0" width="54" height="54" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="738" y="569.0" width="54" height="54" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="733" y="572.0" width="54" height="54" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<rect x="728" y="575.0" width="54" height="54" rx="4" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<path d="M745.8 582.0 V622.0 M735.0 592.8 H775.0" stroke="#bfdbfe" stroke-width="1"/>
+<path d="M763.6 582.0 V622.0 M735.0 610.6 H775.0" stroke="#bfdbfe" stroke-width="1"/>
+<path class="arrow" d="M813 602 H877"/>
+<rect x="918" y="565.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="913" y="568.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="908" y="571.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="903" y="574.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="898" y="577.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<rect x="893" y="580.0" width="44" height="44" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<path d="M907.5 587.0 V617.0 M900.0 594.5 H930.0" stroke="#c4b5fd" stroke-width="1"/>
+<path d="M922.0 587.0 V617.0 M900.0 609.0 H930.0" stroke="#c4b5fd" stroke-width="1"/>
+<path class="arrow" d="M981 602 H1024"/>
+<rect x="1060" y="565" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1056" y="567" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1052" y="569" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1048" y="571" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<rect x="1044" y="573" width="19" height="58" rx="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<path class="arrow" d="M1093 602 H1161"/>
+<circle cx="1202" cy="602" r="28" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text class="score" x="1202" y="609" text-anchor="middle" >1</text>
+<text class="stage-label" x="110" y="673" text-anchor="middle" >용접 사진</text>
+<text class="shape" x="110" y="697" text-anchor="middle" >3 × 224 × 224</text>
+<text class="stage-label" x="253" y="673" text-anchor="middle" >conv1 → maxpool</text>
+<text class="shape" x="253" y="697" text-anchor="middle" >64 × 56 × 56</text>
+<text class="stage-label" x="426" y="673" text-anchor="middle" >layer1 ×2</text>
+<text class="shape" x="426" y="697" text-anchor="middle" >64 × 56 × 56</text>
+<text class="stage-label" x="596" y="673" text-anchor="middle" >layer2 ×2</text>
+<text class="shape" x="596" y="697" text-anchor="middle" >128 × 28 × 28</text>
+<text class="stage-label" x="766" y="673" text-anchor="middle" >layer3 ×2</text>
+<text class="shape" x="766" y="697" text-anchor="middle" >256 × 14 × 14</text>
+<text class="stage-label" x="931" y="673" text-anchor="middle" >layer4 ×2</text>
+<text class="shape" x="931" y="697" text-anchor="middle" >512 × 7 × 7</text>
+<text class="stage-label" x="1063" y="673" text-anchor="middle" >avgpool</text>
+<text class="shape" x="1063" y="697" text-anchor="middle" >512 × 1 × 1</text>
+<text class="stage-label" x="1202" y="673" text-anchor="middle" >새 fc</text>
+<text class="shape" x="1202" y="697" text-anchor="middle" >점수 1개</text>
+<text class="foot-note" x="640" y="727" text-anchor="middle" >layer1~4는 각각 잔차 블록 2개로 이루어집니다.</text>
+<text class="footer" x="640" y="782" text-anchor="middle" >특징 맵은 layer2부터 단계적으로 작아지고, 분류기 fc는 새 과제에 맞게 교체됩니다.</text>
+</svg>

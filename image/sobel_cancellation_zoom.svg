@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="555" viewBox="0 0 1080 555" role="img" aria-labelledby="title desc">
+<title id="title">같은 Sobel 필터가 일정한 밝기와 경계에서 내는 값</title>
+<desc id="desc">검은 기둥과 흰 벽 사진의 일부를 픽셀 격자로 확대한다. 같은 3×3 Sobel 필터를 흰 벽에 놓으면 왼쪽 마이너스 4와 오른쪽 플러스 4가 상쇄되어 0이다. 기둥과 벽의 경계에 놓으면 어두운 왼쪽은 0, 밝은 오른쪽은 4여서 결과가 4이다.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.title{font:700 26px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#111827}
+.label{font:700 18px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#334155}
+.note{font:16px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#475569}
+.calc{font:700 20px "DejaVu Sans",sans-serif;fill:#1f2937}
+.small{font:700 20px "DejaVu Sans",sans-serif;text-anchor:middle;dominant-baseline:middle}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker></defs>
+<rect class="bg" width="1080" height="555"/>
+<text class="title" x="540" y="44" text-anchor="middle">같은 Sobel 필터, 다른 위치</text>
+<text class="label" x="172" y="94" text-anchor="middle">사진의 작은 부분</text>
+<rect x="62" y="116" width="220" height="205" fill="#fafafa" stroke="#94a3b8" stroke-width="2"/>
+<rect x="62" y="116" width="73" height="205" fill="#20232a"/>
+<rect x="102" y="159" width="84" height="102" fill="none" stroke="#f97316" stroke-width="4"/>
+<text class="note" x="172" y="352" text-anchor="middle">검은 기둥과 흰 벽</text>
+<path d="M299 217H363" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+<text class="note" x="333" y="200" text-anchor="middle">확대</text>
+<text class="label" x="617" y="94" text-anchor="middle">픽셀을 확대해 단순화한 모습</text>
+
+<rect x="392" y="116" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="419.5" y="143.5" fill="#ffffff">0</text>
+<rect x="447" y="116" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="474.5" y="143.5" fill="#ffffff">0</text>
+<rect x="502" y="116" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="529.5" y="143.5" fill="#ffffff">0</text>
+<rect x="557" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="584.5" y="143.5" fill="#111827">1</text>
+<rect x="612" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="639.5" y="143.5" fill="#111827">1</text>
+<rect x="667" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="694.5" y="143.5" fill="#111827">1</text>
+<rect x="722" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="749.5" y="143.5" fill="#111827">1</text>
+<rect x="777" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="804.5" y="143.5" fill="#111827">1</text>
+<rect x="832" y="116" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="859.5" y="143.5" fill="#111827">1</text>
+<rect x="392" y="171" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="419.5" y="198.5" fill="#ffffff">0</text>
+<rect x="447" y="171" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="474.5" y="198.5" fill="#ffffff">0</text>
+<rect x="502" y="171" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="529.5" y="198.5" fill="#ffffff">0</text>
+<rect x="557" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="584.5" y="198.5" fill="#111827">1</text>
+<rect x="612" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="639.5" y="198.5" fill="#111827">1</text>
+<rect x="667" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="694.5" y="198.5" fill="#111827">1</text>
+<rect x="722" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="749.5" y="198.5" fill="#111827">1</text>
+<rect x="777" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="804.5" y="198.5" fill="#111827">1</text>
+<rect x="832" y="171" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="859.5" y="198.5" fill="#111827">1</text>
+<rect x="392" y="226" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="419.5" y="253.5" fill="#ffffff">0</text>
+<rect x="447" y="226" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="474.5" y="253.5" fill="#ffffff">0</text>
+<rect x="502" y="226" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="529.5" y="253.5" fill="#ffffff">0</text>
+<rect x="557" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="584.5" y="253.5" fill="#111827">1</text>
+<rect x="612" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="639.5" y="253.5" fill="#111827">1</text>
+<rect x="667" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="694.5" y="253.5" fill="#111827">1</text>
+<rect x="722" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="749.5" y="253.5" fill="#111827">1</text>
+<rect x="777" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="804.5" y="253.5" fill="#111827">1</text>
+<rect x="832" y="226" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="859.5" y="253.5" fill="#111827">1</text>
+<rect x="392" y="281" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="419.5" y="308.5" fill="#ffffff">0</text>
+<rect x="447" y="281" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="474.5" y="308.5" fill="#ffffff">0</text>
+<rect x="502" y="281" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="529.5" y="308.5" fill="#ffffff">0</text>
+<rect x="557" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="584.5" y="308.5" fill="#111827">1</text>
+<rect x="612" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="639.5" y="308.5" fill="#111827">1</text>
+<rect x="667" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="694.5" y="308.5" fill="#111827">1</text>
+<rect x="722" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="749.5" y="308.5" fill="#111827">1</text>
+<rect x="777" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="804.5" y="308.5" fill="#111827">1</text>
+<rect x="832" y="281" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="859.5" y="308.5" fill="#111827">1</text>
+<rect x="392" y="336" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="419.5" y="363.5" fill="#ffffff">0</text>
+<rect x="447" y="336" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="474.5" y="363.5" fill="#ffffff">0</text>
+<rect x="502" y="336" width="55" height="55" fill="#20232a" stroke="#94a3b8"/><text class="small" x="529.5" y="363.5" fill="#ffffff">0</text>
+<rect x="557" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="584.5" y="363.5" fill="#111827">1</text>
+<rect x="612" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="639.5" y="363.5" fill="#111827">1</text>
+<rect x="667" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="694.5" y="363.5" fill="#111827">1</text>
+<rect x="722" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="749.5" y="363.5" fill="#111827">1</text>
+<rect x="777" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="804.5" y="363.5" fill="#111827">1</text>
+<rect x="832" y="336" width="55" height="55" fill="#ffffff" stroke="#94a3b8"/><text class="small" x="859.5" y="363.5" fill="#111827">1</text>
+<rect x="502" y="171" width="165" height="165" rx="4" fill="none" stroke="#ea580c" stroke-width="6"/>
+<rect x="722" y="171" width="165" height="165" rx="4" fill="none" stroke="#2563eb" stroke-width="6"/>
+<text class="note" x="640" y="410" text-anchor="middle">검정 = 0, 흰색 = 1로 단순화했습니다.</text>
+<rect x="58" y="435" width="462" height="95" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<rect x="560" y="435" width="462" height="95" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text class="label" x="83" y="466" fill="#9a3412">주황색: 밝기가 바뀌는 경계</text>
+<text class="calc" x="83" y="502">0 + (1 + 2 + 1) = 4</text>
+<text class="label" x="585" y="466" fill="#1d4ed8">파란색: 밝기가 일정한 벽</text>
+<text class="calc" x="585" y="502">(-1 - 2 - 1) + (1 + 2 + 1) = 0</text>
+</svg>

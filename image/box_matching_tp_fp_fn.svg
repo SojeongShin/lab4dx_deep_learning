@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
+  <title id="title">박스 단위 TP·FP·FN 세기</title>
+  <desc id="desc">사진 한 장의 정답 박스 3개와 예측 박스 4개를 짝지어 TP 2개, FP 2개, FN 1개를 세고 재현율과 정밀도를 계산하는 그림</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 24px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .label { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+      .tag { font: 700 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #ffffff; }
+      .formula { font: 700 18px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #0f766e; }
+      .truth { fill: none; stroke: #ef4444; stroke-width: 3; }
+      .pred { fill: none; stroke: #2563eb; stroke-width: 2.5; stroke-dasharray: 7 4; }
+    </style>
+  </defs>
+  <rect class="bg" width="900" height="540"/>
+  <text class="title" x="450" y="44" text-anchor="middle">예측 박스를 정답 박스와 짝지어 TP·FP·FN을 센다</text>
+
+  <!-- 왼쪽: 사진 한 장 -->
+  <rect class="panel" x="30" y="76" width="450" height="434" rx="12"/>
+  <text class="label" x="255" y="106" text-anchor="middle">사진 한 장 (한 클래스만)</text>
+  <rect x="50" y="120" width="410" height="340" fill="#e2e8f0" rx="6"/>
+
+  <!-- 정답 A + P1(TP) + P3(중복 FP) -->
+  <rect class="truth" x="90" y="160" width="120" height="100"/>
+  <text class="small" x="90" y="152" fill="#ef4444" style="fill:#ef4444;font-weight:700">정답 A</text>
+  <rect class="pred" x="100" y="170" width="120" height="100"/>
+  <text class="small" x="224" y="186" style="fill:#2563eb;font-weight:700">P1</text>
+  <rect class="pred" x="84" y="176" width="112" height="100"/>
+  <text class="small" x="62" y="292" style="fill:#2563eb;font-weight:700">P3</text>
+
+  <!-- 정답 B + P2(TP) -->
+  <rect class="truth" x="300" y="150" width="120" height="90"/>
+  <text class="small" x="300" y="142" style="fill:#ef4444;font-weight:700">정답 B</text>
+  <rect class="pred" x="306" y="158" width="118" height="88"/>
+  <text class="small" x="402" y="264" style="fill:#2563eb;font-weight:700">P2</text>
+
+  <!-- 정답 C: 예측 없음(FN) -->
+  <rect class="truth" x="300" y="340" width="90" height="80"/>
+  <text class="small" x="300" y="332" style="fill:#ef4444;font-weight:700">정답 C</text>
+  <rect x="314" y="368" width="62" height="24" rx="12" fill="#7c3aed"/>
+  <text class="tag" x="345" y="385" text-anchor="middle">FN</text>
+
+  <!-- P4: 엉뚱한 곳(FP) -->
+  <rect class="pred" x="100" y="350" width="90" height="70"/>
+  <text class="small" x="100" y="342" style="fill:#2563eb;font-weight:700">P4</text>
+
+  <!-- 범례 -->
+  <line x1="70" y1="485" x2="104" y2="485" stroke="#ef4444" stroke-width="3"/>
+  <text class="small" x="112" y="490">정답 박스</text>
+  <line x1="210" y1="485" x2="244" y2="485" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="7 4"/>
+  <text class="small" x="252" y="490">예측 박스 (P 번호 = 신뢰도 순)</text>
+
+  <!-- 오른쪽: 판정표 -->
+  <rect class="panel" x="500" y="76" width="370" height="434" rx="12"/>
+  <text class="label" x="685" y="106" text-anchor="middle">신뢰도 높은 예측부터 하나씩 판정</text>
+
+  <text class="small" x="520" y="146" style="fill:#111827;font-weight:700">P1 (0.92)</text>
+  <text class="small" x="610" y="146">정답 A와 IoU 0.70</text>
+  <rect x="790" y="129" width="60" height="24" rx="12" fill="#10b981"/>
+  <text class="tag" x="820" y="146" text-anchor="middle">TP</text>
+
+  <text class="small" x="520" y="186" style="fill:#111827;font-weight:700">P2 (0.85)</text>
+  <text class="small" x="610" y="186">정답 B와 IoU 0.79</text>
+  <rect x="790" y="169" width="60" height="24" rx="12" fill="#10b981"/>
+  <text class="tag" x="820" y="186" text-anchor="middle">TP</text>
+
+  <text class="small" x="520" y="226" style="fill:#111827;font-weight:700">P3 (0.61)</text>
+  <text class="small" x="610" y="226">A와 IoU 0.62지만</text>
+  <text class="small" x="610" y="245">A는 이미 P1과 짝지음</text>
+  <rect x="790" y="209" width="60" height="24" rx="12" fill="#f97316"/>
+  <text class="tag" x="820" y="226" text-anchor="middle">FP</text>
+
+  <text class="small" x="520" y="285" style="fill:#111827;font-weight:700">P4 (0.40)</text>
+  <text class="small" x="610" y="285">겹치는 정답이 없음</text>
+  <rect x="790" y="268" width="60" height="24" rx="12" fill="#f97316"/>
+  <text class="tag" x="820" y="285" text-anchor="middle">FP</text>
+
+  <line x1="520" y1="306" x2="850" y2="306" stroke="#e2e8f0" stroke-width="2"/>
+  <text class="small" x="520" y="332" style="fill:#111827;font-weight:700">정답 C</text>
+  <text class="small" x="610" y="332">아무 예측도 못 받음</text>
+  <rect x="790" y="315" width="60" height="24" rx="12" fill="#7c3aed"/>
+  <text class="tag" x="820" y="332" text-anchor="middle">FN</text>
+
+  <rect x="520" y="358" width="330" height="134" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text class="label" x="685" y="386" text-anchor="middle">TP 2 · FP 2 · FN 1</text>
+  <text class="formula" x="685" y="424" text-anchor="middle">재현율 = 2 / (2 + 1) = 67%</text>
+  <text class="formula" x="685" y="458" text-anchor="middle">정밀도 = 2 / (2 + 2) = 50%</text>
+  <text class="small" x="685" y="482" text-anchor="middle">정답 하나에는 예측 하나만 붙는다</text>
+</svg>

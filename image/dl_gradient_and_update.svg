@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">기울기는 바꿀 방향을 알려 주고, step은 실제로 바꿉니다</title>
+<desc id="desc">설명용 손실 (w-2)의 제곱에서 w4의 기울기는 4다. SGD 학습률0.1로 w3.6으로 이동한다. 별도의 흐름에는 이전 기울기 초기화, 예측과 손실, 역전파, 업데이트를 표시했다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9 Z" fill="#526077"/></marker></defs>
+<rect width="1000" height="620" fill="#f7f9fc"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<text x="500" y="43" font-size="28" fill="#17233b" font-weight="700" text-anchor="middle">기울기는 바꿀 방향을 알려 주고, step은 실제로 바꿉니다</text>
+<text x="500" y="80" font-size="21" fill="#526077" font-weight="400" text-anchor="middle">손실이 크다는 사실만으로는 어떤 가중치를 어느 쪽으로 바꿀지 알 수 없습니다.</text>
+<rect x="20" y="112" width="445" height="394" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<rect x="490" y="112" width="490" height="394" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="242" y="153" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle">기울기: w를 조금 바꾸면?</text>
+<text x="735" y="153" font-size="24" fill="#087f68" font-weight="700" text-anchor="middle">계산과 업데이트를 구분하기</text>
+<line x1="70" y1="389" x2="433" y2="389" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="70" y1="389" x2="70" y2="185" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="90" y="192" font-size="19" fill="#526077" font-weight="400" text-anchor="middle">손실</text>
+<text x="421" y="422" font-size="22" fill="#526077" font-weight="400" text-anchor="middle">w</text>
+<path d="M85 216 L92.6 230.82 L100.2 244.88 L107.8 258.18 L115.4 270.71999999999997 L123 282.5 L130.6 293.52 L138.2 303.78 L145.8 313.28 L153.4 322.02 L161 330 L168.60000000000002 337.22 L176.2 343.68 L183.8 349.38 L191.39999999999998 354.32 L199 358.5 L206.60000000000002 361.92 L214.2 364.58 L221.8 366.48 L229.4 367.62 L237 368 L244.6 367.62 L252.20000000000002 366.48 L259.79999999999995 364.58 L267.4 361.92 L275 358.5 L282.6 354.32 L290.20000000000005 349.38 L297.79999999999995 343.68 L305.4 337.22 L313 330 L320.6 322.02 L328.20000000000005 313.28 L335.79999999999995 303.78000000000003 L343.4 293.52 L351 282.5 L358.6 270.71999999999997 L366.2 258.17999999999995 L373.8 244.88000000000002 L381.4 230.82 L389 216" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="389" cy="216" r="7" fill="#eaf2ff" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="358.6" cy="270.71999999999997" r="7" fill="#e8f7f1" stroke="#087f68" stroke-width="2.5"/>
+<line x1="383" y1="228" x2="363.6" y2="258.71999999999997" stroke="#087f68" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="310" y="202" font-size="20" fill="#2563eb" font-weight="700" text-anchor="middle">현재 w = 4</text>
+<text x="218" y="260" font-size="20" fill="#087f68" font-weight="400" text-anchor="middle">w를 줄이면</text>
+<text x="218" y="289" font-size="20" fill="#087f68" font-weight="400" text-anchor="middle">손실이 내려감</text>
+<text x="242" y="467" font-size="21" fill="#17233b" font-weight="500" text-anchor="middle">기울기 +4, lr 0.1 → w = 3.6</text>
+<rect x="512" y="183" width="446" height="60" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="530" y="205" font-size="20" fill="#17233b" font-weight="700" text-anchor="start">zero_grad()</text>
+<text x="530" y="237" font-size="19" fill="#526077" font-weight="400" text-anchor="start">이전 기울기를 비움</text>
+<rect x="512" y="258" width="446" height="60" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="530" y="280" font-size="20" fill="#17233b" font-weight="700" text-anchor="start">모델 → 손실 계산</text>
+<text x="530" y="312" font-size="19" fill="#526077" font-weight="400" text-anchor="start">현재 예측이 얼마나 틀렸나</text>
+<rect x="512" y="333" width="446" height="60" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="530" y="355" font-size="20" fill="#17233b" font-weight="700" text-anchor="start">backward()</text>
+<text x="530" y="387" font-size="19" fill="#526077" font-weight="400" text-anchor="start">가중치별 기울기를 계산</text>
+<rect x="512" y="408" width="446" height="60" rx="14" fill="#e8f7f1" stroke="#087f68" stroke-width="2"/>
+<text x="530" y="430" font-size="20" fill="#087f68" font-weight="700" text-anchor="start">step()</text>
+<text x="530" y="462" font-size="19" fill="#526077" font-weight="400" text-anchor="start">그 기울기로 가중치를 변경</text>
+<text x="500" y="549" font-size="20" fill="#526077" font-weight="400" text-anchor="middle">왼쪽은 가중치 하나로 그린 예시입니다. 실제 모델은 많은 가중치의 기울기를 계산합니다.</text>
+<text x="500" y="585" font-size="23" fill="#17233b" font-weight="700" text-anchor="middle">기울기의 반대 방향으로 조금 이동하는 것이 경사 하강입니다.</text>
+</g>
+</svg>

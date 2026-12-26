@@ -1,0 +1,37 @@
+# Python 3.12
+# 큰 버전이 바뀌면 코드가 달라지는 라이브러리만 범위를 정했습니다.
+
+# 딥러닝
+torch>=2.7,<3
+torchvision
+transformers>=4.57,<5
+# ultralytics는 버전을 고정합니다. 8.4.260에서는 학습 결과 그림이 png가 아닌 svg로 저장되어 9번 노트북과 강판 실습에서 그림이 나오지 않습니다.
+ultralytics==8.4.211
+pi-heif  # ultralytics가 사진을 열 때 씁니다. 없으면 실행 중에 자동으로 설치하려고 합니다.
+
+# 데이터와 그래프
+numpy>=2,<3
+pandas>=2.3,<3
+scikit-learn
+joblib
+matplotlib
+koreanize-matplotlib
+pillow
+opencv-python
+pyyaml
+
+# 모델 서빙
+streamlit
+fastapi[standard]
+requests
+
+# 데이터 내려받기와 노트북
+gdown
+jupyterlab
+ipykernel
+ipywidgets
+
+# 추가학습: 주가 예측 프로젝트
+seaborn
+finance-datareader
+tqdm

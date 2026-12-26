@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">모델 서빙 전체 흐름</title>
+  <desc id="desc">학습한 YOLO 모델 파일을 predictor.py의 predict 함수로 묶고, 그 함수에 Streamlit 웹 화면과 FastAPI API를 붙여 사람과 프로그램이 쓰는 흐름</desc>
+  <defs>
+    <style>
+      .t { font: 700 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .s { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+      .tag { font: 700 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #ffffff; }
+      .title { font: 700 22px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #111827; }
+      .arrow { stroke: #334155; stroke-width: 2.5; fill: none; marker-end: url(#a); }
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1,1 L9,5 L1,9 Z" fill="#334155"/></marker>
+  </defs>
+  <rect width="900" height="340" fill="#f8fafc"/>
+  <text class="title" x="450" y="38" text-anchor="middle">학습한 모델을 함수 하나로 묶고, 화면과 API를 붙인다</text>
+
+  <!-- 모델 파일 -->
+  <rect x="24" y="130" width="170" height="120" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+  <text class="t" x="109" y="160" text-anchor="middle">학습 결과 파일</text>
+  <text class="s" x="109" y="188" text-anchor="middle">day9_model.pt</text>
+  <text class="s" x="109" y="208" text-anchor="middle">day9_settings.pkl</text>
+  <text class="s" x="109" y="236" text-anchor="middle">(커스텀 학습 노트북)</text>
+
+  <line class="arrow" x1="196" y1="190" x2="250" y2="190"/>
+
+  <!-- predict -->
+  <rect x="254" y="120" width="210" height="140" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="254" y="120" width="46" height="26" rx="8" fill="#0284c7"/>
+  <text class="tag" x="277" y="138" text-anchor="middle">3절</text>
+  <text class="t" x="359" y="170" text-anchor="middle">predictor.py</text>
+  <text class="s" x="359" y="196" text-anchor="middle">predict(사진)</text>
+  <text class="s" x="359" y="218" text-anchor="middle">→ 불량/정상, 박스 목록</text>
+
+  <line class="arrow" x1="466" y1="170" x2="530" y2="110"/>
+  <line class="arrow" x1="466" y1="210" x2="530" y2="270"/>
+
+  <!-- Streamlit -->
+  <rect x="534" y="62" width="180" height="100" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="534" y="62" width="62" height="26" rx="8" fill="#d97706"/>
+  <text class="tag" x="565" y="80" text-anchor="middle">1·4절</text>
+  <text class="t" x="624" y="110" text-anchor="middle">Streamlit 웹 화면</text>
+  <text class="s" x="624" y="136" text-anchor="middle">사진 올리기 → 결과 보기</text>
+
+  <!-- FastAPI -->
+  <rect x="534" y="220" width="180" height="100" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <rect x="534" y="220" width="62" height="26" rx="8" fill="#16a34a"/>
+  <text class="tag" x="565" y="238" text-anchor="middle">2·5절</text>
+  <text class="t" x="624" y="268" text-anchor="middle">FastAPI API</text>
+  <text class="s" x="624" y="294" text-anchor="middle">POST /predict</text>
+
+  <line class="arrow" x1="716" y1="112" x2="756" y2="112"/>
+  <line class="arrow" x1="716" y1="270" x2="756" y2="270"/>
+
+  <!-- 쓰는 쪽 -->
+  <text class="t" x="760" y="104">사람</text>
+  <text class="s" x="760" y="126">작업자, 검사 담당자</text>
+  <text class="t" x="760" y="262">프로그램</text>
+  <text class="s" x="760" y="284">n8n, 에이전트,</text>
+  <text class="s" x="760" y="302">검사 설비</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <title>이진 분류의 혼동 행렬과 재현율 · 정밀도</title>
+  <desc>실제와 예측을 1과 0으로 교차한 네 칸을 보여 주고, 재현율과 정밀도가 각각 어느 칸을 나누는 값인지 표시한 그림입니다.</desc>
+  <style>
+    .title { font: 700 23px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1f2937; }
+    .caption { font: 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .box-title { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .axis { font: 700 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .cellnum { font: 700 26px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+    .celllab { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+    .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .tiny { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .mono { font: 700 17px 'Consolas','D2Coding',monospace; fill: #5b21b6; }
+  </style>
+
+  <rect width="1000" height="470" fill="#fbfbf8"/>
+  <text class="title" x="500" y="38" text-anchor="middle">맞힌 건수와 틀린 건수를 네 칸으로 나눕니다</text>
+  <text class="caption" x="500" y="64" text-anchor="middle">가상의 이진 분류 결과: 100건 중 실제 1과 0이 각각 50건입니다.</text>
+
+  <!-- 열 머리 -->
+  <text class="axis" x="370" y="108" text-anchor="middle">모델이 1이라 함</text>
+  <text class="axis" x="560" y="108" text-anchor="middle">모델이 0이라 함</text>
+
+  <!-- 행 머리 -->
+  <text class="axis" x="248" y="168" text-anchor="end">실제 1</text>
+  <text class="tiny" x="248" y="188" text-anchor="end">50건</text>
+  <text class="axis" x="248" y="268" text-anchor="end">실제 0</text>
+  <text class="tiny" x="248" y="288" text-anchor="end">50건</text>
+
+  <!-- 1행 -->
+  <rect x="265" y="122" width="190" height="90" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text class="cellnum" x="360" y="163" text-anchor="middle" fill="#5b21b6">40</text>
+  <text class="celllab" x="360" y="188" text-anchor="middle" fill="#5b21b6">맞힌 1 (TP)</text>
+
+  <rect x="465" y="122" width="190" height="90" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text class="cellnum" x="560" y="163" text-anchor="middle" fill="#b91c1c">10</text>
+  <text class="celllab" x="560" y="188" text-anchor="middle" fill="#b91c1c">놓친 1 (FN)</text>
+
+  <!-- 2행 -->
+  <rect x="265" y="222" width="190" height="90" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="3"/>
+  <text class="cellnum" x="360" y="263" text-anchor="middle" fill="#c2410c">5</text>
+  <text class="celllab" x="360" y="288" text-anchor="middle" fill="#c2410c">잘못 고른 1 (FP)</text>
+
+  <rect x="465" y="222" width="190" height="90" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+  <text class="cellnum" x="560" y="263" text-anchor="middle" fill="#334155">45</text>
+  <text class="celllab" x="560" y="288" text-anchor="middle" fill="#334155">맞힌 0 (TN)</text>
+
+  <!-- 지표 패널 -->
+  <rect x="690" y="110" width="280" height="96" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text class="box-title" x="710" y="136">재현율 (Recall)</text>
+  <text class="mono" x="710" y="163">40 / (40 + 10) = 80%</text>
+  <text class="tiny" x="710" y="188">실제 1 중 몇 건을 잡았는가</text>
+
+  <rect x="690" y="222" width="280" height="96" rx="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text class="box-title" x="710" y="248">정밀도 (Precision)</text>
+  <text class="mono" x="710" y="275" fill="#c2410c">40 / (40 + 5) = 89%</text>
+  <text class="tiny" x="710" y="300">1이라 한 것 중 실제 1이 몇 건인가</text>
+
+  <!-- 하단 -->
+  <rect x="265" y="340" width="705" height="56" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text class="small" x="617" y="364" text-anchor="middle">정확도는 (40 + 45) / 100 = 85%입니다.</text>
+  <text class="small" x="617" y="386" text-anchor="middle" fill="#b91c1c">같은 정확도여도 놓친 1과 잘못 고른 1의 수는 다를 수 있습니다.</text>
+
+  <text class="caption" x="500" y="430" text-anchor="middle">정확도는 전체에서 몇 건을 맞혔는지 보여 줍니다.</text>
+  <text class="caption" x="500" y="452" text-anchor="middle">어떤 종류의 실수를 했는지는 네 칸을 따로 보아야 드러납니다.</text>
+</svg>

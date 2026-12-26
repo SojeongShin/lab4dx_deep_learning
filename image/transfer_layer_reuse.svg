@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">사전학습 모델의 층마다 용접 사진에 쓸모가 다르다</title>
+<desc id="desc">ImageNet으로 학습한 모델의 앞쪽 층은 선과 모서리, 중간 층은 질감과 무늬, 뒤쪽 층은 고양이 귀나 바퀴 같은 사물의 부위, 머리는 1,000종 이름을 찾는다. 용접 사진에 필요한 것은 앞쪽은 비드 경계의 선, 중간은 비드 물결과 기공 같은 질감, 뒤쪽은 균열과 비드 모양, 머리는 정상과 불량이다. 앞쪽과 중간은 거의 같아 그대로 쓰고, 뒤쪽은 많이 달라 미세조정하며, 머리는 완전히 달라 새로 붙인다.</desc>
+<defs>
+<style>
+text { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill:#334155; }
+.title { font-size:30px; font-weight:700; fill:#0f172a; }
+.subtitle { font-size:19px; fill:#475569; }
+.col-title { font-size:20px; font-weight:700; fill:#0f172a; }
+.row-title { font-size:18px; font-weight:700; fill:#0f172a; }
+.row-note { font-size:15px; fill:#64748b; }
+.cell { fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; }
+.cap { font-size:16px; fill:#475569; }
+.verdict { font-size:17px; font-weight:700; }
+.verdict-note { font-size:15px; }
+.bar-text { font-size:16px; fill:#475569; }
+.footer { font-size:19px; font-weight:600; fill:#334155; }
+</style>
+<linearGradient id="grad" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<marker id="arrow-l" markerWidth="12" markerHeight="12" refX="2" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M12 0 L0 6 L12 12 Z" fill="#3b82f6"/></marker>
+<marker id="arrow-r" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#7c3aed"/></marker>
+</defs>
+<rect width="1280" height="720" rx="20" fill="#f8fafc"/>
+<text class="title" x="30" y="46">가져온 몸통도 층마다 용접 사진에 쓸모가 다릅니다</text>
+<text class="subtitle" x="30" y="79">앞쪽 층일수록 어느 사진에나 통하고, 뒤쪽 층일수록 원래 배운 사물에 맞춰져 있습니다.</text>
+<text class="col-title" x="378.0" y="144" text-anchor="middle">앞쪽 층</text>
+<text class="col-title" x="628.0" y="144" text-anchor="middle">중간 층</text>
+<text class="col-title" x="878.0" y="144" text-anchor="middle">뒤쪽 층</text>
+<text class="col-title" x="1128.0" y="144" text-anchor="middle">머리 (분류기)</text>
+<text class="row-title" x="30" y="222">ImageNet 모델이</text>
+<text class="row-title" x="30" y="246">찾는 것</text>
+<text class="row-title" x="30" y="398">용접 사진에</text>
+<text class="row-title" x="30" y="422">필요한 것</text>
+<rect class="cell" x="262" y="160" width="232" height="150" rx="12"/><g transform="translate(262 160)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#f1f5f9"/><line x1="66" y1="96" x2="166" y2="28" stroke="#1d4ed8" stroke-width="5"/><line x1="70" y1="40" x2="160" y2="40" stroke="#ef4444" stroke-width="5"/><polyline points="80,100 80,64 120,64" fill="none" stroke="#0f172a" stroke-width="5"/></g><text class="cap" x="378.0" y="296" text-anchor="middle">선 · 모서리</text>
+<rect class="cell" x="512" y="160" width="232" height="150" rx="12"/><g transform="translate(512 160)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#fef3c7"/><line x1="64" y1="20" x2="56" y2="104" stroke="#92400e" stroke-width="6"/><line x1="80" y1="20" x2="72" y2="104" stroke="#92400e" stroke-width="6"/><line x1="96" y1="20" x2="88" y2="104" stroke="#92400e" stroke-width="6"/><line x1="112" y1="20" x2="104" y2="104" stroke="#92400e" stroke-width="6"/><circle cx="134" cy="32" r="6" fill="#b45309"/><circle cx="156" cy="52" r="6" fill="#b45309"/><circle cx="134" cy="72" r="6" fill="#b45309"/><circle cx="156" cy="92" r="6" fill="#b45309"/></g><text class="cap" x="628.0" y="296" text-anchor="middle">줄무늬 · 점무늬</text>
+<rect class="cell" x="762" y="160" width="232" height="150" rx="12"/><g transform="translate(762 160)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#f1f5f9"/><polygon points="70,92 84,30 112,74" fill="#f59e0b"/><circle cx="146" cy="66" r="24" fill="#1e293b"/><circle cx="146" cy="66" r="10" fill="#cbd5e1"/></g><text class="cap" x="878.0" y="296" text-anchor="middle">고양이 귀 · 바퀴</text>
+<rect class="cell" x="1012" y="160" width="232" height="150" rx="12"/><g transform="translate(1012 160)"><text x="116" y="40" text-anchor="middle" font-size="17">고양이</text><text x="116" y="64" text-anchor="middle" font-size="17">자동차</text><text x="116" y="88" text-anchor="middle" font-size="17">꽃  …</text></g><text class="cap" x="1128.0" y="296" text-anchor="middle">1,000종 이름</text>
+<rect class="cell" x="262" y="336" width="232" height="150" rx="12"/><g transform="translate(262 336)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#475569"/><path d="M56 46 Q116 34 176 46 L176 80 Q116 92 56 80 Z" fill="#94a3b8"/><path d="M56 46 Q116 34 176 46" fill="none" stroke="#1d4ed8" stroke-width="5"/><path d="M56 80 Q116 92 176 80" fill="none" stroke="#1d4ed8" stroke-width="5"/></g><text class="cap" x="378.0" y="472" text-anchor="middle">비드 경계의 선</text>
+<rect class="cell" x="512" y="336" width="232" height="150" rx="12"/><g transform="translate(512 336)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#475569"/><path d="M56 46 Q116 34 176 46 L176 80 Q116 92 56 80 Z" fill="#94a3b8"/><path d="M70 46 q8 16 0 34" fill="none" stroke="#e2e8f0" stroke-width="3"/><path d="M90 46 q8 16 0 34" fill="none" stroke="#e2e8f0" stroke-width="3"/><path d="M110 46 q8 16 0 34" fill="none" stroke="#e2e8f0" stroke-width="3"/><path d="M130 46 q8 16 0 34" fill="none" stroke="#e2e8f0" stroke-width="3"/><path d="M150 46 q8 16 0 34" fill="none" stroke="#e2e8f0" stroke-width="3"/><circle cx="96" cy="62" r="5" fill="#1e293b"/><circle cx="140" cy="58" r="4" fill="#1e293b"/></g><text class="cap" x="628.0" y="472" text-anchor="middle">비드 물결 · 기공</text>
+<rect class="cell" x="762" y="336" width="232" height="150" rx="12"/><g transform="translate(762 336)"><rect x="56" y="16" width="120" height="92" rx="6" fill="#475569"/><path d="M56 46 Q116 34 176 46 L176 80 Q116 92 56 80 Z" fill="#94a3b8"/><polyline points="62,64 84,54 100,70 120,52 140,68 170,58" fill="none" stroke="#dc2626" stroke-width="4"/></g><text class="cap" x="878.0" y="472" text-anchor="middle">균열 · 비드 모양</text>
+<rect class="cell" x="1012" y="336" width="232" height="150" rx="12"/><g transform="translate(1012 336)"><text x="116" y="52" text-anchor="middle" font-size="19" font-weight="700" fill="#5b21b6">정상</text><text x="116" y="84" text-anchor="middle" font-size="19" font-weight="700" fill="#5b21b6">불량</text></g><text class="cap" x="1128.0" y="472" text-anchor="middle">정상 / 불량</text>
+<text class="row-title" x="30" y="550">그래서</text>
+<rect x="262" y="512" width="232" height="72" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text class="verdict" x="378.0" y="542" text-anchor="middle" fill="#1d4ed8">거의 같음</text>
+<text class="verdict-note" x="378.0" y="568" text-anchor="middle" fill="#1d4ed8">→ 그대로 사용 (고정)</text>
+<rect x="512" y="512" width="232" height="72" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text class="verdict" x="628.0" y="542" text-anchor="middle" fill="#1d4ed8">대체로 통함</text>
+<text class="verdict-note" x="628.0" y="568" text-anchor="middle" fill="#1d4ed8">→ 그대로 사용 (고정)</text>
+<rect x="762" y="512" width="232" height="72" rx="12" fill="#f5f3ff" stroke="#a78bfa" stroke-width="2"/>
+<text class="verdict" x="878.0" y="542" text-anchor="middle" fill="#6d28d9">많이 다름</text>
+<text class="verdict-note" x="878.0" y="568" text-anchor="middle" fill="#6d28d9">→ 용접 사진으로 미세조정</text>
+<rect x="1012" y="512" width="232" height="72" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text class="verdict" x="1128.0" y="542" text-anchor="middle" fill="#5b21b6">완전히 다름</text>
+<text class="verdict-note" x="1128.0" y="568" text-anchor="middle" fill="#5b21b6">→ 새로 붙여 학습</text>
+<rect x="262" y="630" width="982" height="10" rx="5" fill="url(#grad)"/>
+<text class="bar-text" x="262" y="666">어느 사진에나 통하는 특징</text>
+<text class="bar-text" x="1244" y="666" text-anchor="end">원래 과제에 맞춰진 특징</text>
+<text class="row-note" x="30" y="640">층의 성격</text>
+</svg>

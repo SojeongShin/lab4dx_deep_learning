@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="405" viewBox="0 0 1180 405">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/></marker></defs>
+<rect width="1180" height="405" rx="18" fill="#f8fafc"/>
+<text x="30" y="34" font-family="Noto Sans CJK KR,sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0f172a">같은 순환층, 어느 출력을 쓰느냐로 형태가 갈립니다</text>
+<text x="34" y="64" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="start" fill="#475569">왼쪽 코드에서 어느 시점의 출력을 쓰느냐가 오른쪽 출력의 개수를 정합니다.</text>
+<rect x="24" y="85" width="1132" height="140" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="38" y="100" width="470" height="110" rx="9" fill="#eff6ff" stroke="#eff6ff" stroke-width="1"/>
+<text x="52" y="122" font-family="Noto Sans CJK KR,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#1d4ed8">many-to-one · 리뷰 한 줄 → 긍정/부정</text>
+<text x="52" y="149" font-family="monospace" font-size="15" text-anchor="start" fill="#0f172a">seq, h = rnn(x)</text>
+<text x="52" y="176" font-family="monospace" font-size="15" text-anchor="start" fill="#0f172a">y = head(seq[:, -1, :])</text>
+<text x="640" y="113" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">배송이</text>
+<path d="M640 119V141" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="613" y="143" width="54" height="34" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="640" y="165" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">h1</text>
+<path d="M667 160H741" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="770" y="113" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">빨라서</text>
+<path d="M770 119V141" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="743" y="143" width="54" height="34" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="770" y="165" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">h2</text>
+<path d="M797 160H871" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="900" y="113" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">좋았다</text>
+<path d="M900 119V141" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="873" y="143" width="54" height="34" rx="8" fill="#dbeafe" stroke="#60a5fa" stroke-width="1"/>
+<text x="900" y="165" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#1e3a8a">h3</text>
+<path d="M927 160H1008" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="1010" y="143" width="90" height="34" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+<text x="1055" y="165" font-family="Noto Sans CJK KR,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#1e3a8a">긍정</text>
+<rect x="24" y="235" width="1132" height="150" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="38" y="250" width="470" height="120" rx="9" fill="#f0fdf4" stroke="#f0fdf4" stroke-width="1"/>
+<text x="52" y="272" font-family="Noto Sans CJK KR,sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#15803d">many-to-many · 단어마다 품사</text>
+<text x="52" y="299" font-family="monospace" font-size="15" text-anchor="start" fill="#0f172a">seq, h = rnn(x)</text>
+<text x="52" y="326" font-family="monospace" font-size="15" text-anchor="start" fill="#0f172a">y = head(seq)</text>
+<text x="640" y="268" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">배송이</text>
+<path d="M640 274V296" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="613" y="298" width="54" height="34" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="640" y="320" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#166534">h1</text>
+<path d="M667 315H741" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M640 332V350" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="640" y="368" font-family="Noto Sans CJK KR,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#166534">명사</text>
+<text x="770" y="268" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">빨라서</text>
+<path d="M770 274V296" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="743" y="298" width="54" height="34" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="770" y="320" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#166534">h2</text>
+<path d="M797 315H871" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M770 332V350" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="770" y="368" font-family="Noto Sans CJK KR,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#166534">형용사</text>
+<text x="900" y="268" font-family="Noto Sans CJK KR,sans-serif" font-size="14" text-anchor="middle" fill="#334155">좋았다</text>
+<path d="M900 274V296" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="873" y="298" width="54" height="34" rx="8" fill="#dcfce7" stroke="#4ade80" stroke-width="1"/>
+<text x="900" y="320" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="middle" fill="#166534">h3</text>
+<path d="M900 332V350" stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="900" y="368" font-family="Noto Sans CJK KR,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#166534">형용사</text>
+<text x="970" y="320" font-family="Noto Sans CJK KR,sans-serif" font-size="15" text-anchor="start" fill="#166534">시점마다 출력 1개</text>
+</svg>

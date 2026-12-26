@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="480" viewBox="0 0 1160 480" role="img" aria-labelledby="title desc">
+<title id="title">과소적합, 적절한 적합, 과적합 비교</title>
+<desc id="desc">같은 데이터에서 경계가 너무 단순하면 과소적합, 매끄럽게 나누면 적절한 적합, 훈련 데이터의 예외까지 따라가면 과적합입니다.</desc>
+<rect width="1160" height="480" fill="#f7f9fc"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, Noto Sans CJK KR, NanumGothic, sans-serif">
+<text x="580" y="40" font-size="26" fill="#17233b" font-weight="700" text-anchor="middle">같은 데이터, 다른 경계</text>
+<text x="580" y="66" font-size="16" fill="#526077" text-anchor="middle">초록 X와 노란 O를 나누는 선을 어디까지 복잡하게 그릴지가 다릅니다</text>
+<rect x="26" y="80" width="328" height="332" rx="14" fill="#ffffff" stroke="#d7deea" stroke-width="2"/>
+<clipPath id="clip40"><rect x="38" y="88" width="304" height="244" rx="6"/></clipPath>
+<g clip-path="url(#clip40)">
+<path d="M40.0,330.0 C120.0,250.0 200.0,170.0 280.0,90.0" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="229.2" cy="124.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="199.3" cy="183.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="170.4" cy="275.4" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="223.1" cy="299.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="210.0" cy="189.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="313.8" cy="119.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="283.2" cy="167.9" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="140.2" cy="273.2" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="107.0" cy="226.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="226.1" cy="184.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="202.4" cy="122.6" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="236.9" cy="195.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="141.7" cy="227.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="177.8" cy="170.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="266.5" cy="249.8" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="100.0" cy="150.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<path d="M93.5,201.8 L105.5,213.8 M93.5,213.8 L105.5,201.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M64.2,237.6 L76.2,249.6 M64.2,249.6 L76.2,237.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M69.8,244.3 L81.8,256.3 M69.8,256.3 L81.8,244.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M59.9,196.3 L71.9,208.3 M59.9,208.3 L71.9,196.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M97.7,127.4 L109.7,139.4 M97.7,139.4 L109.7,127.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M69.3,257.6 L81.3,269.6 M69.3,269.6 L81.3,257.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M87.6,153.5 L99.6,165.5 M87.6,165.5 L99.6,153.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M75.0,193.8 L87.0,205.8 M75.0,205.8 L87.0,193.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M126.4,187.1 L138.4,199.1 M126.4,199.1 L138.4,187.1" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M99.8,150.4 L111.8,162.4 M99.8,162.4 L111.8,150.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M114.7,201.0 L126.7,213.0 M114.7,213.0 L126.7,201.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M55.1,187.8 L67.1,199.8 M55.1,199.8 L67.1,187.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M80.9,230.9 L92.9,242.9 M80.9,242.9 L92.9,230.9" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M70.2,117.5 L82.2,129.5 M70.2,129.5 L82.2,117.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M108.3,136.5 L120.3,148.5 M108.3,148.5 L120.3,136.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M264.0,254.0 L276.0,266.0 M264.0,266.0 L276.0,254.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="190.0" y="370" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">과소적합</text>
+<text x="190.0" y="392" font-size="13.5" fill="#4b5563" text-anchor="middle">경계가 너무 단순해 자주 틀립니다</text>
+<rect x="406" y="80" width="328" height="332" rx="14" fill="#ffffff" stroke="#d7deea" stroke-width="2"/>
+<clipPath id="clip420"><rect x="418" y="88" width="304" height="244" rx="6"/></clipPath>
+<g clip-path="url(#clip420)">
+<path d="M420.0,305.0 C510.0,250.0 570.0,180.0 700.0,105.0" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="609.2" cy="124.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="579.3" cy="183.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="550.4" cy="275.4" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="603.1" cy="299.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="590.0" cy="189.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="693.8" cy="119.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="663.2" cy="167.9" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="520.2" cy="273.2" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="487.0" cy="226.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="606.1" cy="184.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="582.4" cy="122.6" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="616.9" cy="195.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="521.7" cy="227.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="557.8" cy="170.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="646.5" cy="249.8" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="480.0" cy="150.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<path d="M473.5,201.8 L485.5,213.8 M473.5,213.8 L485.5,201.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M444.2,237.6 L456.2,249.6 M444.2,249.6 L456.2,237.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M449.8,244.3 L461.8,256.3 M449.8,256.3 L461.8,244.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M439.9,196.3 L451.9,208.3 M439.9,208.3 L451.9,196.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M477.7,127.4 L489.7,139.4 M477.7,139.4 L489.7,127.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M449.3,257.6 L461.3,269.6 M449.3,269.6 L461.3,257.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M467.6,153.5 L479.6,165.5 M467.6,165.5 L479.6,153.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M455.0,193.8 L467.0,205.8 M455.0,205.8 L467.0,193.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M506.4,187.1 L518.4,199.1 M506.4,199.1 L518.4,187.1" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M479.8,150.4 L491.8,162.4 M479.8,162.4 L491.8,150.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M494.7,201.0 L506.7,213.0 M494.7,213.0 L506.7,201.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M435.1,187.8 L447.1,199.8 M435.1,199.8 L447.1,187.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M460.9,230.9 L472.9,242.9 M460.9,242.9 L472.9,230.9" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M450.2,117.5 L462.2,129.5 M450.2,129.5 L462.2,117.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M488.3,136.5 L500.3,148.5 M488.3,148.5 L500.3,136.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M644.0,254.0 L656.0,266.0 M644.0,266.0 L656.0,254.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="570.0" y="370" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">적절한 적합</text>
+<text x="570.0" y="392" font-size="13.5" fill="#4b5563" text-anchor="middle">대체로 잘 나누면서 무리하지 않습니다</text>
+<rect x="786" y="80" width="328" height="332" rx="14" fill="#ffffff" stroke="#d7deea" stroke-width="2"/>
+<clipPath id="clip800"><rect x="798" y="88" width="304" height="244" rx="6"/></clipPath>
+<g clip-path="url(#clip800)">
+<path d="M790.0,300.0 C830.0,240.0 810.0,190.0 850.0,170.0 C890.0,150.0 870.0,220.0 910.0,230.0 C950.0,240.0 940.0,180.0 980.0,190.0 C1020.0,200.0 990.0,270.0 1030.0,260.0 C1050.0,255.0 1060.0,210.0 1090.0,110.0" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="989.2" cy="124.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="959.3" cy="183.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="930.4" cy="275.4" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="983.1" cy="299.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="970.0" cy="189.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="1073.8" cy="119.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="1043.2" cy="167.9" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="900.2" cy="273.2" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="867.0" cy="226.3" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="986.1" cy="184.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="962.4" cy="122.6" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="996.9" cy="195.5" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="901.7" cy="227.1" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="937.8" cy="170.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="1026.5" cy="249.8" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<circle cx="860.0" cy="150.0" r="6" fill="none" stroke="#c99a1e" stroke-width="2"/>
+<path d="M853.5,201.8 L865.5,213.8 M853.5,213.8 L865.5,201.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M824.2,237.6 L836.2,249.6 M824.2,249.6 L836.2,237.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M829.8,244.3 L841.8,256.3 M829.8,256.3 L841.8,244.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M819.9,196.3 L831.9,208.3 M819.9,208.3 L831.9,196.3" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M857.7,127.4 L869.7,139.4 M857.7,139.4 L869.7,127.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M829.3,257.6 L841.3,269.6 M829.3,269.6 L841.3,257.6" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M847.6,153.5 L859.6,165.5 M847.6,165.5 L859.6,153.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M835.0,193.8 L847.0,205.8 M835.0,205.8 L847.0,193.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M886.4,187.1 L898.4,199.1 M886.4,199.1 L898.4,187.1" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M859.8,150.4 L871.8,162.4 M859.8,162.4 L871.8,150.4" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M874.7,201.0 L886.7,213.0 M874.7,213.0 L886.7,201.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M815.1,187.8 L827.1,199.8 M815.1,199.8 L827.1,187.8" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M840.9,230.9 L852.9,242.9 M840.9,242.9 L852.9,230.9" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M830.2,117.5 L842.2,129.5 M830.2,129.5 L842.2,117.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M868.3,136.5 L880.3,148.5 M868.3,148.5 L880.3,136.5" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M1024.0,254.0 L1036.0,266.0 M1024.0,266.0 L1036.0,254.0" stroke="#2f7d4f" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<text x="950.0" y="370" font-size="19" font-weight="700" fill="#1f2937" text-anchor="middle">과적합</text>
+<text x="950.0" y="392" font-size="13.5" fill="#4b5563" text-anchor="middle">훈련 데이터의 예외까지 억지로 따라갑니다</text>
+<rect x="60" y="430" width="1040" height="34" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+<text x="580" y="453" font-size="15" fill="#312e81" text-anchor="middle">훈련 데이터를 잘 맞히는 것과 새 데이터를 잘 맞히는 것은 다릅니다. 과적합은 경계 모양이 아니라 검증 점수로 판단합니다.</text>
+</g>
+</svg>

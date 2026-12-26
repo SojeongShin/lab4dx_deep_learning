@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+  <rect width="820" height="360" fill="#fbfbf8"/>
+  <text x="410" y="36" text-anchor="middle" font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" font-size="24" font-weight="700" fill="#1f2937">AI, 머신러닝, 딥러닝 관계</text>
+  <circle cx="300" cy="190" r="130" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="340" cy="200" r="88" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <circle cx="380" cy="212" r="44" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" fill="#111827">
+    <text x="218" y="132" font-size="28" font-weight="700">AI</text>
+    <text x="320" y="190" text-anchor="middle" font-size="21" font-weight="700">머신러닝</text>
+    <text x="380" y="219" text-anchor="middle" font-size="18" font-weight="700">딥러닝</text>
+  </g>
+  <g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" font-size="15" fill="#374151">
+    <rect x="535" y="96" width="240" height="172" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="655" y="128" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">포함 관계</text>
+    <text x="565" y="163">AI: 전체 인공지능 분야</text>
+    <text x="565" y="194">머신러닝: 데이터에서 규칙 학습</text>
+    <text x="565" y="225">딥러닝: 다층 신경망 활용</text>
+    <text x="565" y="252">AI ⊃ 머신러닝 ⊃ 딥러닝</text>
+  </g>
+</svg>

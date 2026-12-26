@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+  <title id="title">픽셀 격자와 숫자 배열</title>
+  <desc id="desc">사진의 산봉우리 부분을 확대하면 색이 다른 작은 사각형(픽셀)들이 계단처럼 보이고, 그중 3x3 칸의 빨강(R) 채널 값을 숫자 배열로 나타낸 예시. 컬러 이미지는 R, G, B 채널마다 같은 크기의 배열을 가진다.</desc>
+  <defs>
+    <style>
+      .title { font: 700 26px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic, sans-serif; fill: #111827; }
+      .label { font: 700 18px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic, sans-serif; fill: #111827; }
+      .small { font: 15px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic, sans-serif; fill: #475569; }
+      .tiny { font: 13px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic, sans-serif; fill: #64748b; }
+      .num { font: 700 17px "DejaVu Sans Mono", Consolas, monospace; fill: #111827; }
+      .arrow { stroke: #334155; stroke-width: 3; marker-end: url(#arrow); fill: none; }
+      .zoom { stroke: #dc2626; stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2,2 L10,6 L2,10 Z" fill="#334155"/></marker>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#e0f2fe"/></linearGradient>
+  </defs>
+  <rect width="1000" height="540" fill="#f8fafc"/>
+  <text class="title" x="500" y="46" text-anchor="middle">컴퓨터는 이미지를 숫자 격자로 본다</text>
+  <g fill="#ffffff" stroke="#cbd5e1" stroke-width="2">
+    <rect x="30" y="88" width="290" height="380" rx="12"/><rect x="380" y="88" width="290" height="380" rx="12"/><rect x="730" y="88" width="240" height="380" rx="12"/>
+  </g>
+  <g text-anchor="middle">
+    <text class="label" x="175" y="124">1. 사람이 보는 사진</text>
+    <text class="label" x="525" y="124">2. 확대하면 픽셀 격자</text>
+    <text class="label" x="850" y="124">3. 컴퓨터가 받는 숫자</text>
+  </g>
+  <rect x="55" y="190" width="240.0" height="185.5" fill="url(#sky)"/>
+  <circle cx="120.5" cy="244.5" r="26.2" fill="#facc15"/>
+  <polygon points="55.0,375.5 55.0,337.3 109.5,293.6 147.7,323.1 202.3,266.4 295.0,353.6 295.0,375.5" fill="#22a054"/>
+  <polygon points="55.0,375.5 55.0,337.3 109.5,293.6 147.7,323.1 202.3,266.4 175.0,375.5" fill="#4abe6e"/>
+  <rect x="55" y="190" width="240.0" height="185.5" fill="none" stroke="#94a3b8"/>
+  <rect x="189.2" y="259.8" width="26.2" height="26.2" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text class="small" x="175" y="420" text-anchor="middle">매끄러운 선과 색으로 보이지만</text>
+  <text class="small" x="175" y="442" text-anchor="middle">빨간 상자 부분을 확대하면?</text>
+  <path class="zoom" d="M215.4 259.8 L425 165 M215.4 286.0 L425 365"/>
+  <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="1">
+    <rect x="425" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="450" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="475" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="500" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="525" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="550" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="575" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="600" y="165" width="25" height="25" fill="#b1d6fd"/>
+    <rect x="425" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="450" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="475" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="500" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="525" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="550" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="575" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="600" y="190" width="25" height="25" fill="#b2d7fd"/>
+    <rect x="425" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="450" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="475" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="500" y="215" width="25" height="25" fill="#7fc9ba"/>
+    <rect x="525" y="215" width="25" height="25" fill="#63b9a0"/>
+    <rect x="550" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="575" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="600" y="215" width="25" height="25" fill="#b3d8fd"/>
+    <rect x="425" y="240" width="25" height="25" fill="#b5d9fd"/>
+    <rect x="450" y="240" width="25" height="25" fill="#b5d9fd"/>
+    <rect x="475" y="240" width="25" height="25" fill="#85cdbd"/>
+    <rect x="500" y="240" width="25" height="25" fill="#3bb364"/>
+    <rect x="525" y="240" width="25" height="25" fill="#22a054"/>
+    <rect x="550" y="240" width="25" height="25" fill="#60b89b"/>
+    <rect x="575" y="240" width="25" height="25" fill="#b3d8fc"/>
+    <rect x="600" y="240" width="25" height="25" fill="#b5d9fd"/>
+    <rect x="425" y="265" width="25" height="25" fill="#b6dafd"/>
+    <rect x="450" y="265" width="25" height="25" fill="#8acec3"/>
+    <rect x="475" y="265" width="25" height="25" fill="#4abe6e"/>
+    <rect x="500" y="265" width="25" height="25" fill="#31ab5e"/>
+    <rect x="525" y="265" width="25" height="25" fill="#22a054"/>
+    <rect x="550" y="265" width="25" height="25" fill="#22a054"/>
+    <rect x="575" y="265" width="25" height="25" fill="#57b591"/>
+    <rect x="600" y="265" width="25" height="25" fill="#b5d9fc"/>
+    <rect x="425" y="290" width="25" height="25" fill="#90d0ca"/>
+    <rect x="450" y="290" width="25" height="25" fill="#4bbe6f"/>
+    <rect x="475" y="290" width="25" height="25" fill="#4abe6e"/>
+    <rect x="500" y="290" width="25" height="25" fill="#27a457"/>
+    <rect x="525" y="290" width="25" height="25" fill="#22a054"/>
+    <rect x="550" y="290" width="25" height="25" fill="#22a054"/>
+    <rect x="575" y="290" width="25" height="25" fill="#22a054"/>
+    <rect x="600" y="290" width="25" height="25" fill="#4fb187"/>
+    <rect x="425" y="315" width="25" height="25" fill="#4bbe6f"/>
+    <rect x="450" y="315" width="25" height="25" fill="#4abe6e"/>
+    <rect x="475" y="315" width="25" height="25" fill="#45ba6b"/>
+    <rect x="500" y="315" width="25" height="25" fill="#22a054"/>
+    <rect x="525" y="315" width="25" height="25" fill="#22a054"/>
+    <rect x="550" y="315" width="25" height="25" fill="#22a054"/>
+    <rect x="575" y="315" width="25" height="25" fill="#22a054"/>
+    <rect x="600" y="315" width="25" height="25" fill="#22a054"/>
+    <rect x="425" y="340" width="25" height="25" fill="#4abe6e"/>
+    <rect x="450" y="340" width="25" height="25" fill="#4abe6e"/>
+    <rect x="475" y="340" width="25" height="25" fill="#3bb364"/>
+    <rect x="500" y="340" width="25" height="25" fill="#22a054"/>
+    <rect x="525" y="340" width="25" height="25" fill="#22a054"/>
+    <rect x="550" y="340" width="25" height="25" fill="#22a054"/>
+    <rect x="575" y="340" width="25" height="25" fill="#22a054"/>
+    <rect x="600" y="340" width="25" height="25" fill="#22a054"/>
+  </g>
+  <rect x="425" y="165" width="200" height="200" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <rect x="475" y="240" width="75" height="75" fill="none" stroke="#111827" stroke-width="3"/>
+  <text class="small" x="525" y="398" text-anchor="middle">한 칸 = 한 픽셀, 칸마다 색이 하나</text>
+  <text class="small" x="525" y="420" text-anchor="middle">경계는 계단 모양, 중간색 픽셀이 섞임</text>
+  <rect x="818" y="167" width="120" height="120" fill="#dbeafe" stroke="#94a3b8"/>
+  <text class="tiny" x="926" y="178" style="font-weight:700">B</text>
+  <rect x="804" y="181" width="120" height="120" fill="#dcfce7" stroke="#94a3b8"/>
+  <text class="tiny" x="912" y="192" style="font-weight:700">G</text>
+  <g fill="#fff1f2" stroke="#94a3b8">
+    <rect x="790" y="195" width="40" height="40"/>
+    <rect x="830" y="195" width="40" height="40"/>
+    <rect x="870" y="195" width="40" height="40"/>
+    <rect x="790" y="235" width="40" height="40"/>
+    <rect x="830" y="235" width="40" height="40"/>
+    <rect x="870" y="235" width="40" height="40"/>
+    <rect x="790" y="275" width="40" height="40"/>
+    <rect x="830" y="275" width="40" height="40"/>
+    <rect x="870" y="275" width="40" height="40"/>
+  </g>
+  <rect x="790" y="195" width="120" height="120" fill="none" stroke="#111827" stroke-width="3"/>
+  <text class="tiny" x="898" y="333" style="fill:#dc2626;font-weight:700">R</text>
+  <g text-anchor="middle">
+    <text class="num" x="810.0" y="221.0">133</text>
+    <text class="num" x="850.0" y="221.0">59</text>
+    <text class="num" x="890.0" y="221.0">34</text>
+    <text class="num" x="810.0" y="261.0">74</text>
+    <text class="num" x="850.0" y="261.0">49</text>
+    <text class="num" x="890.0" y="261.0">34</text>
+    <text class="num" x="810.0" y="301.0">74</text>
+    <text class="num" x="850.0" y="301.0">39</text>
+    <text class="num" x="890.0" y="301.0">34</text>
+  </g>
+  <path class="arrow" d="M633 277.5 H776"/>
+  <text class="small" x="850" y="360" text-anchor="middle">굵은 3×3 칸의 빨강(R) 값</text>
+  <text class="small" x="850" y="382" text-anchor="middle">0(빨강 없음) ~ 255(빨강 최대)</text>
+  <text class="tiny" x="850" y="420" text-anchor="middle">컬러 이미지는 R·G·B 채널마다</text>
+  <text class="tiny" x="850" y="440" text-anchor="middle">같은 크기의 배열이 하나씩 있습니다</text>
+  <text class="small" x="500" y="508" text-anchor="middle">사진 = 픽셀이 빽빽하게 모인 격자이고, 각 픽셀은 채널별 숫자(0~255)로 저장됩니다.</text>
+</svg>

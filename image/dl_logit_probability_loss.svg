@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+<title id="title">점수·확률·손실은 서로 다른 값입니다</title>
+<desc id="desc">logit 2를 sigmoid에 넣으면 클래스 1 확률 약 0.88이 된다. 같은 원래 점수와 정답 1을 BCEWithLogitsLoss에 넣으면 손실 -log(0.88), 약 0.13을 얻는다. 손실은 1-0.88로 빼서 구하지 않는다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9 Z" fill="#526077"/></marker></defs>
+<rect width="1000" height="540" fill="#f7f9fc"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<text x="500" y="43" font-size="28" fill="#17233b" font-weight="700" text-anchor="middle">점수·확률·손실은 서로 다른 값입니다</text>
+<text x="500" y="80" font-size="21" fill="#526077" font-weight="400" text-anchor="middle">출력 점수 하나를, 확률을 읽는 용도와 학습 손실을 구하는 용도로 나눕니다.</text>
+<rect x="25" y="173" width="245" height="123" rx="14" fill="#eaf2ff" stroke="#2563eb" stroke-width="2"/>
+<text x="147" y="214" font-size="23" fill="#2563eb" font-weight="700" text-anchor="middle">모델의 출력 점수</text>
+<text x="147" y="267" font-size="29" fill="#17233b" font-weight="700" text-anchor="middle">logit = 2.0</text>
+<rect x="405" y="112" width="230" height="88" rx="14" fill="#e8f7f1" stroke="#087f68" stroke-width="2"/>
+<text x="520" y="148" font-size="25" fill="#087f68" font-weight="700" text-anchor="middle">sigmoid</text>
+<text x="520" y="182" font-size="21" fill="#17233b" font-weight="400" text-anchor="middle">확률로 변환</text>
+<rect x="745" y="112" width="230" height="88" rx="14" fill="#e8f7f1" stroke="#087f68" stroke-width="2"/>
+<text x="860" y="148" font-size="23" fill="#17233b" font-weight="400" text-anchor="middle">클래스 1 확률</text>
+<text x="860" y="185" font-size="26" fill="#087f68" font-weight="700" text-anchor="middle">약 0.88</text>
+<path d="M270 216 H329 V156 H393" fill="none" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="645" y1="156" x2="733" y2="156" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="362" y="296" width="350" height="146" rx="14" fill="#fff3df" stroke="#b85a0b" stroke-width="2"/>
+<text x="537" y="331" font-size="25" fill="#b85a0b" font-weight="700" text-anchor="middle">BCEWithLogitsLoss</text>
+<text x="537" y="369" font-size="24" fill="#17233b" font-weight="700" text-anchor="middle">손실 = −log(0.88) ≈ 0.13</text>
+<text x="537" y="400" font-size="18" fill="#b85a0b" font-weight="400" text-anchor="middle">1 − 0.88 = 0.12처럼 빼서 구하지 않습니다</text>
+<text x="537" y="428" font-size="17" fill="#526077" font-weight="400" text-anchor="middle">작을수록 정답에 가까운 예측</text>
+<path d="M270 260 H305 V369 H350" fill="none" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="170" y="356" font-size="19" fill="#2563eb" font-weight="400" text-anchor="middle">점수를 그대로 전달</text>
+<rect x="774" y="317" width="190" height="72" rx="14" fill="#fff" stroke="#ced8e5" stroke-width="2"/>
+<text x="869" y="362" font-size="23" fill="#17233b" font-weight="400" text-anchor="middle">실제 정답 = 1</text>
+<line x1="762" y1="355" x2="724" y2="355" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="500" y="479" font-size="20" fill="#17233b" font-weight="500" text-anchor="middle">손실 = −log(정답 클래스의 확률)입니다. 확률이 1에 가까울수록 손실은 0에 가까워집니다.</text>
+<text x="500" y="513" font-size="19" fill="#526077" font-weight="400" text-anchor="middle">이 손실 함수에는 sigmoid 계산이 포함되므로, 확률 0.88을 다시 넣지 않습니다.</text>
+</g>
+</svg>

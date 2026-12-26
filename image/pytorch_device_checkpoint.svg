@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+  <rect width="900" height="340" fill="#fbfbf8"/>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#374151"/></marker></defs>
+  <text x="450" y="36" text-anchor="middle" font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" font-size="24" font-weight="700" fill="#1f2937">device와 checkpoint 관리</text>
+  <g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" text-anchor="middle" fill="#111827">
+    <rect x="70" y="95" width="160" height="76" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="150" y="126" font-size="17" font-weight="700">model.to(device)</text><text x="150" y="151" font-size="14">모델 이동</text>
+    <rect x="300" y="95" width="160" height="76" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="380" y="126" font-size="17" font-weight="700">batch.to(device)</text><text x="380" y="151" font-size="14">데이터 이동</text>
+    <rect x="530" y="95" width="160" height="76" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="610" y="126" font-size="17" font-weight="700">train</text><text x="610" y="151" font-size="14">같은 장치에서 계산</text>
+    <line x1="230" y1="133" x2="300" y2="133" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+    <line x1="460" y1="133" x2="530" y2="133" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="232" y="230" width="210" height="64" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="337" y="255" font-size="16" font-weight="700">torch.save()</text><text x="337" y="280" font-size="14">state_dict 저장</text>
+    <rect x="500" y="230" width="210" height="64" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+    <text x="605" y="255" font-size="16" font-weight="700">torch.load()</text><text x="605" y="280" font-size="14">학습 재개/추론</text>
+    <line x1="442" y1="262" x2="500" y2="262" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+  </g>
+</svg>

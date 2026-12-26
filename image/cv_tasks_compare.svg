@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="500" viewBox="0 0 940 500" role="img" aria-labelledby="title desc">
+  <title id="title">같은 사진에 대한 분류, 탐지, 분할 결과</title>
+  <desc id="desc">동일한 용접부 사진에서 분류는 불량 여부, 탐지는 균열의 상자 위치, 분할은 균열의 픽셀 영역을 표시합니다.</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#dbe4ee"/>
+      <stop offset="0.52" stop-color="#9cacc0"/>
+      <stop offset="1" stop-color="#c3d0df"/>
+    </linearGradient>
+    <linearGradient id="weld" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#475569"/>
+      <stop offset="0.5" stop-color="#e2e8f0"/>
+      <stop offset="1" stop-color="#64748b"/>
+    </linearGradient>
+    <g id="weld-scene">
+      <rect width="240" height="190" rx="10" fill="#e9eff6"/>
+      <rect x="12" y="12" width="216" height="166" rx="9" fill="url(#steel)" stroke="#94a3b8" stroke-width="2"/>
+      <path d="M24 52 H216 M24 137 H216" stroke="#94a3b8" stroke-width="2" opacity=".6"/>
+      <circle cx="30" cy="30" r="4" fill="#64748b"/>
+      <circle cx="210" cy="30" r="4" fill="#64748b"/>
+      <circle cx="30" cy="160" r="4" fill="#64748b"/>
+      <circle cx="210" cy="160" r="4" fill="#64748b"/>
+      <path d="M25 95 C65 88 98 101 120 94 S178 88 215 96" fill="none" stroke="#334155" stroke-width="25" stroke-linecap="round"/>
+      <path d="M25 95 C65 88 98 101 120 94 S178 88 215 96" fill="none" stroke="url(#weld)" stroke-width="19" stroke-linecap="round"/>
+      <path d="M30 94 C67 87 99 101 120 93 S177 87 210 95" fill="none" stroke="#f1f5f9" stroke-width="3" opacity=".8"/>
+      <path d="M150 62 L143 76 L150 85 L140 100 L148 108 L138 127" fill="none" stroke="#581c25" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M143 76 L132 71 M140 100 L128 108 M148 108 L158 118" fill="none" stroke="#581c25" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <style>
+      .title { font: 700 25px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #0f172a; }
+      .subtitle { font: 15px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #475569; }
+      .heading { font: 700 20px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #0f172a; }
+      .english { font: 13px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #64748b; }
+      .caption { font: 14px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #475569; }
+      .result { font: 700 17px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #0f172a; }
+      .box-label { font: 700 12px 'Noto Sans CJK KR','Malgun Gothic',sans-serif; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="940" height="500" fill="#f8fafc"/>
+  <text x="470" y="42" text-anchor="middle" class="title">같은 사진, 세 가지 다른 답</text>
+  <text x="470" y="69" text-anchor="middle" class="subtitle">분류는 사진 전체, 탐지는 위치, 분할은 픽셀 영역을 답합니다.</text>
+
+  <rect x="30" y="94" width="280" height="382" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="330" y="94" width="280" height="382" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="630" y="94" width="280" height="382" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+  <circle cx="54" cy="126" r="13" fill="#dbeafe"/>
+  <text x="54" y="131" text-anchor="middle" class="caption" style="fill:#1d4ed8">1</text>
+  <text x="76" y="132" class="heading">분류</text>
+  <text x="272" y="130" text-anchor="end" class="english">Classification</text>
+
+  <circle cx="354" cy="126" r="13" fill="#ffedd5"/>
+  <text x="354" y="131" text-anchor="middle" class="caption" style="fill:#c2410c">2</text>
+  <text x="376" y="132" class="heading">탐지</text>
+  <text x="572" y="130" text-anchor="end" class="english">Detection</text>
+
+  <circle cx="654" cy="126" r="13" fill="#fce7f3"/>
+  <text x="654" y="131" text-anchor="middle" class="caption" style="fill:#be185d">3</text>
+  <text x="676" y="132" class="heading">분할</text>
+  <text x="872" y="130" text-anchor="end" class="english">Segmentation</text>
+
+  <use href="#weld-scene" x="50" y="157"/>
+  <use href="#weld-scene" x="350" y="157"/>
+  <use href="#weld-scene" x="650" y="157"/>
+
+  <rect x="471" y="209" width="52" height="83" rx="4" fill="none" stroke="#ea580c" stroke-width="4"/>
+  <rect x="471" y="187" width="82" height="22" rx="4" fill="#ea580c"/>
+  <text x="512" y="202" text-anchor="middle" class="box-label">균열 0.92</text>
+
+  <g transform="translate(650 157)" fill="none" stroke="#ec4899" stroke-linecap="round" stroke-linejoin="round" opacity=".82">
+    <path d="M150 62 L143 76 L150 85 L140 100 L148 108 L138 127" stroke-width="15"/>
+    <path d="M143 76 L132 71 M140 100 L128 108 M148 108 L158 118" stroke-width="12"/>
+  </g>
+  <rect x="786" y="309" width="95" height="26" rx="5" fill="#be185d"/>
+  <text x="834" y="327" text-anchor="middle" class="box-label">균열 영역</text>
+
+  <text x="50" y="376" class="caption">출력: 사진 전체의 라벨</text>
+  <rect x="50" y="390" width="240" height="59" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="170" y="426" text-anchor="middle" class="result">불량</text>
+
+  <text x="350" y="376" class="caption">출력: 종류와 상자 좌표</text>
+  <rect x="350" y="390" width="240" height="59" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="470" y="426" text-anchor="middle" class="result">균열 + 위치</text>
+
+  <text x="650" y="376" class="caption">출력: 픽셀별 영역</text>
+  <rect x="650" y="390" width="240" height="59" rx="10" fill="#fdf2f8" stroke="#f9a8d4"/>
+  <text x="770" y="426" text-anchor="middle" class="result">균열 영역(마스크)</text>
+</svg>

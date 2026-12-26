@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="478" viewBox="0 0 1000 478" role="img" aria-labelledby="title desc">
+<title id="title">레이어를 지나도 데이터 4건은 그대로입니다</title>
+<desc id="desc">기본 모델에서 입력 네 건의 텐서 모양은 4x2, 4x32, 4x32, 4x1로 바뀐다. ReLU는 값만 바꾸고 모양은 유지한다.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9 Z" fill="#526077"/></marker></defs>
+<rect width="1000" height="478" fill="#f7f9fc"/>
+<g font-family="Noto Sans CJK KR, Malgun Gothic, sans-serif">
+<text x="500" y="43" font-size="28" fill="#17233b" font-weight="700" text-anchor="middle">레이어를 지나도 데이터 4건은 그대로입니다</text>
+<text x="500" y="80" font-size="21" fill="#526077" font-weight="400" text-anchor="middle">4건을 한꺼번에 넣어도, 각 데이터의 중간 값은 행별로 유지됩니다.</text>
+<rect x="20" y="114" width="165" height="248" rx="14" fill="#eaf2ff" stroke="#2563eb" stroke-width="2"/>
+<text x="102.5" y="154" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle">입력</text>
+<text x="102.5" y="193" font-size="18" fill="#17233b" font-weight="400" text-anchor="middle">특징 2개</text>
+<text x="102.5" y="245" font-size="32" fill="#17233b" font-weight="700" text-anchor="middle">[4, 2]</text>
+<line x1="52" y1="272" x2="153" y2="272" stroke="#2563eb" stroke-width="5"/>
+<line x1="52" y1="290" x2="153" y2="290" stroke="#2563eb" stroke-width="5"/>
+<line x1="52" y1="308" x2="153" y2="308" stroke="#2563eb" stroke-width="5"/>
+<line x1="52" y1="326" x2="153" y2="326" stroke="#2563eb" stroke-width="5"/>
+<rect x="230" y="114" width="230" height="248" rx="14" fill="#e8f7f1" stroke="#087f68" stroke-width="2"/>
+<text x="345" y="154" font-size="24" fill="#087f68" font-weight="700" text-anchor="middle">첫 은닉층</text>
+<text x="345" y="193" font-size="18" fill="#17233b" font-weight="400" text-anchor="middle">Linear(2, 32) → ReLU</text>
+<text x="345" y="245" font-size="32" fill="#17233b" font-weight="700" text-anchor="middle">[4, 32]</text>
+<line x1="262" y1="272" x2="428" y2="272" stroke="#087f68" stroke-width="5"/>
+<line x1="262" y1="290" x2="428" y2="290" stroke="#087f68" stroke-width="5"/>
+<line x1="262" y1="308" x2="428" y2="308" stroke="#087f68" stroke-width="5"/>
+<line x1="262" y1="326" x2="428" y2="326" stroke="#087f68" stroke-width="5"/>
+<rect x="505" y="114" width="230" height="248" rx="14" fill="#e8f7f1" stroke="#087f68" stroke-width="2"/>
+<text x="620" y="154" font-size="24" fill="#087f68" font-weight="700" text-anchor="middle">둘째 은닉층</text>
+<text x="620" y="193" font-size="18" fill="#17233b" font-weight="400" text-anchor="middle">Linear(32, 32) → ReLU</text>
+<text x="620" y="245" font-size="32" fill="#17233b" font-weight="700" text-anchor="middle">[4, 32]</text>
+<line x1="537" y1="272" x2="703" y2="272" stroke="#087f68" stroke-width="5"/>
+<line x1="537" y1="290" x2="703" y2="290" stroke="#087f68" stroke-width="5"/>
+<line x1="537" y1="308" x2="703" y2="308" stroke="#087f68" stroke-width="5"/>
+<line x1="537" y1="326" x2="703" y2="326" stroke="#087f68" stroke-width="5"/>
+<rect x="780" y="114" width="200" height="248" rx="14" fill="#fff3df" stroke="#b85a0b" stroke-width="2"/>
+<text x="880" y="154" font-size="24" fill="#b85a0b" font-weight="700" text-anchor="middle">출력층</text>
+<text x="880" y="193" font-size="18" fill="#17233b" font-weight="400" text-anchor="middle">Linear(32, 1)</text>
+<text x="880" y="245" font-size="32" fill="#17233b" font-weight="700" text-anchor="middle">[4, 1]</text>
+<line x1="812" y1="272" x2="948" y2="272" stroke="#b85a0b" stroke-width="5"/>
+<line x1="812" y1="290" x2="948" y2="290" stroke="#b85a0b" stroke-width="5"/>
+<line x1="812" y1="308" x2="948" y2="308" stroke="#b85a0b" stroke-width="5"/>
+<line x1="812" y1="326" x2="948" y2="326" stroke="#b85a0b" stroke-width="5"/>
+<line x1="190" y1="239" x2="224" y2="239" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="465" y1="239" x2="499" y2="239" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="740" y1="239" x2="774" y2="239" stroke="#526077" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="500" y="406" font-size="22" fill="#17233b" font-weight="500" text-anchor="middle">shape의 앞 숫자 = 데이터 수 4 · 뒤 숫자 = 데이터 한 건의 값 개수</text>
+<text x="500" y="446" font-size="21" fill="#526077" font-weight="400" text-anchor="middle">Linear는 값의 개수를 바꿉니다. ReLU는 모양을 유지하며 음수를 0으로 바꿉니다.</text>
+</g>
+</svg>

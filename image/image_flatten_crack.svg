@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+  <title id="title">균열 모양의 이미지를 한 줄로 펼치기</title>
+  <desc id="desc">왼쪽 6×6 격자에서는 어두운 픽셀이 이어져 균열처럼 보인다. 오른쪽은 같은 36개 픽셀을 한 줄로 펼쳐 모양을 한눈에 알아보기 어렵다.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font: 700 24px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #111827; }
+      .label { font: 700 18px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #334155; }
+      .note { font: 16px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif; fill: #475569; }
+      .arrow { stroke: #334155; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="960" height="340"/>
+  <text class="title" x="480" y="42" text-anchor="middle">이어진 선을 한 줄로 펼치면</text>
+  <text class="label" x="146" y="87" text-anchor="middle">6 × 6 이미지</text>
+  <text class="label" x="604" y="87" text-anchor="middle">같은 픽셀값 36개</text>
+  <rect x="62" y="116" width="168" height="168" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="62" y="116" width="28" height="28" fill="#334155"/>
+  <rect x="90" y="144" width="28" height="28" fill="#334155"/>
+  <rect x="118" y="172" width="28" height="28" fill="#334155"/>
+  <rect x="146" y="172" width="28" height="28" fill="#334155"/>
+  <rect x="146" y="200" width="28" height="28" fill="#334155"/>
+  <rect x="174" y="228" width="28" height="28" fill="#334155"/>
+  <rect x="174" y="256" width="28" height="28" fill="#334155"/>
+  <rect x="202" y="256" width="28" height="28" fill="#334155"/>
+  <path d="M90 116V284 M62 144H230" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M118 116V284 M62 172H230" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M146 116V284 M62 200H230" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M174 116V284 M62 228H230" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M202 116V284 M62 256H230" stroke="#94a3b8" stroke-width="1"/>
+  <path class="arrow" d="M265 200H325"/>
+  <text class="note" x="295" y="180" text-anchor="middle">펼치기</text>
+  <rect x="352" y="158" width="504" height="84" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <rect x="352" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="450" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="548" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="562" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="646" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="744" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="828" y="158" width="14" height="84" fill="#334155"/>
+  <rect x="842" y="158" width="14" height="84" fill="#334155"/>
+  <path d="M366 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M380 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M394 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M408 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M422 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M436 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M450 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M464 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M478 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M492 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M506 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M520 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M534 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M548 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M562 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M576 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M590 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M604 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M618 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M632 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M646 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M660 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M674 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M688 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M702 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M716 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M730 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M744 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M758 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M772 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M786 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M800 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M814 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M828 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <path d="M842 158V242" stroke="#94a3b8" stroke-width="0.7"/>
+  <text class="note" x="146" y="310" text-anchor="middle">어두운 칸이 선으로 이어집니다.</text>
+  <text class="note" x="604" y="281" text-anchor="middle">위쪽 행부터 차례대로 읽었습니다.</text>
+  <text class="note" x="604" y="310" text-anchor="middle">값은 그대로지만 선 모양은 한눈에 보이지 않습니다.</text>
+</svg>

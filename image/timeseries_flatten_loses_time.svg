@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">윈도우를 펼치면 시간 축이 사라집니다</title>
+  <desc id="desc">24시간 x 입력 열 6개의 2차원 윈도우를 일렬로 펼치면 144개짜리 한 줄이 된다. 펼친 뒤에는 어떤 값이 몇 번째 시간에서 왔는지가 구조로 남지 않는다.</desc>
+  <defs>
+    <style>
+      text { font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", NanumGothic, sans-serif; fill: #17233b; }
+      .title { font-size: 25px; font-weight: 700; }
+      .sub   { font-size: 15px; fill: #526077; }
+      .head  { font-size: 17px; font-weight: 700; }
+      .axis  { font-size: 13px; fill: #526077; }
+      .tiny  { font-size: 11px; fill: #475569; }
+      .note  { font-size: 14.5px; fill: #312e81; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#526077" stroke-width="2.4"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="430" fill="#f7f9fc"/>
+  <text class="title" x="500" y="40" text-anchor="middle">펼치면 시간 축이 사라집니다</text>
+  <text class="sub"   x="500" y="67" text-anchor="middle">같은 값들이지만, 몇 번째 시간인지가 모델에게 구조로 전달되지 않습니다.</text>
+
+  <!-- ===== 왼쪽: (30, 6) 윈도우 ===== -->
+  <text class="head" x="178" y="108" text-anchor="middle">윈도우 (24, 6)</text>
+  <text class="axis" x="178" y="128" text-anchor="middle">입력 열 6개 →</text>
+  <text class="axis" x="72" y="206" text-anchor="middle" transform="rotate(-90 72 206)">24시간 ↓</text>
+
+  <!-- 1시간째 행 -->
+  <g>
+    <rect x="98" y="138" width="162" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <line x1="125" y1="138" x2="125" y2="164" stroke="#2563eb" stroke-width="1"/>
+    <line x1="152" y1="138" x2="152" y2="164" stroke="#2563eb" stroke-width="1"/>
+    <line x1="179" y1="138" x2="179" y2="164" stroke="#2563eb" stroke-width="1"/>
+    <line x1="206" y1="138" x2="206" y2="164" stroke="#2563eb" stroke-width="1"/>
+    <line x1="233" y1="138" x2="233" y2="164" stroke="#2563eb" stroke-width="1"/>
+    <text class="tiny" x="276" y="156">1시간째</text>
+  </g>
+  <!-- 2시간째 행 -->
+  <g>
+    <rect x="98" y="166" width="162" height="26" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <line x1="125" y1="166" x2="125" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="152" y1="166" x2="152" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="179" y1="166" x2="179" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="206" y1="166" x2="206" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="233" y1="166" x2="233" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <text class="tiny" x="276" y="184">2시간째</text>
+  </g>
+  <!-- 중간 생략 -->
+  <rect x="98" y="194" width="162" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="179" cy="201" r="1.8" fill="#94a3b8"/>
+  <circle cx="179" cy="207" r="1.8" fill="#94a3b8"/>
+  <circle cx="179" cy="213" r="1.8" fill="#94a3b8"/>
+  <!-- 24시간째 행 -->
+  <g>
+    <rect x="98" y="222" width="162" height="26" fill="#fff3df" stroke="#b85a0b" stroke-width="2"/>
+    <line x1="125" y1="222" x2="125" y2="248" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="152" y1="222" x2="152" y2="248" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="179" y1="222" x2="179" y2="248" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="206" y1="222" x2="206" y2="248" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="233" y1="222" x2="233" y2="248" stroke="#b85a0b" stroke-width="1"/>
+    <text class="tiny" x="276" y="240">24시간째</text>
+  </g>
+
+  <!-- 화살표 -->
+  <line x1="345" y1="193" x2="408" y2="193" stroke="#526077" stroke-width="2.6" marker-end="url(#arrow)"/>
+  <text class="axis" x="376" y="180" text-anchor="middle">펼치기</text>
+  <text class="tiny" x="376" y="213" text-anchor="middle">reshape</text>
+
+  <!-- ===== 오른쪽: (180,) 한 줄 ===== -->
+  <text class="head" x="700" y="108" text-anchor="middle">펼친 입력 (144,)</text>
+  <text class="axis" x="700" y="128" text-anchor="middle">입력 144개가 나란히 →</text>
+
+  <g>
+    <rect x="432" y="166" width="162" height="26" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <line x1="459" y1="166" x2="459" y2="192" stroke="#2563eb" stroke-width="1"/>
+    <line x1="486" y1="166" x2="486" y2="192" stroke="#2563eb" stroke-width="1"/>
+    <line x1="513" y1="166" x2="513" y2="192" stroke="#2563eb" stroke-width="1"/>
+    <line x1="540" y1="166" x2="540" y2="192" stroke="#2563eb" stroke-width="1"/>
+    <line x1="567" y1="166" x2="567" y2="192" stroke="#2563eb" stroke-width="1"/>
+
+    <rect x="594" y="166" width="162" height="26" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <line x1="621" y1="166" x2="621" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="648" y1="166" x2="648" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="675" y1="166" x2="675" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="702" y1="166" x2="702" y2="192" stroke="#16a34a" stroke-width="1"/>
+    <line x1="729" y1="166" x2="729" y2="192" stroke="#16a34a" stroke-width="1"/>
+
+    <rect x="756" y="166" width="54" height="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text class="tiny" x="783" y="184" text-anchor="middle" fill="#94a3b8">⋯</text>
+
+    <rect x="810" y="166" width="162" height="26" fill="#fff3df" stroke="#b85a0b" stroke-width="2"/>
+    <line x1="837" y1="166" x2="837" y2="192" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="864" y1="166" x2="864" y2="192" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="891" y1="166" x2="891" y2="192" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="918" y1="166" x2="918" y2="192" stroke="#b85a0b" stroke-width="1"/>
+    <line x1="945" y1="166" x2="945" y2="192" stroke="#b85a0b" stroke-width="1"/>
+  </g>
+
+  <text class="tiny" x="513" y="210" text-anchor="middle">1 ~ 6번</text>
+  <text class="tiny" x="675" y="210" text-anchor="middle">7 ~ 12번</text>
+  <text class="tiny" x="891" y="210" text-anchor="middle">139 ~ 144번</text>
+
+  <text class="tiny" x="432" y="238">↑ 모델에게는 전부 그냥 "몇 번째 입력"일 뿐입니다.</text>
+
+  <!-- 하단 설명 -->
+  <rect x="120" y="288" width="760" height="100" rx="12" fill="#ffffff" stroke="#d7deea" stroke-width="2"/>
+  <text class="note" x="500" y="318" text-anchor="middle" font-weight="700">1번과 7번은 같은 열의 1시간째와 2시간째 값입니다.</text>
+  <text class="note" x="500" y="344" text-anchor="middle">그런데 펼친 뒤에는 둘이 이웃이라는 사실이 구조로 남지 않습니다.</text>
+  <text class="sub"  x="500" y="371" text-anchor="middle">위치가 고정돼 있어 학습은 되지만, 순서를 구조로 아는 것은 아닙니다. 시간 축을 살리는 모델도 있습니다.</text>
+</svg>

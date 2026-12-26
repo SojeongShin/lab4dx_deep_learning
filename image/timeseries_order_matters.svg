@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <title>시간 순서에 따라 달라지는 센서 온도 추세</title>
+  <desc>같은 온도값 아홉 개를 09시부터 17시까지 시간 순서대로 이으면 완만하게 상승합니다. 값을 섞어 같은 시간축에 놓으면 지그재그가 되어 상승 추세를 알아볼 수 없습니다.</desc>
+  <style>
+    .title { font: 700 23px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1f2937; }
+    .caption { font: 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .panel-title { font: 700 17px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #475569; }
+    .tick { font: 13px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .axis { stroke: #64748b; stroke-width: 1.4; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+    .note { font: 700 16px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; }
+  </style>
+  <rect width="1000" height="470" fill="#fbfbf8"/>
+  <text class="title" x="500" y="38" text-anchor="middle">시간 순서가 바뀌면 온도 추세가 사라집니다</text>
+  <text class="caption" x="500" y="63" text-anchor="middle">센서 온도를 09:00부터 17:00까지 한 시간마다 측정한 예시입니다.</text>
+  <g transform="translate(0 0)">
+    <rect x="30" y="82" width="440" height="326" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text class="panel-title" x="50" y="112">측정 시각 순서대로 연결</text>
+    <text class="small" x="50" y="137">시간이 지날수록 온도가 올라갑니다.</text>
+    <text class="tick" x="92" y="165">온도 (°C)</text>
+    <line class="grid" x1="92" y1="176" x2="434" y2="176"/>
+    <text class="tick" x="82" y="181" text-anchor="end">655</text>
+    <line class="grid" x1="92" y1="226" x2="434" y2="226"/>
+    <text class="tick" x="82" y="231" text-anchor="end">650</text>
+    <line class="grid" x1="92" y1="276" x2="434" y2="276"/>
+    <text class="tick" x="82" y="281" text-anchor="end">645</text>
+    <line class="grid" x1="92" y1="326" x2="434" y2="326"/>
+    <text class="tick" x="82" y="331" text-anchor="end">640</text>
+    <line class="axis" x1="92" y1="176" x2="92" y2="326"/>
+    <line class="axis" x1="92" y1="326" x2="434" y2="326"/>
+    <polyline points="92,316 134.75,306 177.5,286 220.25,296 263,266 305.75,246 348.5,226 391.25,216 434,186" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#ffffff" stroke="#2563eb" stroke-width="2.5">
+      <circle cx="92" cy="316" r="4"/>
+      <circle cx="134.75" cy="306" r="4"/>
+      <circle cx="177.5" cy="286" r="4"/>
+      <circle cx="220.25" cy="296" r="4"/>
+      <circle cx="263" cy="266" r="4"/>
+      <circle cx="305.75" cy="246" r="4"/>
+      <circle cx="348.5" cy="226" r="4"/>
+      <circle cx="391.25" cy="216" r="4"/>
+      <circle cx="434" cy="186" r="4"/>
+    </g>
+    <g class="tick" text-anchor="middle">
+      <text x="92" y="350">09:00</text>
+      <text x="177.5" y="350">11:00</text>
+      <text x="263" y="350">13:00</text>
+      <text x="348.5" y="350">15:00</text>
+      <text x="434" y="350">17:00</text>
+    </g>
+    <text class="small" x="263" y="382" text-anchor="middle">시간 →</text>
+  </g>
+  <g transform="translate(500 0)">
+    <rect x="30" y="82" width="440" height="326" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text class="panel-title" x="50" y="112">온도값의 순서를 섞어서 연결</text>
+    <text class="small" x="50" y="137">같은 값 9개지만 시간과 값의 짝이 틀어집니다.</text>
+    <text class="tick" x="92" y="165">온도 (°C)</text>
+    <line class="grid" x1="92" y1="176" x2="434" y2="176"/>
+    <text class="tick" x="82" y="181" text-anchor="end">655</text>
+    <line class="grid" x1="92" y1="226" x2="434" y2="226"/>
+    <text class="tick" x="82" y="231" text-anchor="end">650</text>
+    <line class="grid" x1="92" y1="276" x2="434" y2="276"/>
+    <text class="tick" x="82" y="281" text-anchor="end">645</text>
+    <line class="grid" x1="92" y1="326" x2="434" y2="326"/>
+    <text class="tick" x="82" y="331" text-anchor="end">640</text>
+    <line class="axis" x1="92" y1="176" x2="92" y2="326"/>
+    <line class="axis" x1="92" y1="326" x2="434" y2="326"/>
+    <polyline points="92,216 134.75,316 177.5,226 220.25,306 263,186 305.75,286 348.5,246 391.25,296 434,266" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g fill="#ffffff" stroke="#7c3aed" stroke-width="2.5">
+      <circle cx="92" cy="216" r="4"/>
+      <circle cx="134.75" cy="316" r="4"/>
+      <circle cx="177.5" cy="226" r="4"/>
+      <circle cx="220.25" cy="306" r="4"/>
+      <circle cx="263" cy="186" r="4"/>
+      <circle cx="305.75" cy="286" r="4"/>
+      <circle cx="348.5" cy="246" r="4"/>
+      <circle cx="391.25" cy="296" r="4"/>
+      <circle cx="434" cy="266" r="4"/>
+    </g>
+    <g class="tick" text-anchor="middle">
+      <text x="92" y="350">09:00</text>
+      <text x="177.5" y="350">11:00</text>
+      <text x="263" y="350">13:00</text>
+      <text x="348.5" y="350">15:00</text>
+      <text x="434" y="350">17:00</text>
+    </g>
+    <text class="small" x="263" y="382" text-anchor="middle">시간 →</text>
+  </g>
+  <text class="note" x="250" y="448" text-anchor="middle" fill="#1d4ed8">완만한 상승 추세가 보입니다.</text>
+  <text class="note" x="750" y="448" text-anchor="middle" fill="#5b21b6">값은 같아도 추세를 읽을 수 없습니다.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440">
+  <title>nn.RNN의 입력과 출력 shape</title>
+  <desc>리뷰 8개 · 단어 5개 · 숫자 6개 입력이 nn.RNN을 지나며 어떤 shape으로 바뀌는지, 마지막 시점만 꺼내는 방법까지 보여 주는 그림입니다.</desc>
+  <style>
+    .title { font: 700 23px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #1f2937; }
+    .caption { font: 15px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .panel-title { font: 700 17px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .small { font: 14px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #334155; }
+    .tiny { font: 12.5px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #64748b; }
+    .note { font: 700 14.5px 'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill: #5b21b6; }
+    .mono { font: 700 15px 'Consolas','D2Coding',monospace; fill: #5b21b6; }
+    .mono-s { font: 13px 'Consolas','D2Coding',monospace; fill: #334155; }
+  </style>
+  <defs>
+    <marker id="arrow-gray" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#64748b" stroke-width="1.8"/></marker>
+    <marker id="arrow-purple" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#7c3aed" stroke-width="1.8"/></marker>
+  </defs>
+  <rect width="960" height="440" fill="#fbfbf8"/>
+  <text class="title" x="480" y="38" text-anchor="middle">RNN을 지나며 마지막 자리만 바뀝니다</text>
+  <text class="caption" x="480" y="63" text-anchor="middle">단어마다 숫자 6개가 은닉 상태 16개로 바뀌고, 단어 수 5는 그대로입니다.</text>
+  <rect x="40" y="110" width="230" height="92" rx="9" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+  <text class="small" x="155.0" y="134" text-anchor="middle" fill="#334155">입력</text>
+  <text class="mono" x="155.0" y="160" text-anchor="middle" fill="#334155">(8, 5, 6)</text>
+  <text class="tiny" x="155.0" y="182" text-anchor="middle">리뷰 · 단어 · 숫자</text>
+  <line x1="276" y1="156" x2="328" y2="156" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="334" y="110" width="262" height="92" rx="9" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text class="small" x="465.0" y="134" text-anchor="middle" fill="#1d4ed8">nn.RNN</text>
+  <text class="mono" x="465.0" y="160" text-anchor="middle" fill="#1d4ed8">input_size=6</text>
+  <text class="tiny" x="465.0" y="182" text-anchor="middle">hidden_size=16, batch_first=True</text>
+  <line x1="602" y1="140" x2="654" y2="128" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <line x1="602" y1="176" x2="654" y2="232" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <rect x="660" y="92" width="260" height="86" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text class="small" x="790.0" y="116" text-anchor="middle" fill="#5b21b6">output · 모든 시점의 기억</text>
+  <text class="mono" x="790.0" y="142" text-anchor="middle" fill="#5b21b6">(8, 5, 16)</text>
+  <text class="tiny" x="790.0" y="164" text-anchor="middle">리뷰 · 단어 · 은닉 상태</text>
+  <rect x="660" y="206" width="260" height="86" rx="9" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text class="small" x="790.0" y="230" text-anchor="middle" fill="#5b21b6">h_n · 마지막 시점의 기억</text>
+  <text class="mono" x="790.0" y="256" text-anchor="middle" fill="#5b21b6">(1, 8, 16)</text>
+  <text class="tiny" x="790.0" y="278" text-anchor="middle">층 · 리뷰 · 은닉 상태</text>
+  <rect x="40" y="246" width="580" height="64" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text class="small" x="60" y="272">마지막 시점만 꺼내 판정에 씁니다.</text>
+  <text class="mono-s" x="60" y="296">output[:, -1, :]  →  (8, 16)  →  nn.Linear(16, 1)  →  (8, 1)</text>
+  <rect x="40" y="330" width="880" height="56" rx="9" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <text class="small" x="60" y="354">주의: <tspan class="mono-s">batch_first=True</tspan>는 <tspan class="mono-s">output</tspan>에만 적용됩니다.</text>
+  <text class="tiny" x="60" y="375">h_n은 배치가 가운데에 있습니다. 여기서 shape이 어긋나 막히는 일이 가장 많습니다.</text>
+  <text class="caption" x="480" y="418" text-anchor="middle">입력의 마지막 자리(숫자 6)가 은닉 상태 크기(16)로 바뀌는 것이 RNN이 하는 일입니다.</text>
+</svg>

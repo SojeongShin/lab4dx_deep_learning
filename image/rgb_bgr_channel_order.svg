@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" role="img" aria-labelledby="title desc">
+  <title id="title">겹쳐진 색 채널과 RGB·BGR 순서</title>
+  <desc id="desc">같은 위치에 겹친 세 채널을 Pillow는 R, G, B 순서로, OpenCV는 B, G, R 순서로 배열에 담는다. BGR 배열을 RGB로 표시하면 빨강과 파랑이 바뀐다.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+      .title { font: 700 24px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; fill: #111827; }
+      .heading { font: 700 20px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; fill: #111827; }
+      .label { font: 700 18px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; fill: #111827; }
+      .small { font: 15px "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; fill: #475569; }
+      .letter { font: 700 25px sans-serif; fill: #fff; }
+      .sheet { stroke-width: 2; rx: 8; }
+    </style>
+  </defs>
+  <rect class="bg" width="920" height="500"/>
+  <text class="title" x="460" y="44" text-anchor="middle">한 픽셀의 세 채널은 같은 위치에 겹쳐 있다</text>
+
+  <rect class="panel" x="52" y="78" width="390" height="340" rx="14"/>
+  <text class="heading" x="247" y="116" text-anchor="middle">Pillow: RGB 순서</text>
+  <text class="small" x="247" y="143" text-anchor="middle">배열의 한 픽셀 = [R, G, B]</text>
+  <rect class="sheet" x="146" y="220" width="170" height="104" fill="#3b82f6" fill-opacity="0.58" stroke="#1d4ed8"/>
+  <rect class="sheet" x="121" y="193" width="170" height="104" fill="#22c55e" fill-opacity="0.58" stroke="#15803d"/>
+  <rect class="sheet" x="96" y="166" width="170" height="104" fill="#ef4444" fill-opacity="0.58" stroke="#b91c1c"/>
+  <text class="letter" x="239" y="198">R</text>
+  <text class="letter" x="264" y="225">G</text>
+  <text class="letter" x="289" y="252">B</text>
+  <text class="label" x="106" y="375">RGB로 표시</text>
+  <rect x="292" y="345" width="78" height="42" rx="8" fill="#ef4444"/>
+  <text class="small" x="247" y="402" text-anchor="middle">빨간 꽃은 빨갛게 보임</text>
+
+  <rect class="panel" x="478" y="78" width="390" height="340" rx="14"/>
+  <text class="heading" x="673" y="116" text-anchor="middle">OpenCV: BGR 순서</text>
+  <text class="small" x="673" y="143" text-anchor="middle">배열의 한 픽셀 = [B, G, R]</text>
+  <rect class="sheet" x="572" y="220" width="170" height="104" fill="#ef4444" fill-opacity="0.58" stroke="#b91c1c"/>
+  <rect class="sheet" x="547" y="193" width="170" height="104" fill="#22c55e" fill-opacity="0.58" stroke="#15803d"/>
+  <rect class="sheet" x="522" y="166" width="170" height="104" fill="#3b82f6" fill-opacity="0.58" stroke="#1d4ed8"/>
+  <text class="letter" x="665" y="198">B</text>
+  <text class="letter" x="690" y="225">G</text>
+  <text class="letter" x="715" y="252">R</text>
+  <text class="label" x="532" y="375">RGB로 그대로 표시</text>
+  <rect x="775" y="345" width="78" height="42" rx="8" fill="#3b82f6"/>
+  <text class="small" x="673" y="402" text-anchor="middle">빨간 꽃이 파랗게 보임</text>
+
+  <text class="small" x="460" y="465" text-anchor="middle">실제로는 세 장이 정확히 겹칩니다. 여기서는 순서를 보이려고 조금씩 어긋나게 그렸습니다.</text>
+</svg>

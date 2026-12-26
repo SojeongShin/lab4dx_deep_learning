@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Sobel 필터가 세로 경계를 찾는 방법</title>
+<desc id="desc">필터 왼쪽 열의 음수는 빼고 오른쪽 열의 양수는 더한다. 어두운 왼쪽과 밝은 오른쪽이 만나는 3×3 영역에 적용하면 큰 값 4가 나온다.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.title{font:700 24px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#111827}
+.label{font:700 17px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#334155}
+.note{font:16px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif;fill:#475569}
+.num{font:700 28px "DejaVu Sans",sans-serif;text-anchor:middle;dominant-baseline:middle}
+</style></defs>
+<rect class="bg" width="900" height="360"/>
+<text class="title" x="450" y="40" text-anchor="middle">Sobel 필터는 양쪽 밝기 차이를 봅니다</text>
+<text class="label" x="200" y="81" text-anchor="middle">3 × 3 필터</text>
+<text class="label" x="520" y="81" text-anchor="middle">사진의 한 부분</text>
+
+<rect x="104" y="102" width="62" height="62" fill="#fee2e2" stroke="#94a3b8"/><text class="num" x="135" y="133" fill="#b91c1c">-1</text>
+<rect x="424" y="102" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="455" y="133" fill="#ffffff">0</text>
+<rect x="166" y="102" width="62" height="62" fill="#e5e7eb" stroke="#94a3b8"/><text class="num" x="197" y="133" fill="#475569">0</text>
+<rect x="486" y="102" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="517" y="133" fill="#ffffff">0</text>
+<rect x="228" y="102" width="62" height="62" fill="#dbeafe" stroke="#94a3b8"/><text class="num" x="259" y="133" fill="#1d4ed8">+1</text>
+<rect x="548" y="102" width="62" height="62" fill="#ffffff" stroke="#94a3b8"/><text class="num" x="579" y="133" fill="#111827">1</text>
+<rect x="104" y="164" width="62" height="62" fill="#fee2e2" stroke="#94a3b8"/><text class="num" x="135" y="195" fill="#b91c1c">-2</text>
+<rect x="424" y="164" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="455" y="195" fill="#ffffff">0</text>
+<rect x="166" y="164" width="62" height="62" fill="#e5e7eb" stroke="#94a3b8"/><text class="num" x="197" y="195" fill="#475569">0</text>
+<rect x="486" y="164" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="517" y="195" fill="#ffffff">0</text>
+<rect x="228" y="164" width="62" height="62" fill="#dbeafe" stroke="#94a3b8"/><text class="num" x="259" y="195" fill="#1d4ed8">+2</text>
+<rect x="548" y="164" width="62" height="62" fill="#ffffff" stroke="#94a3b8"/><text class="num" x="579" y="195" fill="#111827">1</text>
+<rect x="104" y="226" width="62" height="62" fill="#fee2e2" stroke="#94a3b8"/><text class="num" x="135" y="257" fill="#b91c1c">-1</text>
+<rect x="424" y="226" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="455" y="257" fill="#ffffff">0</text>
+<rect x="166" y="226" width="62" height="62" fill="#e5e7eb" stroke="#94a3b8"/><text class="num" x="197" y="257" fill="#475569">0</text>
+<rect x="486" y="226" width="62" height="62" fill="#111827" stroke="#94a3b8"/><text class="num" x="517" y="257" fill="#ffffff">0</text>
+<rect x="228" y="226" width="62" height="62" fill="#dbeafe" stroke="#94a3b8"/><text class="num" x="259" y="257" fill="#1d4ed8">+1</text>
+<rect x="548" y="226" width="62" height="62" fill="#ffffff" stroke="#94a3b8"/><text class="num" x="579" y="257" fill="#111827">1</text>
+<text class="note" x="197" y="313" text-anchor="middle">왼쪽은 빼고 오른쪽은 더합니다</text>
+<text class="note" x="517" y="313" text-anchor="middle">어두움 0 · 밝음 1</text>
+<text x="365" y="212" font-size="38" text-anchor="middle" fill="#475569">×</text>
+<path d="M640 195H704" stroke="#475569" stroke-width="3"/><path d="M704 195l-12 -8v16z" fill="#475569"/>
+<rect x="733" y="120" width="112" height="150" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text class="label" x="789" y="154" text-anchor="middle">결과</text>
+<text x="789" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="43" fill="#15803d">4</text>
+<text class="note" x="789" y="315" text-anchor="middle">큰 값 → 경계</text>
+</svg>

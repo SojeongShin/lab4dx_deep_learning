@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430">
+  <rect width="960" height="430" fill="#fbfbf8"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans KR,Noto Sans CJK KR,NanumGothic,sans-serif" fill="#111827">
+    <text x="480" y="36" text-anchor="middle" font-size="24" font-weight="700">뉴런에서 MLP 구조로</text>
+    <text x="480" y="62" text-anchor="middle" font-size="15" fill="#4b5563">은닉층은 입력과 출력 사이에 놓인 여러 뉴런의 레이어입니다.</text>
+
+    <rect x="45" y="98" width="250" height="242" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <text x="170" y="130" text-anchor="middle" font-size="18" font-weight="700">뉴런 하나</text>
+    <text x="170" y="153" text-anchor="middle" font-size="14" fill="#4b5563">입력을 점수로 바꾼 뒤 활성화합니다</text>
+
+    <line x1="82" y1="198" x2="125" y2="198" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="82" y1="228" x2="125" y2="228" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="82" y1="258" x2="125" y2="258" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="70" y="203" text-anchor="end" font-size="14" fill="#2563eb">x1</text>
+    <text x="70" y="233" text-anchor="end" font-size="14" fill="#2563eb">x2</text>
+    <text x="70" y="263" text-anchor="end" font-size="14" fill="#2563eb">x3</text>
+    <text x="103" y="191" text-anchor="middle" font-size="11" fill="#6b7280">w1</text>
+    <text x="103" y="221" text-anchor="middle" font-size="11" fill="#6b7280">w2</text>
+    <text x="103" y="251" text-anchor="middle" font-size="11" fill="#6b7280">w3</text>
+
+    <circle cx="168" cy="228" r="42" fill="#eef2ff" stroke="#6366f1" stroke-width="3"/>
+    <text x="168" y="219" text-anchor="middle" font-size="12.5" font-weight="700" fill="#312e81">w1x1+w2x2</text>
+    <text x="168" y="233" text-anchor="middle" font-size="12.5" font-weight="700" fill="#312e81">+w3x3+b</text>
+    <text x="168" y="250" text-anchor="middle" font-size="11" fill="#312e81">activation</text>
+    <line x1="210" y1="228" x2="253" y2="228" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="268" y="233" text-anchor="middle" font-size="14" fill="#dc2626">a</text>
+
+    <rect x="334" y="98" width="576" height="242" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+    <text x="622" y="130" text-anchor="middle" font-size="18" font-weight="700">MLP: 입력층 - 은닉층 - 출력층</text>
+
+    <text x="430" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">입력층</text>
+    <text x="612" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">은닉층</text>
+    <text x="800" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#be123c">출력층</text>
+
+    <g stroke="#cbd5e1" stroke-width="1.6">
+      <line x1="430" y1="202" x2="612" y2="188"/>
+      <line x1="430" y1="202" x2="612" y2="228"/>
+      <line x1="430" y1="202" x2="612" y2="268"/>
+      <line x1="430" y1="242" x2="612" y2="188"/>
+      <line x1="430" y1="242" x2="612" y2="228"/>
+      <line x1="430" y1="242" x2="612" y2="268"/>
+      <line x1="430" y1="282" x2="612" y2="188"/>
+      <line x1="430" y1="282" x2="612" y2="228"/>
+      <line x1="430" y1="282" x2="612" y2="268"/>
+
+      <line x1="612" y1="188" x2="800" y2="222"/>
+      <line x1="612" y1="228" x2="800" y2="222"/>
+      <line x1="612" y1="268" x2="800" y2="222"/>
+    </g>
+
+    <g fill="#dbeafe" stroke="#2563eb" stroke-width="2">
+      <circle cx="430" cy="202" r="17"/>
+      <circle cx="430" cy="242" r="17"/>
+      <circle cx="430" cy="282" r="17"/>
+    </g>
+    <g text-anchor="middle" font-size="12" fill="#1d4ed8">
+      <text x="430" y="206">x1</text>
+      <text x="430" y="246">x2</text>
+      <text x="430" y="286">x3</text>
+    </g>
+
+    <g fill="#dcfce7" stroke="#16a34a" stroke-width="2">
+      <circle cx="612" cy="188" r="19"/>
+      <circle cx="612" cy="228" r="19"/>
+      <circle cx="612" cy="268" r="19"/>
+    </g>
+    <g text-anchor="middle" font-size="12" fill="#166534">
+      <text x="612" y="192">h1</text>
+      <text x="612" y="232">h2</text>
+      <text x="612" y="272">h3</text>
+    </g>
+
+    <circle cx="800" cy="222" r="20" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+    <text x="800" y="227" text-anchor="middle" font-size="12" fill="#be123c">y</text>
+
+    <text x="430" y="318" text-anchor="middle" font-size="13" fill="#4b5563">원본 입력</text>
+    <text x="612" y="318" text-anchor="middle" font-size="13" fill="#4b5563">중간 표현</text>
+    <text x="800" y="318" text-anchor="middle" font-size="13" fill="#4b5563">예측값</text>
+
+    <rect x="146" y="368" width="668" height="36" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+    <text x="480" y="391" text-anchor="middle" font-size="15" fill="#312e81">뉴런 하나가 여러 개 모이면 층이 되고, 은닉층은 입력을 예측에 유리한 중간 표현으로 바꿉니다.</text>
+  </g>
+</svg>

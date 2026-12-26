@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc">
+<title id="title">훅(hook): 추론 도중 layer4의 출력을 받아 두기</title>
+<desc id="desc">selected_model(tensor)를 부르면 사진이 conv1, layer1~3, layer4, 평균 풀링, fc를 차례로 지나 불량 점수가 나온다. layer4가 특징 맵을 만든 순간 PyTorch가 훅 함수 save_output을 한 번 불러 그 특징 맵을 feature_maps에 저장하고, 추론은 그대로 이어진다. 코드는 훅 걸기, 추론, 훅 떼기 순서로 쓴다.</desc>
+<defs><style>
+text { font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR','NanumGothic',sans-serif; fill:#334155; }
+.code { font-family:'DejaVu Sans Mono',Consolas,monospace; }
+.title { font-size:25px; font-weight:700; fill:#0f172a; }
+.sub { font-size:16px; fill:#64748b; }
+.h { font-size:16px; font-weight:700; fill:#0f172a; }
+.t { font-size:14px; fill:#475569; }
+.shape { font-size:13px; fill:#64748b; }
+.band { font-size:15px; font-weight:700; fill:#1d4ed8; }
+.hk { font-size:14px; font-weight:700; fill:#c2410c; }
+.arrow { fill:none; stroke:#64748b; stroke-width:2.2; marker-end:url(#ah); }
+.harrow { fill:none; stroke:#ea580c; stroke-width:2.4; stroke-dasharray:7 5; marker-end:url(#aho); }
+</style>
+<marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker>
+<marker id="aho" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#ea580c"/></marker>
+</defs>
+<rect width="1120" height="600" fill="#fbfbf7"/>
+<text class="title" x="560" y="40" text-anchor="middle">훅(hook): 추론 도중 layer4의 출력을 받아 두기</text>
+<text class="sub" x="560" y="68" text-anchor="middle">selected_model(tensor) 한 번으로 추론과 훅 실행이 함께 일어납니다</text>
+
+<!-- 추론 띠 -->
+<rect x="20" y="88" width="1080" height="160" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text class="band" x="38" y="112">추론: <tspan class="code">selected_model(tensor)</tspan> 가 아래 층을 왼쪽부터 차례로 계산</text>
+
+<text class="shape" x="95" y="148" text-anchor="middle">(1, 3, 224, 224)</text>
+<rect x="30" y="156" width="130" height="64" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="h" x="95" y="193" text-anchor="middle">사진</text>
+
+<path class="arrow" d="M162 188 H196"/>
+<rect x="200" y="156" width="110" height="64" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="h code" x="255" y="193" text-anchor="middle">conv1</text>
+
+<path class="arrow" d="M312 188 H341"/>
+<rect x="345" y="156" width="130" height="64" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="h code" x="410" y="193" text-anchor="middle">layer1~3</text>
+
+<path class="arrow" d="M477 188 H506"/>
+<text class="shape" x="575" y="148" text-anchor="middle">출력 (1, 512, 7, 7)</text>
+<rect x="510" y="156" width="130" height="64" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4"/>
+<text class="h code" x="575" y="186" text-anchor="middle">layer4</text>
+<text class="t" x="575" y="207" text-anchor="middle">특징 맵을 만듦</text>
+
+<path class="arrow" d="M642 188 H686"/>
+<text class="shape" x="755" y="148" text-anchor="middle">(1, 512)</text>
+<rect x="690" y="156" width="130" height="64" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="h" x="755" y="193" text-anchor="middle">평균 풀링</text>
+
+<path class="arrow" d="M822 188 H851"/>
+<rect x="855" y="156" width="90" height="64" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="h code" x="900" y="193" text-anchor="middle">fc</text>
+
+<path class="arrow" d="M947 188 H976"/>
+<text class="shape" x="1035" y="148" text-anchor="middle">(1, 1)</text>
+<rect x="980" y="156" width="110" height="64" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<text class="h code" x="1035" y="184" text-anchor="middle">logit</text>
+<text class="t" x="1035" y="206" text-anchor="middle">반환값</text>
+
+<text class="t" x="664" y="240" text-anchor="middle">그대로 다음 층으로</text>
+
+<!-- 훅 갈래 -->
+<path class="harrow" d="M575 222 V318"/>
+<text class="hk" x="590" y="278">layer4가 끝나는 순간</text>
+<text class="hk" x="590" y="298">PyTorch가 자동으로 부름</text>
+
+<rect x="375" y="322" width="400" height="96" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text class="h code" x="575" y="350" text-anchor="middle" style="font-size:15px">save_output(module, inputs, output)</text>
+<text class="t" x="575" y="374" text-anchor="middle">훅 함수. 우리가 부르지 않습니다</text>
+<text class="t" x="575" y="396" text-anchor="middle">layer4, layer4의 입력, layer4의 출력을 받습니다</text>
+
+<path class="harrow" d="M777 370 H826"/>
+<text class="hk" x="801" y="396" text-anchor="middle">저장</text>
+
+<rect x="830" y="322" width="260" height="96" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text class="h code" x="960" y="350" text-anchor="middle">feature_maps["layer4"]</text>
+<text class="t" x="960" y="374" text-anchor="middle">특징 맵 (1, 512, 7, 7)</text>
+<text class="t" x="960" y="396" text-anchor="middle">추론이 끝난 뒤 꺼내 씁니다</text>
+
+<text class="t" x="30" y="354">훅 함수는 계산을 바꾸지 않습니다.</text>
+<text class="t" x="30" y="376">logit은 훅이 없을 때와 같습니다.</text>
+
+<!-- 코드 순서 -->
+<text class="h" x="30" y="464">코드에 쓰는 순서</text>
+<rect x="30" y="478" width="330" height="96" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="hk" x="48" y="504" style="fill:#1d4ed8">1. 걸기</text>
+<text class="t code" x="48" y="530" style="font-size:12.5px">layer4.register_forward_hook(save_output)</text>
+<text class="t" x="48" y="556">등록만 합니다. 아직 아무것도 실행되지 않음</text>
+
+<path class="arrow" d="M362 526 H391"/>
+<rect x="395" y="478" width="330" height="96" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+<text class="hk" x="413" y="504" style="fill:#1d4ed8">2. 추론</text>
+<text class="t code" x="413" y="530" style="font-size:12.5px">logit = selected_model(tensor)</text>
+<text class="t" x="413" y="556">위 그림 전체가 이 한 줄에서 일어남</text>
+
+<path class="arrow" d="M727 526 H756"/>
+<rect x="760" y="478" width="330" height="96" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+<text class="hk" x="778" y="504" style="fill:#1d4ed8">3. 떼기</text>
+<text class="t code" x="778" y="530" style="font-size:12.5px">handle.remove()</text>
+<text class="t" x="778" y="556">등록을 풉니다. 이후 추론에서는 불리지 않음</text>
+</svg>

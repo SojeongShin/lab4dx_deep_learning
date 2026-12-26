@@ -1,0 +1,17 @@
+# 파이썬
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# 실행하면 생기는 결과와 내려받은 모델
+outputs/
+runs/
+*.pt
+
+# 용량이 크거나 파일 수가 많아 구글 드라이브로 배포합니다. 받는 방법은 data/README.md
+data/welding_defect/
+data/surface_defect/
+data/image_data.zip
+
+# 미니 실습의 정답 노트북은 배포하지 않습니다.
+실습/**/*_정답.ipynb
