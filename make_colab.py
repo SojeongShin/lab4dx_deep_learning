@@ -1,6 +1,6 @@
 """main 브랜치의 노트북으로 코랩용 colab 브랜치를 만듭니다.
 
-코랩은 설명 셀의 image/ 그림을 읽지 못하므로, 그림 주소만 깃허브 주소로 바꾼 사본을 둡니다.
+코랩은 설명 셀에서 폴더 안의 그림을 읽지 못하므로, 그림 주소만 깃허브 주소로 바꾼 사본을 둡니다.
 작업 폴더의 파일은 바꾸지 않습니다. colab 브랜치는 직접 고치지 마세요.
 
 노트북을 고친 뒤 main에 커밋하고 실행합니다.
@@ -9,13 +9,15 @@
 """
 import json
 import os
+import posixpath
 import re
 import subprocess
 import tempfile
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
-RAW = "https://raw.githubusercontent.com/rlaalstn1504/lab4dx_deep_learning/main/image/"
+RAW = "https://raw.githubusercontent.com/rlaalstn1504/lab4dx_deep_learning/main/"
+IMAGE = re.compile(r'(src="|\]\()([^")]+\.(?:svg|png|jpe?g|gif))(?=["\)])', re.I)  # HTML과 마크다운 그림
 
 
 def git(*args, data=None, env=None):
@@ -27,16 +29,24 @@ def text(*args, **kwargs):
     return git(*args, **kwargs).decode("utf-8").strip()
 
 
-def convert(raw):
+def convert(raw, name, files):
+    """노트북 name의 상대 경로 그림을 깃허브 주소로 바꿉니다. files는 main에 있는 파일 목록입니다."""
+    folder = posixpath.dirname(name)
+
+    def to_url(match):
+        path = posixpath.normpath(posixpath.join(folder, unquote(match[2])))
+        return f"{match[1]}{RAW}{quote(path)}" if path in files else match[0]
+
     nb = json.loads(raw)
     count = 0
     for cell in nb["cells"]:
         if cell["cell_type"] != "markdown":
             continue
         source = "".join(cell["source"])
-        source, n = re.subn(r'src="image/([^"]+)"', lambda m: f'src="{RAW}{quote(m[1])}"', source)
-        cell["source"] = source.splitlines(keepends=True)
-        count += n
+        changed = IMAGE.sub(to_url, source)
+        if changed != source:
+            count += changed.count(RAW) - source.count(RAW)
+            cell["source"] = changed.splitlines(keepends=True)
     return (json.dumps(nb, ensure_ascii=False, indent=1) + "\n").encode("utf-8"), count
 
 
@@ -47,10 +57,11 @@ def main():
     with tempfile.TemporaryDirectory() as folder:
         env = {**os.environ, "GIT_INDEX_FILE": str(Path(folder) / "index")}  # 작업 중인 스테이징을 건드리지 않습니다.
         git("read-tree", "main", env=env)
-        for name in git("ls-tree", "-z", "--name-only", "main").decode("utf-8").split("\0"):
+        files = set(git("ls-tree", "-r", "-z", "--name-only", "main").decode("utf-8").split("\0"))
+        for name in sorted(files):
             if not name.endswith(".ipynb"):
                 continue
-            converted, count = convert(git("show", f"main:{name}"))
+            converted, count = convert(git("show", f"main:{name}"), name, files)
             if count == 0:
                 continue
             blob = text("hash-object", "-w", "--stdin", data=converted)
